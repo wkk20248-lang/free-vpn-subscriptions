@@ -91,6 +91,109 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2183414915
+      network: tcp
+      port: 11371
+      server: 178.94.237.6
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2183469150
+      network: tcp
+      port: 11371
+      server: 178.94.237.6
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - client-fingerprint: random
+      flow: xtls-rprx-vision
+      name: vless-2184101410
+      network: tcp
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 178.94.237.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2184369488
+      network: tcp
+      port: 23105
+      reality-opts:
+        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+        short-id: c6c33208
+      server: 1lxgb8kse.szf-1ebtukit4v5o-node.552213.xyz
+      servername: makona.is
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2184369567
+      network: tcp
+      port: 23105
+      reality-opts:
+        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+        short-id: c6c33208
+      server: dvk8ua8fe.szf-1ebtukit4v5o-node.552213.xyz
+      servername: makona.is
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2184369638
+      network: tcp
+      port: 23105
+      reality-opts:
+        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+        short-id: c6c33208
+      server: g0l59d80e.szf-1ebtukit4v5o-node.552213.xyz
+      servername: makona.is
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    - alterId: 0
+      cipher: auto
+      name: vmess-2184408562
+      network: tcp
+      port: 5014
+      server: 81.12.34.157
+      type: vmess
+      udp: true
+      uuid: 9104b3eb-9bb0-4a52-bb68-58138938bdf7
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2184706272
+      network: tcp
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 178.94.237.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
     - interval: 300
       name: auto
@@ -104,6 +207,14 @@ proxy-groups:
         - vless-2182026951
         - vmess-2182187945
         - vmess-2182221132
+        - vmess-2183414915
+        - vmess-2183469150
+        - vless-2184101410
+        - vless-2184369488
+        - vless-2184369567
+        - vless-2184369638
+        - vmess-2184408562
+        - vless-2184706272
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -118,6 +229,14 @@ proxy-groups:
         - vless-2182026951
         - vmess-2182187945
         - vmess-2182221132
+        - vmess-2183414915
+        - vmess-2183469150
+        - vless-2184101410
+        - vless-2184369488
+        - vless-2184369567
+        - vless-2184369638
+        - vmess-2184408562
+        - vless-2184706272
       type: select
 rules:
     - MATCH,select

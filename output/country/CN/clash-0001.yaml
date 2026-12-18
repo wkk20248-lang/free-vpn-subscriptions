@@ -10,15 +10,6 @@ proxies:
       uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
     - alterId: 0
       cipher: auto
-      name: vmess-2167816366
-      network: ws
-      port: 10086
-      server: 39.108.113.127
-      type: vmess
-      udp: true
-      uuid: c2739007-0b45-4799-8c8f-63265965d926
-    - alterId: 0
-      cipher: auto
       name: vmess-2167816367
       network: ws
       port: 10086
@@ -118,26 +109,8 @@ proxies:
       uuid: c2739007-0b45-4799-8c8f-63265965d926
     - alterId: 0
       cipher: auto
-      name: vmess-2169218524
-      network: tcp
-      port: 22222
-      server: guangzhou.ednovas.life
-      type: vmess
-      udp: true
-      uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-    - alterId: 0
-      cipher: auto
       name: vmess-2170288668
       network: tcp
-      port: 22222
-      server: guangzhou.ednovas.life
-      type: vmess
-      udp: true
-      uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-    - alterId: 0
-      cipher: auto
-      name: vmess-2170368079
-      network: raw
       port: 22222
       server: guangzhou.ednovas.life
       type: vmess
@@ -161,21 +134,11 @@ proxies:
       type: vmess
       udp: true
       uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
-    - alterId: 0
-      cipher: auto
-      name: vmess-2179947951
-      network: tcp
-      port: 22222
-      server: 27.42.148.3
-      type: vmess
-      udp: true
-      uuid: eaaef743-5189-4ccb-bbe4-912a35cc5669
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
         - vmess-2167816365
-        - vmess-2167816366
         - vmess-2167816367
         - vmess-2168065556
         - vmess-2168065557
@@ -187,19 +150,15 @@ proxy-groups:
         - vmess-2169103702
         - vmess-2169103706
         - vmess-2169214436
-        - vmess-2169218524
         - vmess-2170288668
-        - vmess-2170368079
         - vmess-2174269355
         - vmess-2177797441
-        - vmess-2179947951
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
         - vmess-2167816365
-        - vmess-2167816366
         - vmess-2167816367
         - vmess-2168065556
         - vmess-2168065557
@@ -211,12 +170,9 @@ proxy-groups:
         - vmess-2169103702
         - vmess-2169103706
         - vmess-2169214436
-        - vmess-2169218524
         - vmess-2170288668
-        - vmess-2170368079
         - vmess-2174269355
         - vmess-2177797441
-        - vmess-2179947951
       type: select
 rules:
     - MATCH,select

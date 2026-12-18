@@ -1,22 +1,22 @@
 proxies:
-    - name: vless-1853499825
-      network: ws
-      port: 14430
-      server: 95.174.68.188
-      type: vless
+    - cipher: aes-256-gcm
+      name: shadowsocks-2178648936
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: 78.105.114.18
+      type: ss
       udp: true
-      uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - vless-1853499825
+        - shadowsocks-2178648936
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - vless-1853499825
+        - shadowsocks-2178648936
       type: select
 rules:
     - MATCH,select

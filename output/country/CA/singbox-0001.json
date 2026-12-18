@@ -20,6 +20,27 @@
       "private_key": "cIq+3tcHVT7gRMl4kIv0WE68ERiTmDtA7rhyHhLJ/mg=",
       "tag": "wireguard-1853439782",
       "type": "wireguard"
+    },
+    {
+      "address": [
+        "100.80.234.177/32"
+      ],
+      "peers": [
+        {
+          "address": "149.57.28.226",
+          "allowed_ips": [
+            "0.0.0.0/0",
+            "::/0"
+          ],
+          "port": 80,
+          "pre_shared_key": "N/gfMZSjvP8mbXfVP2hnD5CX8BkGvOyheJ67mCpD+QQ=",
+          "public_key": "vwimooPysZvNdJULeFQVovYfqhsLG5gVdzgoTnfm+iE=",
+          "reserved": "AAAA"
+        }
+      ],
+      "private_key": "cIq+3tcHVT7gRMl4kIv0WE68ERiTmDtA7rhyHhLJ/mg=",
+      "tag": "wireguard-1853439814",
+      "type": "wireguard"
     }
   ],
   "outbounds": [
@@ -29,6 +50,14 @@
       "server": "51.79.85.185",
       "server_port": 8118,
       "tag": "shadowsocks-1827146970",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "kDWvXYZoTBcGkC4",
+      "server": "51.79.49.116",
+      "server_port": 8882,
+      "tag": "shadowsocks-1827147205",
       "type": "shadowsocks"
     },
     {
@@ -53,6 +82,14 @@
       "server": "51.222.12.127",
       "server_port": 445,
       "tag": "shadowsocks-1827147678",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "Y6R9pAtvxxzmGC",
+      "server": "51.222.200.165",
+      "server_port": 5000,
+      "tag": "shadowsocks-1827147702",
       "type": "shadowsocks"
     },
     {
@@ -1450,25 +1487,6 @@
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
     },
     {
-      "server": "rezblheru5ds.8cznx9eeukls.workers.dev",
-      "server_port": 443,
-      "tag": "vless-2083718538",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "rezblheru5ds.8cznx9eeukls.workers.dev"
-      },
-      "transport": {
-        "headers": {
-          "Host": "rezblheru5ds.8cznx9eeukls.workers.dev"
-        },
-        "path": "/stream/PANEL_ZEUS/3491f38fc8f6/loc-0fp=unsafe",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "50414e45-4c5f-5a45-5553-3491f38fc8f6"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "server": "209.200.246.148",
       "server_port": 443,
@@ -1520,25 +1538,6 @@
       "tag": "vmess-2094812254",
       "type": "vmess",
       "uuid": "f8c8dc3d-0d37-46b0-8b34-a7232882fcfe"
-    },
-    {
-      "server": "147.182.158.54",
-      "server_port": 2083,
-      "tag": "vless-2097189282",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "v1n4.11676767.xyz"
-      },
-      "transport": {
-        "headers": {
-          "Host": "v1n4.11676767.xyz"
-        },
-        "path": "/pdf/out.html",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
     },
     {
       "alter_id": 0,
@@ -2681,6 +2680,20 @@
       "server": "178.93.212.78",
       "server_port": 11371,
       "tag": "vmess-2170194556",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "178.93.212.96",
+      "server_port": 11371,
+      "tag": "vmess-2170194561",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -6831,13 +6844,6 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "server": "fast.jexmuk.ir",
-      "server_port": 15346,
-      "tag": "vless-2178546040",
-      "type": "vless",
-      "uuid": "6ba9547a-855b-4f37-932a-91b965ddb224"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "server": "178.93.212.124",
       "server_port": 52014,
@@ -8124,20 +8130,6 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "87.82.61.17",
-      "server_port": 1270,
-      "tag": "vmess-2181974667",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
       "server": "178.93.212.6",
       "server_port": 11371,
       "tag": "vmess-2181974675",
@@ -8549,12 +8541,338 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "server": "178.93.212.61",
+      "server_port": 52014,
+      "tag": "vless-2183387193",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "178.93.212.72",
+      "server_port": 19999,
+      "tag": "shadowsocks-2183395313",
+      "type": "shadowsocks"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "178.93.212.187",
+      "server_port": 52014,
+      "tag": "vless-2183399626",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "178.93.212.97",
+      "server_port": 52014,
+      "tag": "vless-2183403560",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "178.93.212.115",
+      "server_port": 52014,
+      "tag": "vless-2183552680",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "178.93.212.35",
+      "server_port": 1270,
+      "tag": "vmess-2183563130",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "178.93.212.35"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "178.93.212.232",
+      "server_port": 52014,
+      "tag": "vless-2183620469",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "178.93.212.115",
+      "server_port": 52014,
+      "tag": "vless-2183620481",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "178.93.212.6",
+      "server_port": 11371,
+      "tag": "vmess-2183720956",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "178.93.212.6"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "178.93.212.177",
+      "server_port": 11371,
+      "tag": "vmess-2183720979",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "178.93.212.177"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "178.93.212.42",
+      "server_port": 11371,
+      "tag": "vmess-2183720983",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "178.93.212.42"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "178.93.212.134",
+      "server_port": 1270,
+      "tag": "vmess-2183843390",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "178.93.212.142",
+      "server_port": 52014,
+      "tag": "vless-2184068662",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "178.93.212.43",
+      "server_port": 52014,
+      "tag": "vless-2184068663",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "178.93.212.18",
+      "server_port": 19999,
+      "tag": "shadowsocks-2184084505",
+      "type": "shadowsocks"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "178.93.212.232",
+      "server_port": 52014,
+      "tag": "vless-2184088024",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "178.93.212.60",
+      "server_port": 11371,
+      "tag": "vmess-2184409422",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "178.93.212.124",
+      "server_port": 52014,
+      "tag": "vless-2184706244",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
       "interval": "5m",
       "outbounds": [
         "shadowsocks-1827146970",
+        "shadowsocks-1827147205",
         "shadowsocks-1827147479",
         "shadowsocks-1827147513",
         "shadowsocks-1827147678",
+        "shadowsocks-1827147702",
         "shadowsocks-1827147869",
         "vless-1827155547",
         "vmess-1827158296",
@@ -8588,6 +8906,7 @@
         "vmess-1853355635",
         "vmess-1853357002",
         "wireguard-1853439782",
+        "wireguard-1853439814",
         "vmess-1853452246",
         "vmess-1853452260",
         "vmess-1853452284",
@@ -8682,12 +9001,10 @@
         "vless-2079316496",
         "vmess-2079903266",
         "vmess-2081282823",
-        "vless-2083718538",
         "vless-2086345106",
         "vmess-2093606947",
         "vmess-2094565885",
         "vmess-2094812254",
-        "vless-2097189282",
         "vmess-2097454218",
         "vmess-2103630529",
         "vmess-2107553957",
@@ -8783,6 +9100,7 @@
         "vmess-2170194552",
         "vmess-2170194554",
         "vmess-2170194556",
+        "vmess-2170194561",
         "vmess-2170194573",
         "vmess-2170194576",
         "vmess-2170194578",
@@ -9072,7 +9390,6 @@
         "vmess-2178344566",
         "vmess-2178344569",
         "vmess-2178350751",
-        "vless-2178546040",
         "vless-2178548761",
         "vmess-2178597715",
         "vmess-2178597734",
@@ -9153,7 +9470,6 @@
         "vmess-2181974608",
         "vmess-2181974617",
         "vmess-2181974646",
-        "vmess-2181974667",
         "vmess-2181974675",
         "vmess-2182024822",
         "vmess-2182104868",
@@ -9180,7 +9496,25 @@
         "vmess-2183268805",
         "vmess-2183268809",
         "vmess-2183283508",
-        "vmess-2183283509"
+        "vmess-2183283509",
+        "vless-2183387193",
+        "shadowsocks-2183395313",
+        "vless-2183399626",
+        "vless-2183403560",
+        "vless-2183552680",
+        "vmess-2183563130",
+        "vless-2183620469",
+        "vless-2183620481",
+        "vmess-2183720956",
+        "vmess-2183720979",
+        "vmess-2183720983",
+        "vmess-2183843390",
+        "vless-2184068662",
+        "vless-2184068663",
+        "shadowsocks-2184084505",
+        "vless-2184088024",
+        "vmess-2184409422",
+        "vless-2184706244"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -9190,9 +9524,11 @@
       "outbounds": [
         "auto",
         "shadowsocks-1827146970",
+        "shadowsocks-1827147205",
         "shadowsocks-1827147479",
         "shadowsocks-1827147513",
         "shadowsocks-1827147678",
+        "shadowsocks-1827147702",
         "shadowsocks-1827147869",
         "vless-1827155547",
         "vmess-1827158296",
@@ -9226,6 +9562,7 @@
         "vmess-1853355635",
         "vmess-1853357002",
         "wireguard-1853439782",
+        "wireguard-1853439814",
         "vmess-1853452246",
         "vmess-1853452260",
         "vmess-1853452284",
@@ -9320,12 +9657,10 @@
         "vless-2079316496",
         "vmess-2079903266",
         "vmess-2081282823",
-        "vless-2083718538",
         "vless-2086345106",
         "vmess-2093606947",
         "vmess-2094565885",
         "vmess-2094812254",
-        "vless-2097189282",
         "vmess-2097454218",
         "vmess-2103630529",
         "vmess-2107553957",
@@ -9421,6 +9756,7 @@
         "vmess-2170194552",
         "vmess-2170194554",
         "vmess-2170194556",
+        "vmess-2170194561",
         "vmess-2170194573",
         "vmess-2170194576",
         "vmess-2170194578",
@@ -9710,7 +10046,6 @@
         "vmess-2178344566",
         "vmess-2178344569",
         "vmess-2178350751",
-        "vless-2178546040",
         "vless-2178548761",
         "vmess-2178597715",
         "vmess-2178597734",
@@ -9791,7 +10126,6 @@
         "vmess-2181974608",
         "vmess-2181974617",
         "vmess-2181974646",
-        "vmess-2181974667",
         "vmess-2181974675",
         "vmess-2182024822",
         "vmess-2182104868",
@@ -9818,7 +10152,25 @@
         "vmess-2183268805",
         "vmess-2183268809",
         "vmess-2183283508",
-        "vmess-2183283509"
+        "vmess-2183283509",
+        "vless-2183387193",
+        "shadowsocks-2183395313",
+        "vless-2183399626",
+        "vless-2183403560",
+        "vless-2183552680",
+        "vmess-2183563130",
+        "vless-2183620469",
+        "vless-2183620481",
+        "vmess-2183720956",
+        "vmess-2183720979",
+        "vmess-2183720983",
+        "vmess-2183843390",
+        "vless-2184068662",
+        "vless-2184068663",
+        "shadowsocks-2184084505",
+        "vless-2184088024",
+        "vmess-2184409422",
+        "vless-2184706244"
       ],
       "tag": "select",
       "type": "selector"

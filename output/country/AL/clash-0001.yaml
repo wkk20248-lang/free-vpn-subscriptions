@@ -21,13 +21,6 @@ proxies:
       type: ss
       udp: true
     - cipher: chacha20-ietf-poly1305
-      name: shadowsocks-2040985059
-      password: JYevOrmujurJsNP1ata0kNfjsxwFLAhgD73mrZPJP1I=
-      port: 43558
-      server: 130.49.189.158
-      type: ss
-      udp: true
-    - cipher: chacha20-ietf-poly1305
       name: shadowsocks-2072966354
       password: PL4ahSoLNqrJ8mQZ1uKFLG8o8W4TcYDUIW0gldp9Grs=
       port: 43558
@@ -94,6 +87,15 @@ proxies:
       type: vless
       udp: true
       uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
+    - alterId: 0
+      cipher: auto
+      name: vmess-2184408564
+      network: tcp
+      port: 5005
+      server: 178.239.145.132
+      type: vmess
+      udp: true
+      uuid: 9104b3eb-9bb0-4a52-bb68-58138938bdf7
 proxy-groups:
     - interval: 300
       name: auto
@@ -101,7 +103,6 @@ proxy-groups:
         - shadowsocks-1962002817
         - shadowsocks-1984982083
         - shadowsocks-2024424092
-        - shadowsocks-2040985059
         - shadowsocks-2072966354
         - shadowsocks-2074022415
         - shadowsocks-2076503272
@@ -109,6 +110,7 @@ proxy-groups:
         - vless-2140845311
         - vless-2141085044
         - vless-2149396096
+        - vmess-2184408564
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -117,7 +119,6 @@ proxy-groups:
         - shadowsocks-1962002817
         - shadowsocks-1984982083
         - shadowsocks-2024424092
-        - shadowsocks-2040985059
         - shadowsocks-2072966354
         - shadowsocks-2074022415
         - shadowsocks-2076503272
@@ -125,6 +126,7 @@ proxy-groups:
         - vless-2140845311
         - vless-2141085044
         - vless-2149396096
+        - vmess-2184408564
       type: select
 rules:
     - MATCH,select
