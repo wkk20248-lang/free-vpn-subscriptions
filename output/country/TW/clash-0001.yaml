@@ -329,16 +329,6 @@ proxies:
       sni: sclass-01.catcat321.com
       type: trojan
       udp: true
-    - name: vless-2083719408
-      network: ws
-      port: 8443
-      server: 83.147.14.62
-      servername: v3-duz.pages.dev
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
     - name: hysteria2-2092013905
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
@@ -549,14 +539,6 @@ proxies:
       sni: bing.com
       type: trojan
       udp: true
-    - name: trojan-2184066607
-      password: ba2fc863-a792-4163-b2e6-d8b529fec1e7
-      port: 443
-      server: 114.26.241.23
-      skip-cert-verify: false
-      sni: zephyr-tw2.bpca2026.top
-      type: trojan
-      udp: true
     - name: trojan-2184084426
       password: 426c7116-e852-419a-96da-2a431e965134
       port: 443
@@ -565,19 +547,43 @@ proxies:
       sni: zhilegelian2.bpca2026.top
       type: trojan
       udp: true
-    - name: trojan-2184084473
-      password: 426c7116-e852-419a-96da-2a431e965134
+    - name: trojan-2184939779
+      password: 6327b57c-699b-408f-ae67-e5bcca6a29d2
       port: 443
-      server: 114.26.241.23
+      server: 1.165.20.196
       skip-cert-verify: false
       sni: zephyr-tw2.bpca2026.top
       type: trojan
       udp: true
-    - name: trojan-2184084507
+    - name: trojan-2184939809
+      password: 426c7116-e852-419a-96da-2a431e965134
+      port: 443
+      server: 1.165.20.196
+      skip-cert-verify: false
+      sni: zephyr-tw2.bpca2026.top
+      type: trojan
+      udp: true
+    - name: trojan-2184974346
       password: 6327b57c-699b-408f-ae67-e5bcca6a29d2
       port: 443
-      server: 114.26.241.23
-      skip-cert-verify: false
+      server: zephyr-tw2.bpca2026.top
+      skip-cert-verify: true
+      sni: zephyr-tw2.bpca2026.top
+      type: trojan
+      udp: true
+    - name: trojan-2184974355
+      password: 426c7116-e852-419a-96da-2a431e965134
+      port: 443
+      server: zephyr-tw2.bpca2026.top
+      skip-cert-verify: true
+      sni: zephyr-tw2.bpca2026.top
+      type: trojan
+      udp: true
+    - name: trojan-2185748401
+      password: ba2fc863-a792-4163-b2e6-d8b529fec1e7
+      port: 443
+      server: zephyr-tw2.bpca2026.top
+      skip-cert-verify: true
       sni: zephyr-tw2.bpca2026.top
       type: trojan
       udp: true
@@ -631,7 +637,6 @@ proxy-groups:
         - hysteria2-2076273622
         - hysteria2-2076273625
         - trojan-2077468277
-        - vless-2083719408
         - hysteria2-2092013905
         - trojan-2114763966
         - vless-2142570779
@@ -654,10 +659,12 @@ proxy-groups:
         - trojan-2181582142
         - trojan-2181617011
         - trojan-2183432972
-        - trojan-2184066607
         - trojan-2184084426
-        - trojan-2184084473
-        - trojan-2184084507
+        - trojan-2184939779
+        - trojan-2184939809
+        - trojan-2184974346
+        - trojan-2184974355
+        - trojan-2185748401
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -709,7 +716,6 @@ proxy-groups:
         - hysteria2-2076273622
         - hysteria2-2076273625
         - trojan-2077468277
-        - vless-2083719408
         - hysteria2-2092013905
         - trojan-2114763966
         - vless-2142570779
@@ -732,10 +738,12 @@ proxy-groups:
         - trojan-2181582142
         - trojan-2181617011
         - trojan-2183432972
-        - trojan-2184066607
         - trojan-2184084426
-        - trojan-2184084473
-        - trojan-2184084507
+        - trojan-2184939779
+        - trojan-2184939809
+        - trojan-2184974346
+        - trojan-2184974355
+        - trojan-2185748401
       type: select
 rules:
     - MATCH,select

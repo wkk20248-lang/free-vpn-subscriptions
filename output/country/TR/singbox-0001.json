@@ -169,6 +169,14 @@
       "type": "trojan"
     },
     {
+      "method": "chacha20-ietf-poly1305",
+      "password": "bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH",
+      "server": "tr.subscriptionservice.ir",
+      "server_port": 2089,
+      "tag": "shadowsocks-2077026814",
+      "type": "shadowsocks"
+    },
+    {
       "flow": "xtls-rprx-vision",
       "server": "188.132.174.106",
       "server_port": 443,
@@ -863,34 +871,6 @@
       "type": "shadowsocks"
     },
     {
-      "server": "game.celvixo.ir",
-      "server_port": 2087,
-      "tag": "vless-2183791599",
-      "transport": {
-        "headers": {
-          "Host": "cp.xelzano.ir"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "dd66c060-9e04-401a-4808-31dc09c71ab7"
-    },
-    {
-      "server": "game.celvixo.ir",
-      "server_port": 2087,
-      "tag": "vless-2184080193",
-      "transport": {
-        "headers": {
-          "Host": "cp.xelzano.ir"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "c61c465c-9bc1-44e1-6add-224e8cfe2abd"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "server": "168.222.66.16",
       "server_port": 52014,
@@ -993,6 +973,42 @@
       "uuid": "6d1d15ac-d026-4783-d5b4-1ecf4dac37de"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "server": "168.222.66.7",
+      "server_port": 52014,
+      "tag": "vless-2185170070",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "server": "game.celvixo.ir",
+      "server_port": 2087,
+      "tag": "vless-2186028261",
+      "transport": {
+        "headers": {
+          "Host": "cp.xelzano.ir"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "04607db3-3e60-459b-a89a-1b35c5537e37"
+    },
+    {
       "interval": "5m",
       "outbounds": [
         "trojan-2014175501",
@@ -1009,6 +1025,7 @@
         "trojan-2036686053",
         "trojan-2072357128",
         "trojan-2074414079",
+        "shadowsocks-2077026814",
         "vless-2157337722",
         "vless-2162839444",
         "vless-2165041375",
@@ -1050,13 +1067,13 @@
         "vless-2182233406",
         "shadowsocks-2182505741",
         "shadowsocks-2183437221",
-        "vless-2183791599",
-        "vless-2184080193",
         "vless-2184221973",
         "vless-2184369509",
         "vless-2184369595",
         "vless-2184369658",
-        "vless-2184499851"
+        "vless-2184499851",
+        "vless-2185170070",
+        "vless-2186028261"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -1079,6 +1096,7 @@
         "trojan-2036686053",
         "trojan-2072357128",
         "trojan-2074414079",
+        "shadowsocks-2077026814",
         "vless-2157337722",
         "vless-2162839444",
         "vless-2165041375",
@@ -1120,13 +1138,13 @@
         "vless-2182233406",
         "shadowsocks-2182505741",
         "shadowsocks-2183437221",
-        "vless-2183791599",
-        "vless-2184080193",
         "vless-2184221973",
         "vless-2184369509",
         "vless-2184369595",
         "vless-2184369658",
-        "vless-2184499851"
+        "vless-2184499851",
+        "vless-2185170070",
+        "vless-2186028261"
       ],
       "tag": "select",
       "type": "selector"

@@ -7,37 +7,9 @@ proxies:
       type: ss
       udp: true
     - cipher: aes-256-cfb
-      name: shadowsocks-1827966903
-      password: mwgRg9hRq3b4Qnwb
-      port: 9068
-      server: 185.135.86.175
-      type: ss
-      udp: true
-    - cipher: aes-256-cfb
-      name: shadowsocks-1827966980
-      password: 37Z4TFCYhfxcpc9Q
-      port: 9086
-      server: 185.135.86.175
-      type: ss
-      udp: true
-    - cipher: aes-256-cfb
       name: shadowsocks-1827967195
       password: 45xgMgm386pjWjTx
       port: 9082
-      server: 185.135.86.175
-      type: ss
-      udp: true
-    - cipher: aes-256-cfb
-      name: shadowsocks-1827967377
-      password: Yg4MbdXFQ9HFFVY6
-      port: 9034
-      server: 185.135.86.175
-      type: ss
-      udp: true
-    - cipher: aes-256-cfb
-      name: shadowsocks-1827967446
-      password: kSPmvwdFzGMMW5pY
-      port: 9007
       server: 185.135.86.175
       type: ss
       udp: true
@@ -48,15 +20,6 @@ proxies:
       skip-cert-verify: false
       sni: speedtestmark.com
       type: hysteria2
-    - alterId: 0
-      cipher: auto
-      name: vmess-1856691777
-      network: ws
-      port: 80
-      server: 172.67.183.56
-      type: vmess
-      udp: true
-      uuid: 4bf074f4-7e9c-4e4b-a10d-156e26199729
     - client-fingerprint: edge
       name: vless-1934647456
       network: tcp
@@ -227,18 +190,39 @@ proxies:
       type: vless
       udp: true
       uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+    - client-fingerprint: random
+      name: vless-2186335585
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
+        short-id: 0b33dbeefa773325
+      server: e842det.lv1.hopnode.icu
+      servername: e842det.lv1.hopnode.icu
+      tls: true
+      type: vless
+      udp: true
+      uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
+    - client-fingerprint: random
+      name: vless-2186617392
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
+        short-id: 0b33dbeefa773325
+      server: 82.24.145.222
+      servername: e842det.lv1.hopnode.icu
+      tls: true
+      type: vless
+      udp: true
+      uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
         - shadowsocks-1827966858
-        - shadowsocks-1827966903
-        - shadowsocks-1827966980
         - shadowsocks-1827967195
-        - shadowsocks-1827967377
-        - shadowsocks-1827967446
         - hysteria2-1832881220
-        - vmess-1856691777
         - vless-1934647456
         - vless-1947501314
         - vless-1956847373
@@ -253,19 +237,16 @@ proxy-groups:
         - vless-2132394231
         - hysteria2-2132859552
         - vless-2162343157
+        - vless-2186335585
+        - vless-2186617392
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
         - shadowsocks-1827966858
-        - shadowsocks-1827966903
-        - shadowsocks-1827966980
         - shadowsocks-1827967195
-        - shadowsocks-1827967377
-        - shadowsocks-1827967446
         - hysteria2-1832881220
-        - vmess-1856691777
         - vless-1934647456
         - vless-1947501314
         - vless-1956847373
@@ -280,6 +261,8 @@ proxy-groups:
         - vless-2132394231
         - hysteria2-2132859552
         - vless-2162343157
+        - vless-2186335585
+        - vless-2186617392
       type: select
 rules:
     - MATCH,select
