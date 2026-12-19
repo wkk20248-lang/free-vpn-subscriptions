@@ -133,18 +133,6 @@
       "type": "trojan"
     },
     {
-      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
-      "server": "sclass-b1.catcat321.com",
-      "server_port": 20028,
-      "tag": "trojan-2036686053",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "sclass-b1.catcat321.com"
-      },
-      "type": "trojan"
-    },
-    {
       "password": "b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9",
       "server": "sclass-01.catcat321.com",
       "server_port": 20018,
@@ -167,6 +155,15 @@
         "server_name": "sclass-01.catcat321.com"
       },
       "type": "trojan"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "board-02.ddnskunlun.com",
+      "server_port": 11998,
+      "tag": "vmess-2079064943",
+      "type": "vmess",
+      "uuid": "4fa65799-694e-316b-b2d3-30c793777cbf"
     },
     {
       "server": "162.159.249.219",
@@ -922,52 +919,6 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
-      "server": "45.131.5.138",
-      "server_port": 443,
-      "tag": "vless-2187978042",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "kczb1ve1uaws.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "headers": {
-          "Host": "kczb1ve1uaws.pages.dev"
-        },
-        "path": "/stream/PANEL_ZEUS/434c6579f1c8/loc-0",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "50414e45-4c5f-5a45-5553-434c6579f1c8"
-    },
-    {
-      "server": "92.53.188.141",
-      "server_port": 443,
-      "tag": "vless-2188475202",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "kczb1ve1uaws.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "headers": {
-          "Host": "kczb1ve1uaws.pages.dev"
-        },
-        "path": "/stream/PANEL_ZEUS/434c6579f1c8/loc-0",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "50414e45-4c5f-5a45-5553-434c6579f1c8"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "server": "168.222.66.7",
       "server_port": 52014,
@@ -1012,18 +963,6 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
-      "password": "5f9bc9fb-5e7b-46de-b745-b30ebdf2827d",
-      "server": "5.175.136.248",
-      "server_port": 443,
-      "tag": "hysteria2-2189698370",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "parcelgamma.ratethatrestaurant.org"
-      },
-      "type": "hysteria2"
-    },
-    {
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "server": "leviko-tr2190.shopingggg.ir",
@@ -1046,6 +985,56 @@
       "uuid": "31800b56-eba8-40c0-084d-fc6fa0532aa9"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "server": "168.222.66.16",
+      "server_port": 52014,
+      "tag": "vless-2192431024",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "server": "game.celvixo.ir",
+      "server_port": 2087,
+      "tag": "vless-2193174383",
+      "transport": {
+        "headers": {
+          "Host": "cp.xelzano.ir"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "3733e422-74bc-4314-d04f-a0eb6c4073b6"
+    },
+    {
+      "server": "game.celvixo.ir",
+      "server_port": 2087,
+      "tag": "vless-2193202978",
+      "transport": {
+        "headers": {
+          "Host": "cp.xelzano.ir"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "e8c43215-ee49-4d53-2776-4a394cc4b7d3"
+    },
+    {
       "interval": "5m",
       "outbounds": [
         "trojan-2014175501",
@@ -1059,9 +1048,9 @@
         "trojan-2023409983",
         "trojan-2025035572",
         "trojan-2026320746",
-        "trojan-2036686053",
         "trojan-2072357128",
         "trojan-2074414079",
+        "vmess-2079064943",
         "vless-2139624313",
         "vless-2157337722",
         "vless-2162839444",
@@ -1105,13 +1094,13 @@
         "shadowsocks-2182505741",
         "vless-2184221973",
         "vless-2185170070",
-        "vless-2187978042",
-        "vless-2188475202",
         "vless-2188809925",
         "vless-2189697518",
-        "hysteria2-2189698370",
         "shadowsocks-2189831437",
-        "vless-2191773016"
+        "vless-2191773016",
+        "vless-2192431024",
+        "vless-2193174383",
+        "vless-2193202978"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -1131,9 +1120,9 @@
         "trojan-2023409983",
         "trojan-2025035572",
         "trojan-2026320746",
-        "trojan-2036686053",
         "trojan-2072357128",
         "trojan-2074414079",
+        "vmess-2079064943",
         "vless-2139624313",
         "vless-2157337722",
         "vless-2162839444",
@@ -1177,13 +1166,13 @@
         "shadowsocks-2182505741",
         "vless-2184221973",
         "vless-2185170070",
-        "vless-2187978042",
-        "vless-2188475202",
         "vless-2188809925",
         "vless-2189697518",
-        "hysteria2-2189698370",
         "shadowsocks-2189831437",
-        "vless-2191773016"
+        "vless-2191773016",
+        "vless-2192431024",
+        "vless-2193174383",
+        "vless-2193202978"
       ],
       "tag": "select",
       "type": "selector"

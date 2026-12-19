@@ -87,14 +87,6 @@ proxies:
       sni: hk.catxstar.com
       type: trojan
       udp: true
-    - name: trojan-2036686053
-      password: d7563108-615c-4338-a7bd-77f359869a4a
-      port: 20028
-      server: sclass-b1.catcat321.com
-      skip-cert-verify: true
-      sni: sclass-b1.catcat321.com
-      type: trojan
-      udp: true
     - name: trojan-2072357128
       password: b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9
       port: 20018
@@ -111,6 +103,15 @@ proxies:
       sni: ""
       type: trojan
       udp: true
+    - alterId: 0
+      cipher: auto
+      name: vmess-2079064943
+      network: tcp
+      port: 11998
+      server: board-02.ddnskunlun.com
+      type: vmess
+      udp: true
+      uuid: 4fa65799-694e-316b-b2d3-30c793777cbf
     - name: vless-2139624313
       network: ws
       port: 443
@@ -646,26 +647,6 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - name: vless-2187978042
-      network: ws
-      port: 443
-      server: 45.131.5.138
-      servername: kczb1ve1uaws.pages.dev
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
-    - name: vless-2188475202
-      network: ws
-      port: 443
-      server: 92.53.188.141
-      servername: kczb1ve1uaws.pages.dev
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
       name: vless-2188809925
@@ -694,13 +675,6 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - name: hysteria2-2189698370
-      password: 5f9bc9fb-5e7b-46de-b745-b30ebdf2827d
-      port: 443
-      server: 5.175.136.248
-      skip-cert-verify: false
-      sni: parcelgamma.ratethatrestaurant.org
-      type: hysteria2
     - cipher: aes-256-gcm
       name: shadowsocks-2189831437
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -715,6 +689,34 @@ proxies:
       type: vless
       udp: true
       uuid: 31800b56-eba8-40c0-084d-fc6fa0532aa9
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2192431024
+      network: tcp
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 168.222.66.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: vless-2193174383
+      network: ws
+      port: 2087
+      server: game.celvixo.ir
+      type: vless
+      udp: true
+      uuid: 3733e422-74bc-4314-d04f-a0eb6c4073b6
+    - name: vless-2193202978
+      network: ws
+      port: 2087
+      server: game.celvixo.ir
+      type: vless
+      udp: true
+      uuid: e8c43215-ee49-4d53-2776-4a394cc4b7d3
 proxy-groups:
     - interval: 300
       name: auto
@@ -730,9 +732,9 @@ proxy-groups:
         - trojan-2023409983
         - trojan-2025035572
         - trojan-2026320746
-        - trojan-2036686053
         - trojan-2072357128
         - trojan-2074414079
+        - vmess-2079064943
         - vless-2139624313
         - vless-2157337722
         - vless-2162839444
@@ -776,13 +778,13 @@ proxy-groups:
         - shadowsocks-2182505741
         - vless-2184221973
         - vless-2185170070
-        - vless-2187978042
-        - vless-2188475202
         - vless-2188809925
         - vless-2189697518
-        - hysteria2-2189698370
         - shadowsocks-2189831437
         - vless-2191773016
+        - vless-2192431024
+        - vless-2193174383
+        - vless-2193202978
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -799,9 +801,9 @@ proxy-groups:
         - trojan-2023409983
         - trojan-2025035572
         - trojan-2026320746
-        - trojan-2036686053
         - trojan-2072357128
         - trojan-2074414079
+        - vmess-2079064943
         - vless-2139624313
         - vless-2157337722
         - vless-2162839444
@@ -845,13 +847,13 @@ proxy-groups:
         - shadowsocks-2182505741
         - vless-2184221973
         - vless-2185170070
-        - vless-2187978042
-        - vless-2188475202
         - vless-2188809925
         - vless-2189697518
-        - hysteria2-2189698370
         - shadowsocks-2189831437
         - vless-2191773016
+        - vless-2192431024
+        - vless-2193174383
+        - vless-2193202978
       type: select
 rules:
     - MATCH,select
