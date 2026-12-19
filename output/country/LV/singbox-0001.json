@@ -1,6 +1,14 @@
 {
   "outbounds": [
     {
+      "method": "aes-256-cfb",
+      "password": "37Z4TFCYhfxcpc9Q",
+      "server": "185.135.86.175",
+      "server_port": 9086,
+      "tag": "shadowsocks-1827966980",
+      "type": "shadowsocks"
+    },
+    {
       "password": "54d2f622-fd71-4f5f-8813-832b68f4ca3b",
       "server": "104.165.205.42",
       "server_port": 8443,
@@ -316,6 +324,24 @@
       "uuid": "cebc5f19-18d9-48e6-9029-fb4b04caf393"
     },
     {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "82.152.192.31",
+      "server_port": 1270,
+      "tag": "vmess-2178356549",
+      "tls": {
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
       "server": "e842det.lv1.hopnode.icu",
       "server_port": 443,
       "tag": "vless-2186335585",
@@ -360,6 +386,7 @@
     {
       "interval": "5m",
       "outbounds": [
+        "shadowsocks-1827966980",
         "hysteria2-1832881220",
         "vless-1932656566",
         "vless-1934647456",
@@ -376,6 +403,7 @@
         "vless-2132394231",
         "hysteria2-2132859552",
         "vless-2162343157",
+        "vmess-2178356549",
         "vless-2186335585",
         "vless-2186617392"
       ],
@@ -386,6 +414,7 @@
     {
       "outbounds": [
         "auto",
+        "shadowsocks-1827966980",
         "hysteria2-1832881220",
         "vless-1932656566",
         "vless-1934647456",
@@ -402,6 +431,7 @@
         "vless-2132394231",
         "hysteria2-2132859552",
         "vless-2162343157",
+        "vmess-2178356549",
         "vless-2186335585",
         "vless-2186617392"
       ],

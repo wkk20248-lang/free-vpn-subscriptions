@@ -27,20 +27,6 @@ proxies:
       type: vless
       udp: true
       uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
-    - client-fingerprint: random
-      flow: xtls-rprx-vision
-      name: vless-1828532111
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4
-        short-id: 94acb54627612d43
-      server: 85.90.197.220
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
       name: vless-1832690673
@@ -194,19 +180,6 @@ proxies:
     - client-fingerprint: firefox
       name: vless-2128645816
       network: raw
-      port: 8443
-      reality-opts:
-        public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-        short-id: 11fabcaec9235f38
-      server: 95.81.123.150
-      servername: make-academy.ru
-      tls: true
-      type: vless
-      udp: true
-      uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
-    - client-fingerprint: random
-      name: vless-2131458810
-      network: tcp
       port: 8443
       reality-opts:
         public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
@@ -610,13 +583,24 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - alterId: 0
+      cipher: auto
+      name: vmess-2190873977
+      network: tcp
+      port: 11371
+      server: 82.47.179.15
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
         - vless-1827153305
         - vless-1828295257
-        - vless-1828532111
         - vless-1832690673
         - vless-1840614243
         - vless-1853341417
@@ -629,7 +613,6 @@ proxy-groups:
         - vless-2109573384
         - vless-2111247282
         - vless-2128645816
-        - vless-2131458810
         - vless-2157705081
         - vmess-2170337370
         - vmess-2170420149
@@ -660,6 +643,7 @@ proxy-groups:
         - vmess-2182228128
         - vmess-2185170264
         - vless-2187471083
+        - vmess-2190873977
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -667,7 +651,6 @@ proxy-groups:
         - auto
         - vless-1827153305
         - vless-1828295257
-        - vless-1828532111
         - vless-1832690673
         - vless-1840614243
         - vless-1853341417
@@ -680,7 +663,6 @@ proxy-groups:
         - vless-2109573384
         - vless-2111247282
         - vless-2128645816
-        - vless-2131458810
         - vless-2157705081
         - vmess-2170337370
         - vmess-2170420149
@@ -711,6 +693,7 @@ proxy-groups:
         - vmess-2182228128
         - vmess-2185170264
         - vless-2187471083
+        - vmess-2190873977
       type: select
 rules:
     - MATCH,select
