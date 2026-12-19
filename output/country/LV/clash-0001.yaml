@@ -1,36 +1,8 @@
 proxies:
     - cipher: aes-256-cfb
-      name: shadowsocks-1827966858
-      password: hbtvgUz5uNYyB3Rf
-      port: 9036
-      server: 185.135.86.175
-      type: ss
-      udp: true
-    - cipher: aes-256-cfb
-      name: shadowsocks-1827966903
-      password: mwgRg9hRq3b4Qnwb
-      port: 9068
-      server: 185.135.86.175
-      type: ss
-      udp: true
-    - cipher: aes-256-cfb
-      name: shadowsocks-1827966980
-      password: 37Z4TFCYhfxcpc9Q
-      port: 9086
-      server: 185.135.86.175
-      type: ss
-      udp: true
-    - cipher: aes-256-cfb
       name: shadowsocks-1827967377
       password: Yg4MbdXFQ9HFFVY6
       port: 9034
-      server: 185.135.86.175
-      type: ss
-      udp: true
-    - cipher: aes-256-cfb
-      name: shadowsocks-1827967446
-      password: kSPmvwdFzGMMW5pY
-      port: 9007
       server: 185.135.86.175
       type: ss
       udp: true
@@ -152,6 +124,19 @@ proxies:
       type: vless
       udp: true
       uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
+    - client-fingerprint: random
+      name: vless-2081213210
+      network: tcp
+      port: 30584
+      reality-opts:
+        public-key: 2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y
+        short-id: 67ece882d65d0f1a
+      server: 45.38.143.210
+      servername: m.vk.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
     - client-fingerprint: chrome
       name: vless-2103514056
       network: tcp
@@ -211,28 +196,11 @@ proxies:
       type: vless
       udp: true
       uuid: cebc5f19-18d9-48e6-9029-fb4b04caf393
-    - client-fingerprint: random
-      name: vless-2186617392
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
-        short-id: 0b33dbeefa773325
-      server: 82.24.145.222
-      servername: e842det.lv1.hopnode.icu
-      tls: true
-      type: vless
-      udp: true
-      uuid: c9bd36f2-b3a8-4fc7-a3bd-6a4597d8eacd
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - shadowsocks-1827966858
-        - shadowsocks-1827966903
-        - shadowsocks-1827966980
         - shadowsocks-1827967377
-        - shadowsocks-1827967446
         - hysteria2-1832881220
         - vless-1932656566
         - vless-1934647456
@@ -243,22 +211,18 @@ proxy-groups:
         - vless-2074198970
         - vless-2076121665
         - vless-2076747383
+        - vless-2081213210
         - vless-2103514056
         - vless-2125806551
         - vless-2132394231
         - hysteria2-2132859552
         - vless-2162343157
-        - vless-2186617392
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - shadowsocks-1827966858
-        - shadowsocks-1827966903
-        - shadowsocks-1827966980
         - shadowsocks-1827967377
-        - shadowsocks-1827967446
         - hysteria2-1832881220
         - vless-1932656566
         - vless-1934647456
@@ -269,12 +233,12 @@ proxy-groups:
         - vless-2074198970
         - vless-2076121665
         - vless-2076747383
+        - vless-2081213210
         - vless-2103514056
         - vless-2125806551
         - vless-2132394231
         - hysteria2-2132859552
         - vless-2162343157
-        - vless-2186617392
       type: select
 rules:
     - MATCH,select
