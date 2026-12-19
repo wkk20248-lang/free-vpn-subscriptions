@@ -234,27 +234,12 @@
   ],
   "outbounds": [
     {
-      "server": "icook.hk",
-      "server_port": 443,
-      "tag": "vless-1828373644",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "c7dabe95.proxy-978.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "transport": {
-        "headers": {
-          "Host": "c7dabe95.proxy-978.pages.dev"
-        },
-        "path": "/?ed=2560",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "767b6340-96dc-4aa0-8013-a8af7513d920"
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A",
+      "server": "82.38.31.46",
+      "server_port": 8080,
+      "tag": "shadowsocks-1827146202",
+      "type": "shadowsocks"
     },
     {
       "server": "82.117.225.12",
@@ -1163,32 +1148,6 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "server": "162.159.234.3",
-      "server_port": 443,
-      "tag": "vless-2186839168",
-      "tls": {
-        "alpn": [
-          "http/1.1"
-        ],
-        "enabled": true,
-        "insecure": false,
-        "server_name": "mom.modernstore3.ir",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "headers": {
-          "Host": "mom.modernstore3.ir"
-        },
-        "path": "/ws",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "a826b281-9c89-c441-30ea-aeaa734eff09"
-    },
-    {
       "server": "46.250.240.80",
       "server_port": 2053,
       "tag": "vless-2187094631",
@@ -1210,9 +1169,47 @@
       "uuid": "85d72005-1b03-442e-b7db-c5c72caac94e"
     },
     {
+      "password": "UX82473651",
+      "server": "liked-doe.otter826.click",
+      "server_port": 443,
+      "tag": "trojan-2188187909",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "liked-doe.otter826.click"
+      },
+      "type": "trojan"
+    },
+    {
+      "password": "UX82473651",
+      "server": "inviting-serval.otter826.click",
+      "server_port": 443,
+      "tag": "trojan-2188187980",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "inviting-serval.otter826.click"
+      },
+      "type": "trojan"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "155.117.215.15",
+      "server_port": 11371,
+      "tag": "vmess-2188577021",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "155.117.215.15"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
       "interval": "5m",
       "outbounds": [
-        "vless-1828373644",
+        "shadowsocks-1827146202",
         "wireguard-1853439770",
         "wireguard-1853439772",
         "wireguard-1853439780",
@@ -1290,8 +1287,10 @@
         "vmess-2184830592",
         "vmess-2184830599",
         "vmess-2185170111",
-        "vless-2186839168",
-        "vless-2187094631"
+        "vless-2187094631",
+        "trojan-2188187909",
+        "trojan-2188187980",
+        "vmess-2188577021"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -1300,7 +1299,7 @@
     {
       "outbounds": [
         "auto",
-        "vless-1828373644",
+        "shadowsocks-1827146202",
         "wireguard-1853439770",
         "wireguard-1853439772",
         "wireguard-1853439780",
@@ -1378,8 +1377,10 @@
         "vmess-2184830592",
         "vmess-2184830599",
         "vmess-2185170111",
-        "vless-2186839168",
-        "vless-2187094631"
+        "vless-2187094631",
+        "trojan-2188187909",
+        "trojan-2188187980",
+        "vmess-2188577021"
       ],
       "tag": "select",
       "type": "selector"

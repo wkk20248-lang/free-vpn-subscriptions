@@ -111,13 +111,16 @@ proxies:
       sni: ""
       type: trojan
       udp: true
-    - cipher: chacha20-ietf-poly1305
-      name: shadowsocks-2077026814
-      password: bxatFv0WVW59HgDnZ2iJGMHdXawzT-FH
-      port: 2089
-      server: tr.subscriptionservice.ir
-      type: ss
+    - name: vless-2139624313
+      network: ws
+      port: 443
+      server: 162.159.249.219
+      servername: shazam.wbciran.com
+      skip-cert-verify: false
+      tls: true
+      type: vless
       udp: true
+      uuid: b538377e-c372-414d-bd02-becfed21852f
     - client-fingerprint: random
       flow: xtls-rprx-vision
       name: vless-2157337722
@@ -308,6 +311,20 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2171371090
+      network: raw
+      port: 443
+      reality-opts:
+        public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+        short-id: 174f04d72624a174
+      server: e9cc2et.se-p1.hopnode.icu
+      servername: e9cc2et.se-p1.hopnode.icu
+      tls: true
+      type: vless
+      udp: true
+      uuid: a556f948-42cc-4746-9f68-9a501cf40e8b
     - alterId: 0
       cipher: auto
       name: vmess-2171554456
@@ -631,48 +648,6 @@ proxies:
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: vless-2184369509
-      network: tcp
-      port: 26105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: 5zsuzxg7e.szf-1ebtukit4v5o-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-2184369595
-      network: tcp
-      port: 26105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: oz6jrqz6e.szf-1ebtukit4v5o-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-2184369658
-      network: tcp
-      port: 26105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: hg2i436ee.szf-1ebtukit4v5o-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
       name: vless-2185170070
       network: tcp
       port: 52014
@@ -685,13 +660,81 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - name: vless-2186028261
+    - name: vless-2187978042
       network: ws
-      port: 2087
-      server: game.celvixo.ir
+      port: 443
+      server: 45.131.5.138
+      servername: kczb1ve1uaws.pages.dev
+      skip-cert-verify: false
+      tls: true
       type: vless
       udp: true
-      uuid: 04607db3-3e60-459b-a89a-1b35c5537e37
+      uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
+    - name: vless-2188475202
+      network: ws
+      port: 443
+      server: 92.53.188.141
+      servername: kczb1ve1uaws.pages.dev
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2188809925
+      network: tcp
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 168.222.66.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: vless-2189493994
+      network: ws
+      port: 443
+      server: 188.114.98.0
+      servername: kczb1ve1uaws.pages.dev
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
+    - name: vless-2189697456
+      network: ws
+      port: 443
+      server: 185.39.204.202
+      servername: vectorstats.nemoi-self.co.uk
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b4bcc5e-9191-4944-805a-5306a5546eef
+    - name: hysteria2-2189697524
+      password: 5f9bc9fb-5e7b-46de-b745-b30ebdf2827d
+      port: 443
+      server: 194.146.47.110
+      skip-cert-verify: false
+      sni: decoderkernel.newbuzideas.org
+      type: hysteria2
+    - name: hysteria2-2189698370
+      password: 5f9bc9fb-5e7b-46de-b745-b30ebdf2827d
+      port: 443
+      server: 5.175.136.248
+      skip-cert-verify: false
+      sni: parcelgamma.ratethatrestaurant.org
+      type: hysteria2
+    - cipher: aes-256-gcm
+      name: shadowsocks-2189831437
+      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+      port: 19999
+      server: leviko-tr2190.shopingggg.ir
+      type: ss
+      udp: true
 proxy-groups:
     - interval: 300
       name: auto
@@ -710,7 +753,7 @@ proxy-groups:
         - trojan-2036686053
         - trojan-2072357128
         - trojan-2074414079
-        - shadowsocks-2077026814
+        - vless-2139624313
         - vless-2157337722
         - vless-2162839444
         - vless-2165041375
@@ -726,6 +769,7 @@ proxy-groups:
         - vmess-2170934355
         - vmess-2170937758
         - vmess-2170939477
+        - vless-2171371090
         - vmess-2171554456
         - vless-2171559612
         - vless-2171923246
@@ -752,11 +796,15 @@ proxy-groups:
         - vless-2182233406
         - shadowsocks-2182505741
         - vless-2184221973
-        - vless-2184369509
-        - vless-2184369595
-        - vless-2184369658
         - vless-2185170070
-        - vless-2186028261
+        - vless-2187978042
+        - vless-2188475202
+        - vless-2188809925
+        - vless-2189493994
+        - vless-2189697456
+        - hysteria2-2189697524
+        - hysteria2-2189698370
+        - shadowsocks-2189831437
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -776,7 +824,7 @@ proxy-groups:
         - trojan-2036686053
         - trojan-2072357128
         - trojan-2074414079
-        - shadowsocks-2077026814
+        - vless-2139624313
         - vless-2157337722
         - vless-2162839444
         - vless-2165041375
@@ -792,6 +840,7 @@ proxy-groups:
         - vmess-2170934355
         - vmess-2170937758
         - vmess-2170939477
+        - vless-2171371090
         - vmess-2171554456
         - vless-2171559612
         - vless-2171923246
@@ -818,11 +867,15 @@ proxy-groups:
         - vless-2182233406
         - shadowsocks-2182505741
         - vless-2184221973
-        - vless-2184369509
-        - vless-2184369595
-        - vless-2184369658
         - vless-2185170070
-        - vless-2186028261
+        - vless-2187978042
+        - vless-2188475202
+        - vless-2188809925
+        - vless-2189493994
+        - vless-2189697456
+        - hysteria2-2189697524
+        - hysteria2-2189698370
+        - shadowsocks-2189831437
       type: select
 rules:
     - MATCH,select

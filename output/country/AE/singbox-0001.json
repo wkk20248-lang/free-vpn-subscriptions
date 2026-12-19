@@ -500,18 +500,6 @@
       "password": "d7563108-615c-4338-a7bd-77f359869a4a",
       "server": "sclass-01.catcat321.com",
       "server_port": 20123,
-      "tag": "trojan-2072357102",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "hk.catxstar.com"
-      },
-      "type": "trojan"
-    },
-    {
-      "password": "d7563108-615c-4338-a7bd-77f359869a4a",
-      "server": "sclass-01.catcat321.com",
-      "server_port": 20123,
       "tag": "trojan-2073006806",
       "tls": {
         "enabled": true,
@@ -794,6 +782,62 @@
       "uuid": "33bee56c-5708-417d-8f4a-2c132601a033"
     },
     {
+      "server": "18.66.102.11",
+      "server_port": 443,
+      "tag": "vless-2188086124",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "d1qgbph83a8fw2.cloudfront.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "transport": {
+        "headers": {
+          "Host": "d1qgbph83a8fw2.cloudfront.net"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "33bee56c-5708-417d-8f4a-2c132601a033"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "9755fuffe.szf-1ebtukit4v5o-node.552213.xyz",
+      "server_port": 13105,
+      "tag": "vless-2188475186",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg",
+          "short_id": "c6c33208"
+        },
+        "server_name": "makona.is",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
+    },
+    {
+      "server": "95.174.68.188",
+      "server_port": 14430,
+      "tag": "vless-2188712271",
+      "transport": {
+        "path": "/vless",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0"
+    },
+    {
       "interval": "5m",
       "outbounds": [
         "vless-1827150662",
@@ -836,7 +880,6 @@
         "vless-2035835603",
         "vless-2037436221",
         "vless-2037436434",
-        "trojan-2072357102",
         "trojan-2073006806",
         "trojan-2074506514",
         "trojan-2074506534",
@@ -853,7 +896,10 @@
         "vless-2184369610",
         "vless-2184369684",
         "vless-2186617654",
-        "vless-2187414100"
+        "vless-2187414100",
+        "vless-2188086124",
+        "vless-2188475186",
+        "vless-2188712271"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -902,7 +948,6 @@
         "vless-2035835603",
         "vless-2037436221",
         "vless-2037436434",
-        "trojan-2072357102",
         "trojan-2073006806",
         "trojan-2074506514",
         "trojan-2074506534",
@@ -919,7 +964,10 @@
         "vless-2184369610",
         "vless-2184369684",
         "vless-2186617654",
-        "vless-2187414100"
+        "vless-2187414100",
+        "vless-2188086124",
+        "vless-2188475186",
+        "vless-2188712271"
       ],
       "tag": "select",
       "type": "selector"
