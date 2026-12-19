@@ -17,6 +17,29 @@
       "type": "shadowsocks"
     },
     {
+      "server": "139.84.242.103",
+      "server_port": 443,
+      "tag": "vless-1853465143",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "vlso5.1d.mom",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "headers": {
+          "Host": "vlso5.1d.mom"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "a1de0630-5786-48a0-84f6-dc6f2de10d6d"
+    },
+    {
       "alter_id": 0,
       "security": "auto",
       "server": "217.217.207.8",
@@ -273,6 +296,28 @@
       "uuid": "a7c5d30b-ce9b-4e34-b5cb-66f8308790ef"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "server": "102.209.116.7",
+      "server_port": 52014,
+      "tag": "vless-2184421807",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
       "alter_id": 0,
       "security": "auto",
       "server": "217.217.207.8",
@@ -387,6 +432,7 @@
       "outbounds": [
         "shadowsocks-1827146396",
         "shadowsocks-1827146619",
+        "vless-1853465143",
         "vmess-2172650368",
         "vmess-2173243037",
         "vmess-2173363285",
@@ -403,6 +449,7 @@
         "vless-2184369619",
         "vless-2184369673",
         "vless-2184369691",
+        "vless-2184421807",
         "vmess-2184803315",
         "vless-2185131345",
         "shadowsocks-2185170162",
@@ -419,6 +466,7 @@
         "auto",
         "shadowsocks-1827146396",
         "shadowsocks-1827146619",
+        "vless-1853465143",
         "vmess-2172650368",
         "vmess-2173243037",
         "vmess-2173363285",
@@ -435,6 +483,7 @@
         "vless-2184369619",
         "vless-2184369673",
         "vless-2184369691",
+        "vless-2184421807",
         "vmess-2184803315",
         "vless-2185131345",
         "shadowsocks-2185170162",
