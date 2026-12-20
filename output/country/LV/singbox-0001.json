@@ -1,6 +1,14 @@
 {
   "outbounds": [
     {
+      "method": "aes-256-cfb",
+      "password": "37Z4TFCYhfxcpc9Q",
+      "server": "185.135.86.175",
+      "server_port": 9086,
+      "tag": "shadowsocks-1827966980",
+      "type": "shadowsocks"
+    },
+    {
       "password": "54d2f622-fd71-4f5f-8813-832b68f4ca3b",
       "server": "104.165.205.42",
       "server_port": 8443,
@@ -318,7 +326,7 @@
     {
       "server": "185.220.223.62",
       "server_port": 8443,
-      "tag": "vless-2196827820",
+      "tag": "vless-2197562335",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -334,6 +342,7 @@
     {
       "interval": "5m",
       "outbounds": [
+        "shadowsocks-1827966980",
         "hysteria2-1832881220",
         "vless-1932656566",
         "vless-1934647456",
@@ -350,7 +359,7 @@
         "vless-2132394231",
         "hysteria2-2132859552",
         "vless-2162343157",
-        "vless-2196827820"
+        "vless-2197562335"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -359,6 +368,7 @@
     {
       "outbounds": [
         "auto",
+        "shadowsocks-1827966980",
         "hysteria2-1832881220",
         "vless-1932656566",
         "vless-1934647456",
@@ -375,7 +385,7 @@
         "vless-2132394231",
         "hysteria2-2132859552",
         "vless-2162343157",
-        "vless-2196827820"
+        "vless-2197562335"
       ],
       "tag": "select",
       "type": "selector"

@@ -1,6 +1,32 @@
 {
   "outbounds": [
     {
+      "server": "188.114.99.137",
+      "server_port": 443,
+      "tag": "vless-1831111185",
+      "tls": {
+        "alpn": [
+          "h3"
+        ],
+        "enabled": true,
+        "insecure": false,
+        "server_name": "di-ana.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "headers": {
+          "Host": "di-ana.pages.dev"
+        },
+        "path": "/assets?ed=2560",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "c6d299d4-db0b-4444-8b56-b23bbdcbcd67"
+    },
+    {
       "alter_id": 0,
       "security": "auto",
       "server": "103.88.232.55",
@@ -299,18 +325,6 @@
       "server": "sclass-01.catcat321.com",
       "server_port": 20114,
       "tag": "trojan-2074507720",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "hk.catxstar.com"
-      },
-      "type": "trojan"
-    },
-    {
-      "password": "7ad79fc1-d708-45cb-8bfc-a3cbe1400957",
-      "server": "sclass-01.catcat321.com",
-      "server_port": 20114,
-      "tag": "trojan-2074507782",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -1299,20 +1313,23 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "password": "50e5a764-4a91-477a-b7be-79a75a63feeb",
-      "server": "5.175.138.225",
-      "server_port": 443,
-      "tag": "hysteria2-2196061788",
+      "alter_id": 0,
+      "security": "auto",
+      "server": "151.245.115.8",
+      "server_port": 1270,
+      "tag": "vmess-2197334072",
       "tls": {
         "enabled": true,
-        "insecure": false,
-        "server_name": "www.braziltoday.net"
+        "insecure": true,
+        "server_name": "151.245.115.8"
       },
-      "type": "hysteria2"
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
       "interval": "5m",
       "outbounds": [
+        "vless-1831111185",
         "vmess-1961366582",
         "vmess-1971566632",
         "vmess-1973548010",
@@ -1334,7 +1351,6 @@
         "trojan-2073006828",
         "vmess-2074373121",
         "trojan-2074507720",
-        "trojan-2074507782",
         "vmess-2075660551",
         "vmess-2075891886",
         "vmess-2075891910",
@@ -1397,7 +1413,7 @@
         "vmess-2194603065",
         "vmess-2195287347",
         "vmess-2195713794",
-        "hysteria2-2196061788"
+        "vmess-2197334072"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -1406,6 +1422,7 @@
     {
       "outbounds": [
         "auto",
+        "vless-1831111185",
         "vmess-1961366582",
         "vmess-1971566632",
         "vmess-1973548010",
@@ -1427,7 +1444,6 @@
         "trojan-2073006828",
         "vmess-2074373121",
         "trojan-2074507720",
-        "trojan-2074507782",
         "vmess-2075660551",
         "vmess-2075891886",
         "vmess-2075891910",
@@ -1490,7 +1506,7 @@
         "vmess-2194603065",
         "vmess-2195287347",
         "vmess-2195713794",
-        "hysteria2-2196061788"
+        "vmess-2197334072"
       ],
       "tag": "select",
       "type": "selector"

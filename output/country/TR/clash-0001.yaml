@@ -7,6 +7,14 @@ proxies:
       sni: hk.catxstar.com
       type: trojan
       udp: true
+    - name: trojan-2014181273
+      password: d7563108-615c-4338-a7bd-77f359869a4a
+      port: 20027
+      server: sclass-b1.catcat321.com
+      skip-cert-verify: true
+      sni: hk.catxstar.com
+      type: trojan
+      udp: true
     - name: trojan-2016406696
       password: d7563108-615c-4338-a7bd-77f359869a4a
       port: 20027
@@ -29,14 +37,6 @@ proxies:
       server: sclass-b1.catcat321.com
       skip-cert-verify: true
       sni: ""
-      type: trojan
-      udp: true
-    - name: trojan-2021607534
-      password: d7563108-615c-4338-a7bd-77f359869a4a
-      port: 20027
-      server: sclass-b1.catcat321.com
-      skip-cert-verify: true
-      sni: sclass-b1.catcat321.com
       type: trojan
       udp: true
     - name: trojan-2021830993
@@ -639,26 +639,6 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - name: vless-2187978042
-      network: ws
-      port: 443
-      server: 45.131.5.138
-      servername: kczb1ve1uaws.pages.dev
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
-    - name: vless-2188475202
-      network: ws
-      port: 443
-      server: 92.53.188.141
-      servername: kczb1ve1uaws.pages.dev
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
       name: vless-2188809925
@@ -673,16 +653,6 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - name: vless-2189493994
-      network: ws
-      port: 443
-      server: 188.114.98.0
-      servername: kczb1ve1uaws.pages.dev
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
       name: vless-2189697518
@@ -703,13 +673,6 @@ proxies:
       server: 194.146.47.110
       skip-cert-verify: false
       sni: decoderkernel.newbuzideas.org
-      type: hysteria2
-    - name: hysteria2-2189698370
-      password: 5f9bc9fb-5e7b-46de-b745-b30ebdf2827d
-      port: 443
-      server: 5.175.136.248
-      skip-cert-verify: false
-      sni: parcelgamma.ratethatrestaurant.org
       type: hysteria2
     - cipher: aes-256-gcm
       name: shadowsocks-2189831437
@@ -780,16 +743,6 @@ proxies:
       type: vless
       udp: true
       uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
-    - name: vless-2195279184
-      network: ws
-      port: 443
-      server: 5.175.136.44
-      servername: homeindigo.comparecarprices.org
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 474782bd-2aa0-4657-be18-c0ad6e8154ee
     - flow: xtls-rprx-vision
       name: vless-2195285371
       network: tcp
@@ -856,13 +809,16 @@ proxies:
       type: vless
       udp: true
       uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
-    - name: vless-2196062545
-      network: ws
-      port: 2087
-      server: game.celvixo.ir
+    - name: vless-2196100676
+      network: tcp
+      port: 8443
+      server: 193.42.127.83
+      servername: 193.42.127.83
+      skip-cert-verify: false
+      tls: true
       type: vless
       udp: true
-      uuid: 1fb5f00a-6324-4a60-7fe6-60f7c1d04e8f
+      uuid: 58d748a2-496e-4fe8-b308-34c531db2fd5
     - name: vless-2196183316
       network: tcp
       port: 8443
@@ -895,16 +851,16 @@ proxies:
       type: vless
       udp: true
       uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
-    - name: vless-2196875445
-      network: ws
-      port: 443
-      server: 45.81.58.207
-      servername: kczb1ve1uaws.pages.dev
+    - name: vless-2196959780
+      network: tcp
+      port: 8443
+      server: 193.42.127.83
+      servername: 193.42.127.83
       skip-cert-verify: false
       tls: true
       type: vless
       udp: true
-      uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
+      uuid: 58d748a2-496e-4fe8-b308-34c531db2fd5
     - flow: xtls-rprx-vision
       name: vless-2196960573
       network: tcp
@@ -927,35 +883,70 @@ proxies:
       type: vless
       udp: true
       uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
-    - name: vless-2197048562
-      network: ws
+    - name: vless-2197518740
+      network: tcp
+      port: 57231
+      server: 87.76.154.28
+      type: vless
+      udp: true
+      uuid: c34a41b6-598f-46ac-bea3-8b39a906f922
+    - flow: xtls-rprx-vision
+      name: vless-2197569884
+      network: raw
       port: 443
-      server: 103.169.142.174
-      servername: kczb1ve1uaws.pages.dev
+      server: fa4fa90a22.xorvia.ir
+      servername: rcnlhy.qevdul.ir
       skip-cert-verify: false
       tls: true
       type: vless
       udp: true
-      uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
-    - name: vless-2197051396
-      network: ws
-      port: 443
-      server: 45.131.6.53
-      servername: kczb1ve1uaws.pages.dev
+      uuid: 7b7eb5c3-dc0c-4001-ac34-1aabea0cbe30
+    - name: vless-2198253326
+      network: tcp
+      port: 8443
+      server: 193.42.127.83
+      servername: ""
       skip-cert-verify: false
       tls: true
       type: vless
       udp: true
-      uuid: 50414e45-4c5f-5a45-5553-434c6579f1c8
+      uuid: 58d748a2-496e-4fe8-b308-34c531db2fd5
+    - name: vless-2198409669
+      network: tcp
+      port: 8443
+      server: 193.42.127.83
+      servername: 193.42.127.83
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 58d748a2-496e-4fe8-b308-34c531db2fd5
+    - name: vless-2199018668
+      network: tcp
+      port: 8443
+      server: 193.42.127.83
+      servername: 193.42.127.83
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 58d748a2-496e-4fe8-b308-34c531db2fd5
+    - name: vless-2199368825
+      network: tcp
+      port: 57231
+      server: 87.76.154.28
+      type: vless
+      udp: true
+      uuid: c34a41b6-598f-46ac-bea3-8b39a906f922
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
         - trojan-2014175501
+        - trojan-2014181273
         - trojan-2016406696
         - trojan-2017109481
         - trojan-2021093406
-        - trojan-2021607534
         - trojan-2021830993
         - trojan-2021830995
         - trojan-2023409983
@@ -1007,45 +998,44 @@ proxy-groups:
         - vless-2182233406
         - vless-2184221973
         - vless-2185170070
-        - vless-2187978042
-        - vless-2188475202
         - vless-2188809925
-        - vless-2189493994
         - vless-2189697518
         - hysteria2-2189697524
-        - hysteria2-2189698370
         - shadowsocks-2189831437
         - vless-2192431024
         - vmess-2194212838
         - vless-2194779105
         - vless-2194988784
         - vless-2195279178
-        - vless-2195279184
         - vless-2195285371
         - vless-2195416791
         - vless-2195455790
         - vless-2195654535
         - vless-2195654543
         - vless-2195654555
-        - vless-2196062545
+        - vless-2196100676
         - vless-2196183316
         - vless-2196287104
         - vless-2196359368
-        - vless-2196875445
+        - vless-2196959780
         - vless-2196960573
         - vless-2196960632
-        - vless-2197048562
-        - vless-2197051396
+        - vless-2197518740
+        - vless-2197569884
+        - vless-2198253326
+        - vless-2198409669
+        - vless-2199018668
+        - vless-2199368825
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
         - trojan-2014175501
+        - trojan-2014181273
         - trojan-2016406696
         - trojan-2017109481
         - trojan-2021093406
-        - trojan-2021607534
         - trojan-2021830993
         - trojan-2021830995
         - trojan-2023409983
@@ -1097,35 +1087,34 @@ proxy-groups:
         - vless-2182233406
         - vless-2184221973
         - vless-2185170070
-        - vless-2187978042
-        - vless-2188475202
         - vless-2188809925
-        - vless-2189493994
         - vless-2189697518
         - hysteria2-2189697524
-        - hysteria2-2189698370
         - shadowsocks-2189831437
         - vless-2192431024
         - vmess-2194212838
         - vless-2194779105
         - vless-2194988784
         - vless-2195279178
-        - vless-2195279184
         - vless-2195285371
         - vless-2195416791
         - vless-2195455790
         - vless-2195654535
         - vless-2195654543
         - vless-2195654555
-        - vless-2196062545
+        - vless-2196100676
         - vless-2196183316
         - vless-2196287104
         - vless-2196359368
-        - vless-2196875445
+        - vless-2196959780
         - vless-2196960573
         - vless-2196960632
-        - vless-2197048562
-        - vless-2197051396
+        - vless-2197518740
+        - vless-2197569884
+        - vless-2198253326
+        - vless-2198409669
+        - vless-2199018668
+        - vless-2199368825
       type: select
 rules:
     - MATCH,select

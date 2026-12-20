@@ -167,14 +167,6 @@ proxies:
       sni: ""
       type: trojan
       udp: true
-    - name: trojan-2069542432
-      password: d7563108-615c-4338-a7bd-77f359869a4a
-      port: 20051
-      server: 157.254.38.210
-      skip-cert-verify: true
-      sni: ""
-      type: trojan
-      udp: true
     - name: trojan-2070471905
       password: d9064589-74af-432a-9390-5d8a9da281bf
       port: 20051
@@ -345,6 +337,42 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - alterId: 0
+      cipher: auto
+      name: vmess-2197299894
+      network: tcp
+      port: 11371
+      server: 31.57.98.6
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2198264468
+      network: tcp
+      port: 11371
+      server: 31.57.98.6
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2198270926
+      network: tcp
+      port: 11371
+      server: 31.57.98.6
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
@@ -370,7 +398,6 @@ proxy-groups:
         - trojan-2067641193
         - trojan-2068602518
         - trojan-2069542421
-        - trojan-2069542432
         - trojan-2070471905
         - trojan-2071485018
         - trojan-2073006667
@@ -388,6 +415,9 @@ proxy-groups:
         - shadowsocks-2193746933
         - shadowsocks-2193746984
         - vless-2194974096
+        - vmess-2197299894
+        - vmess-2198264468
+        - vmess-2198270926
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -414,7 +444,6 @@ proxy-groups:
         - trojan-2067641193
         - trojan-2068602518
         - trojan-2069542421
-        - trojan-2069542432
         - trojan-2070471905
         - trojan-2071485018
         - trojan-2073006667
@@ -432,6 +461,9 @@ proxy-groups:
         - shadowsocks-2193746933
         - shadowsocks-2193746984
         - vless-2194974096
+        - vmess-2197299894
+        - vmess-2198264468
+        - vmess-2198270926
       type: select
 rules:
     - MATCH,select
