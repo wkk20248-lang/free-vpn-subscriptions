@@ -181,6 +181,15 @@ proxies:
       uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
     - alterId: 0
       cipher: auto
+      name: vmess-1856394330
+      network: ws
+      port: 80
+      server: 38.107.234.57
+      type: vmess
+      udp: true
+      uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+    - alterId: 0
+      cipher: auto
       name: vmess-1870701049
       network: ws
       port: 80
@@ -291,6 +300,16 @@ proxies:
       type: vless
       udp: true
       uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
+    - name: vless-2009385896
+      network: ws
+      port: 8443
+      server: 38.107.234.57
+      servername: 3h-kazakhstan1.09vpn.com
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
     - name: vless-2029248082
       network: ws
       port: 8443
@@ -366,15 +385,6 @@ proxies:
       type: vless
       udp: true
       uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
-    - alterId: 0
-      cipher: auto
-      name: vmess-2084892642
-      network: ws
-      port: 80
-      server: 3h-kazakhstan1.09vpn.com
-      type: vmess
-      udp: true
-      uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
     - name: vless-2091400673
       network: ws
       port: 8443
@@ -437,16 +447,20 @@ proxies:
       type: vless
       udp: true
       uuid: 345cb1b7-b96d-4933-8a69-67ad563a0264
-    - name: vless-2192591825
-      network: ws
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: vless-2189698458
+      network: tcp
       port: 443
-      server: 144.31.2.103
-      servername: voucherslice.newbuzideas.org
-      skip-cert-verify: false
+      reality-opts:
+        public-key: NHwkB-GPCyHwfUUusAll9OxB9PHpK8LzGFjNvc1wSEM
+        short-id: 9141a2d41d3b968f
+      server: 46.8.79.62
+      servername: tent.clubster.org.uk
       tls: true
       type: vless
       udp: true
-      uuid: b4c02549-2aba-0002-a426-98f076b23a44
+      uuid: d433cd75-f7fd-4e95-b4c2-082c2649c324
     - name: vless-2193402982
       network: ws
       port: 8443
@@ -510,30 +524,6 @@ proxies:
       type: vless
       udp: true
       uuid: d028b600-c9ec-413e-afe2-015e40ce1a47
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2195654591
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: NHwkB-GPCyHwfUUusAll9OxB9PHpK8LzGFjNvc1wSEM
-        short-id: 9141a2d41d3b968f
-      server: 46.8.79.62
-      servername: tent.clubster.org.uk
-      tls: true
-      type: vless
-      udp: true
-      uuid: 8f489265-e43e-4d42-b0a9-91690679a17f
-    - name: vless-2196960627
-      network: ws
-      port: 443
-      server: 144.31.2.103
-      servername: voucherslice.newbuzideas.org
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: b8933337-af4a-0002-b8f5-7912bc7f7b31
     - flow: xtls-rprx-vision
       name: vless-2197300962
       network: tcp
@@ -569,6 +559,7 @@ proxy-groups:
         - vmess-1853975705
         - vmess-1853975712
         - vmess-1856261758
+        - vmess-1856394330
         - vmess-1870701049
         - vmess-1870701259
         - vmess-1875791287
@@ -581,6 +572,7 @@ proxy-groups:
         - vmess-1975440509
         - vless-1999385426
         - vless-2001094088
+        - vless-2009385896
         - vless-2029248082
         - vmess-2029559529
         - vmess-2062924075
@@ -589,21 +581,18 @@ proxy-groups:
         - vmess-2076532040
         - vmess-2081190515
         - vless-2081523359
-        - vmess-2084892642
         - vless-2091400673
         - vless-2095114708
         - vless-2113272756
         - vmess-2149696712
         - vmess-2152786759
         - vless-2189697500
-        - vless-2192591825
+        - vless-2189698458
         - vless-2193402982
         - vless-2194648447
         - vless-2195653634
         - vless-2195653635
         - vless-2195654579
-        - vless-2195654591
-        - vless-2196960627
         - vless-2197300962
       type: url-test
       url: https://www.gstatic.com/generate_204
@@ -630,6 +619,7 @@ proxy-groups:
         - vmess-1853975705
         - vmess-1853975712
         - vmess-1856261758
+        - vmess-1856394330
         - vmess-1870701049
         - vmess-1870701259
         - vmess-1875791287
@@ -642,6 +632,7 @@ proxy-groups:
         - vmess-1975440509
         - vless-1999385426
         - vless-2001094088
+        - vless-2009385896
         - vless-2029248082
         - vmess-2029559529
         - vmess-2062924075
@@ -650,21 +641,18 @@ proxy-groups:
         - vmess-2076532040
         - vmess-2081190515
         - vless-2081523359
-        - vmess-2084892642
         - vless-2091400673
         - vless-2095114708
         - vless-2113272756
         - vmess-2149696712
         - vmess-2152786759
         - vless-2189697500
-        - vless-2192591825
+        - vless-2189698458
         - vless-2193402982
         - vless-2194648447
         - vless-2195653634
         - vless-2195653635
         - vless-2195654579
-        - vless-2195654591
-        - vless-2196960627
         - vless-2197300962
       type: select
 rules:

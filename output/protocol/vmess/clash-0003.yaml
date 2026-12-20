@@ -1,6 +1,18 @@
 proxies:
     - alterId: 0
       cipher: none
+      name: vmess-2174587083
+      network: tcp
+      port: 1270
+      server: 169.197.142.68
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: none
       name: vmess-2174587084
       network: tcp
       port: 1270
@@ -12898,18 +12910,6 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: vmess-2178356573
-      network: tcp
-      port: 1270
-      server: 185.204.92.17
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
       name: vmess-2178356574
       network: tcp
       port: 11371
@@ -23961,6 +23961,7 @@ proxy-groups:
     - interval: 300
       name: auto
       proxies:
+        - vmess-2174587083
         - vmess-2174587084
         - vmess-2174588108
         - vmess-2174588113
@@ -25038,7 +25039,6 @@ proxy-groups:
         - vmess-2178356570
         - vmess-2178356571
         - vmess-2178356572
-        - vmess-2178356573
         - vmess-2178356574
         - vmess-2178356575
         - vmess-2178356576
@@ -25966,6 +25966,7 @@ proxy-groups:
     - name: select
       proxies:
         - auto
+        - vmess-2174587083
         - vmess-2174587084
         - vmess-2174588108
         - vmess-2174588113
@@ -27043,7 +27044,6 @@ proxy-groups:
         - vmess-2178356570
         - vmess-2178356571
         - vmess-2178356572
-        - vmess-2178356573
         - vmess-2178356574
         - vmess-2178356575
         - vmess-2178356576

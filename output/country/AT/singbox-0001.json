@@ -9,6 +9,18 @@
       "type": "shadowsocks"
     },
     {
+      "password": "63872b0d-87dd-4474-b690-92773af2922e",
+      "server": "157.254.38.210",
+      "server_port": 20070,
+      "tag": "trojan-1827937235",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "sg.catxstar.com"
+      },
+      "type": "trojan"
+    },
+    {
       "method": "chacha20-ietf-poly1305",
       "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx",
       "server": "152.53.1.57",
@@ -570,6 +582,20 @@
       "server": "31.77.117.17",
       "server_port": 1270,
       "tag": "vmess-2171699234",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "31.77.117.17",
+      "server_port": 1270,
+      "tag": "vmess-2171835958",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -3254,28 +3280,6 @@
     },
     {
       "flow": "xtls-rprx-vision",
-      "server": "50.7.115.37",
-      "server_port": 443,
-      "tag": "vless-2197564327",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "reality": {
-          "enabled": true,
-          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "short_id": "a8"
-        },
-        "server_name": "donaugrid.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "4eda3ba6-381e-47b0-b128-3f59d2daca08"
-    },
-    {
-      "flow": "xtls-rprx-vision",
       "server": "82.110.60.25",
       "server_port": 52014,
       "tag": "vless-2198324647",
@@ -3317,28 +3321,6 @@
       },
       "type": "vless",
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "donaugrid.top",
-      "server_port": 443,
-      "tag": "vless-2198424944",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "reality": {
-          "enabled": true,
-          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
-          "short_id": "a8"
-        },
-        "server_name": "donaugrid.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "3e49b804-7a99-4243-8e6f-ee18b00aaf29"
     },
     {
       "flow": "xtls-rprx-vision",
@@ -3399,29 +3381,6 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
-      "server": "78.159.245.208",
-      "server_port": 443,
-      "tag": "vless-2199288763",
-      "tls": {
-        "alpn": [
-          "http/1.1"
-        ],
-        "enabled": true,
-        "insecure": false,
-        "server_name": "msk-de.avara.fit",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "path": "/api/v1/stream/telemetry",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "f9e003f0-39fd-4ea8-9b3e-9dd32769eb55"
-    },
-    {
       "alter_id": 0,
       "security": "auto",
       "server": "82.110.60.60",
@@ -3436,9 +3395,54 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "server": "donaugrid.top",
+      "server_port": 443,
+      "tag": "vless-2200069967",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
+        },
+        "server_name": "donaugrid.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "7dc04a39-b907-43bd-b227-9c7de6a36407"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "donaugrid.top",
+      "server_port": 443,
+      "tag": "vless-2201033763",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+          "short_id": "a8"
+        },
+        "server_name": "donaugrid.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "202cabf5-3b83-4a32-8d8a-c675f63d5037"
+    },
+    {
       "interval": "5m",
       "outbounds": [
         "shadowsocks-1827147826",
+        "trojan-1827937235",
         "shadowsocks-1955228289",
         "vmess-1973547975",
         "vmess-1973548263",
@@ -3479,6 +3483,7 @@
         "vmess-2171222525",
         "vmess-2171647020",
         "vmess-2171699234",
+        "vmess-2171835958",
         "vmess-2171893825",
         "vmess-2172268269",
         "vmess-2173415913",
@@ -3643,15 +3648,14 @@
         "vmess-2196269939",
         "vless-2196864428",
         "vless-2196960586",
-        "vless-2197564327",
         "vless-2198324647",
         "vless-2198324689",
-        "vless-2198424944",
         "vless-2199003781",
         "vmess-2199079434",
         "vless-2199092786",
-        "vless-2199288763",
-        "vmess-2199366393"
+        "vmess-2199366393",
+        "vless-2200069967",
+        "vless-2201033763"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -3661,6 +3665,7 @@
       "outbounds": [
         "auto",
         "shadowsocks-1827147826",
+        "trojan-1827937235",
         "shadowsocks-1955228289",
         "vmess-1973547975",
         "vmess-1973548263",
@@ -3701,6 +3706,7 @@
         "vmess-2171222525",
         "vmess-2171647020",
         "vmess-2171699234",
+        "vmess-2171835958",
         "vmess-2171893825",
         "vmess-2172268269",
         "vmess-2173415913",
@@ -3865,15 +3871,14 @@
         "vmess-2196269939",
         "vless-2196864428",
         "vless-2196960586",
-        "vless-2197564327",
         "vless-2198324647",
         "vless-2198324689",
-        "vless-2198424944",
         "vless-2199003781",
         "vmess-2199079434",
         "vless-2199092786",
-        "vless-2199288763",
-        "vmess-2199366393"
+        "vmess-2199366393",
+        "vless-2200069967",
+        "vless-2201033763"
       ],
       "tag": "select",
       "type": "selector"

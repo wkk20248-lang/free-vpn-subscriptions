@@ -755,6 +755,55 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2200069407
+      network: tcp
+      port: 1270
+      server: 158.173.18.8
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2200519378
+      network: tcp
+      port: 1270
+      server: 158.173.18.208
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - client-fingerprint: firefox
+      name: vless-2200830853
+      network: tcp
+      port: 2053
+      reality-opts:
+        public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
+        short-id: 3611e663b53177f2
+      server: 46.250.240.80
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 85d72005-1b03-442e-b7db-c5c72caac94e
+    - alterId: 0
+      cipher: auto
+      name: vmess-2200851662
+      network: tcp
+      port: 1270
+      server: 158.173.18.8
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
@@ -838,6 +887,10 @@ proxy-groups:
         - trojan-2196106563
         - vmess-2197533843
         - vmess-2199366404
+        - vmess-2200069407
+        - vmess-2200519378
+        - vless-2200830853
+        - vmess-2200851662
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -922,6 +975,10 @@ proxy-groups:
         - trojan-2196106563
         - vmess-2197533843
         - vmess-2199366404
+        - vmess-2200069407
+        - vmess-2200519378
+        - vless-2200830853
+        - vmess-2200851662
       type: select
 rules:
     - MATCH,select
