@@ -86,6 +86,15 @@ proxies:
       uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
     - alterId: 0
       cipher: auto
+      name: vmess-1854343766
+      network: raw
+      port: 10000
+      server: 47.250.135.244
+      type: vmess
+      udp: true
+      uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+    - alterId: 0
+      cipher: auto
       name: vmess-1864907658
       network: raw
       port: 10000
@@ -134,6 +143,15 @@ proxies:
       sni: moltbot.doctoroyy.net
       type: trojan
       udp: true
+    - alterId: 0
+      cipher: auto
+      name: vmess-2114223947
+      network: tcp
+      port: 10000
+      server: 47.250.135.244
+      type: vmess
+      udp: true
+      uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
     - alterId: 0
       cipher: auto
       name: vmess-2131711969
@@ -216,34 +234,6 @@ proxies:
       type: vmess
       udp: true
       uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2193402977
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: 8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g
-        short-id: d775f62d2182fd20
-      server: 107.149.188.123
-      servername: www.17173.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: e13ff430-227d-4a6b-b890-20a0851699b9
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2193402979
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
-        short-id: 8bf0455972fa9141
-      server: 104.233.251.133
-      servername: www.17173.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 9bb36b9e-5873-4a52-89be-e0d1f40f0b76
     - alterId: 0
       cipher: auto
       name: vmess-2194677139
@@ -256,6 +246,13 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - cipher: aes-256-cfb
+      name: shadowsocks-2194690044
+      password: amazonskr05
+      port: 443
+      server: 47.254.207.124
+      type: ss
+      udp: true
 proxy-groups:
     - interval: 300
       name: auto
@@ -270,12 +267,14 @@ proxy-groups:
         - trojan-1853338708
         - vmess-1853350294
         - vmess-1854042048
+        - vmess-1854343766
         - vmess-1864907658
         - vmess-1985993265
         - trojan-2073006847
         - trojan-2078972380
         - trojan-2078972409
         - trojan-2078972431
+        - vmess-2114223947
         - vmess-2131711969
         - trojan-2145611522
         - vmess-2154026991
@@ -286,9 +285,8 @@ proxy-groups:
         - shadowsocks-2173670049
         - vmess-2191997554
         - vmess-2192162583
-        - vless-2193402977
-        - vless-2193402979
         - vmess-2194677139
+        - shadowsocks-2194690044
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -304,12 +302,14 @@ proxy-groups:
         - trojan-1853338708
         - vmess-1853350294
         - vmess-1854042048
+        - vmess-1854343766
         - vmess-1864907658
         - vmess-1985993265
         - trojan-2073006847
         - trojan-2078972380
         - trojan-2078972409
         - trojan-2078972431
+        - vmess-2114223947
         - vmess-2131711969
         - trojan-2145611522
         - vmess-2154026991
@@ -320,9 +320,8 @@ proxy-groups:
         - shadowsocks-2173670049
         - vmess-2191997554
         - vmess-2192162583
-        - vless-2193402977
-        - vless-2193402979
         - vmess-2194677139
+        - shadowsocks-2194690044
       type: select
 rules:
     - MATCH,select
