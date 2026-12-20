@@ -1,6 +1,29 @@
 {
   "outbounds": [
     {
+      "server": "173.242.63.235",
+      "server_port": 8443,
+      "tag": "vless-2012879228",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "vp4.1145678.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "headers": {
+          "Host": "vp4.1145678.xyz"
+        },
+        "path": "/wenku/comics",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    },
+    {
       "method": "chacha20-ietf-poly1305",
       "password": "QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e",
       "server": "194.38.23.137",
@@ -465,18 +488,6 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
-      "password": "15d2732f-8431-5ecb-a461-948f75a6b041",
-      "server": "122.9.212.100",
-      "server_port": 3110,
-      "tag": "trojan-2186810928",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "bua01.bbprovm.com"
-      },
-      "type": "trojan"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "server": "leviko-ua6265.shopingggg.ir",
       "server_port": 52014,
@@ -581,24 +592,57 @@
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "kif.talachandnimhub-net.ir",
-      "server_port": 1021,
-      "tag": "vmess-2194962011",
+      "server": "178.94.237.8",
+      "server_port": 1270,
+      "tag": "vmess-2195657072",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "xmfhlpy.com"
+      },
       "type": "vmess",
-      "uuid": "8b4ec957-88cc-4c72-b5a7-11945d0f6f7a"
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
       "alter_id": 0,
       "security": "auto",
-      "server": "kif.talachandnimhub-net.ir",
-      "server_port": 1021,
-      "tag": "vmess-2194988774",
+      "server": "178.94.237.8",
+      "server_port": 1270,
+      "tag": "vmess-2196062547",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      },
       "type": "vmess",
-      "uuid": "8b4ec957-88cc-4c72-b5a7-11945d0f6f7a"
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "leviko-ua6265.shopingggg.ir",
+      "server_port": 52014,
+      "tag": "vless-2196137161",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
       "interval": "5m",
       "outbounds": [
+        "vless-2012879228",
         "shadowsocks-2140019148",
         "shadowsocks-2170321902",
         "shadowsocks-2176858592",
@@ -625,14 +669,14 @@
         "vless-2186636050",
         "vless-2186668383",
         "vless-2186680083",
-        "trojan-2186810928",
         "vless-2187093665",
         "vless-2188809039",
         "vless-2189697553",
         "vmess-2190868931",
         "vless-2194617037",
-        "vmess-2194962011",
-        "vmess-2194988774"
+        "vmess-2195657072",
+        "vmess-2196062547",
+        "vless-2196137161"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -641,6 +685,7 @@
     {
       "outbounds": [
         "auto",
+        "vless-2012879228",
         "shadowsocks-2140019148",
         "shadowsocks-2170321902",
         "shadowsocks-2176858592",
@@ -667,14 +712,14 @@
         "vless-2186636050",
         "vless-2186668383",
         "vless-2186680083",
-        "trojan-2186810928",
         "vless-2187093665",
         "vless-2188809039",
         "vless-2189697553",
         "vmess-2190868931",
         "vless-2194617037",
-        "vmess-2194962011",
-        "vmess-2194988774"
+        "vmess-2195657072",
+        "vmess-2196062547",
+        "vless-2196137161"
       ],
       "tag": "select",
       "type": "selector"

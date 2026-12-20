@@ -1,21 +1,28 @@
 {
   "outbounds": [
     {
-      "password": "HOGEwIs4EL9KtJ8f",
-      "server": "130.94.26.110",
-      "server_port": 46001,
-      "tag": "hysteria2-2193402984",
+      "server": "95.130.84.36",
+      "server_port": 8443,
+      "tag": "vless-1874150445",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "kh3.nebulacloud.win"
+        "server_name": "aio.eth0.dpdns.org"
       },
-      "type": "hysteria2"
+      "transport": {
+        "headers": {
+          "Host": "aio.eth0.dpdns.org"
+        },
+        "path": "/aioproxybot/94.23.144.99-2053",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "8d42d29a-ed53-4684-a9ff-6b33826149de"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "hysteria2-2193402984"
+        "vless-1874150445"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -24,7 +31,7 @@
     {
       "outbounds": [
         "auto",
-        "hysteria2-2193402984"
+        "vless-1874150445"
       ],
       "tag": "select",
       "type": "selector"

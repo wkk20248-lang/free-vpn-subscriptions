@@ -28,13 +28,6 @@ proxies:
       type: vless
       udp: true
       uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
-    - name: vless-2145248474
-      network: ws
-      port: 80
-      server: aisplay.ais.co.th
-      type: vless
-      udp: true
-      uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
     - name: vless-2162309874
       network: ws
       port: 80
@@ -84,13 +77,13 @@ proxies:
       type: vless
       udp: true
       uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-    - cipher: chacha20-ietf-poly1305
-      name: shadowsocks-2193994424
-      password: z0yG1e2FtX8VY5hGLy8G9-GApfDmD7--
-      port: 2053
-      server: 45.154.24.189
-      type: ss
+    - name: vless-2191138696
+      network: ws
+      port: 80
+      server: 143.204.1.73
+      type: vless
       udp: true
+      uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
 proxy-groups:
     - interval: 300
       name: auto
@@ -99,7 +92,6 @@ proxy-groups:
         - vless-2135999792
         - vless-2140398669
         - vless-2143625204
-        - vless-2145248474
         - vless-2162309874
         - vless-2165026346
         - vless-2169036132
@@ -107,7 +99,7 @@ proxy-groups:
         - vless-2172663488
         - vless-2174519151
         - vless-2183261651
-        - shadowsocks-2193994424
+        - vless-2191138696
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -117,7 +109,6 @@ proxy-groups:
         - vless-2135999792
         - vless-2140398669
         - vless-2143625204
-        - vless-2145248474
         - vless-2162309874
         - vless-2165026346
         - vless-2169036132
@@ -125,7 +116,7 @@ proxy-groups:
         - vless-2172663488
         - vless-2174519151
         - vless-2183261651
-        - shadowsocks-2193994424
+        - vless-2191138696
       type: select
 rules:
     - MATCH,select

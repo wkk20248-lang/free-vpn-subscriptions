@@ -1,6 +1,25 @@
 {
   "outbounds": [
     {
+      "password": "f426d3c9-fb43-43c0-868b-898dfa451a74",
+      "server": "194.5.98.83",
+      "server_port": 8443,
+      "tag": "trojan-2129793439",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "likejennie.pages.dev"
+      },
+      "transport": {
+        "headers": {
+          "Host": "likejennie.pages.dev"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "trojan"
+    },
+    {
       "flow": "xtls-rprx-vision",
       "server": "82.40.51.16",
       "server_port": 52014,
@@ -1080,6 +1099,28 @@
     },
     {
       "flow": "xtls-rprx-vision",
+      "server": "82.47.148.7",
+      "server_port": 52014,
+      "tag": "vless-2188048463",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "flow": "xtls-rprx-vision",
       "server": "84.75.165.25",
       "server_port": 52014,
       "tag": "vless-2188305604",
@@ -1315,18 +1356,26 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "93.177.115.6",
-      "server_port": 11371,
-      "tag": "vmess-2194973267",
+      "flow": "xtls-rprx-vision",
+      "server": "202.50.253.124",
+      "server_port": 52014,
+      "tag": "vless-2194974085",
       "tls": {
         "enabled": true,
         "insecure": true,
-        "server_name": "xmfhlpy.com"
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
       },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
       "alter_id": 0,
@@ -1379,8 +1428,45 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "84.75.165.8",
+      "server_port": 1270,
+      "tag": "vmess-2195720797",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "82.40.51.7",
+      "server_port": 52014,
+      "tag": "vless-2196960597",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
       "interval": "5m",
       "outbounds": [
+        "trojan-2129793439",
         "vless-2169848533",
         "vless-2169888572",
         "vmess-2170337369",
@@ -1444,6 +1530,7 @@
         "vmess-2186972870",
         "vmess-2186972873",
         "vless-2187702778",
+        "vless-2188048463",
         "vless-2188305604",
         "vmess-2188305900",
         "vmess-2190205337",
@@ -1458,10 +1545,12 @@
         "vmess-2193746947",
         "vmess-2193746950",
         "vless-2194617030",
-        "vmess-2194973267",
+        "vless-2194974085",
         "vmess-2194974092",
         "vmess-2195268666",
-        "vmess-2195268692"
+        "vmess-2195268692",
+        "vmess-2195720797",
+        "vless-2196960597"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -1470,6 +1559,7 @@
     {
       "outbounds": [
         "auto",
+        "trojan-2129793439",
         "vless-2169848533",
         "vless-2169888572",
         "vmess-2170337369",
@@ -1533,6 +1623,7 @@
         "vmess-2186972870",
         "vmess-2186972873",
         "vless-2187702778",
+        "vless-2188048463",
         "vless-2188305604",
         "vmess-2188305900",
         "vmess-2190205337",
@@ -1547,10 +1638,12 @@
         "vmess-2193746947",
         "vmess-2193746950",
         "vless-2194617030",
-        "vmess-2194973267",
+        "vless-2194974085",
         "vmess-2194974092",
         "vmess-2195268666",
-        "vmess-2195268692"
+        "vmess-2195268692",
+        "vmess-2195720797",
+        "vless-2196960597"
       ],
       "tag": "select",
       "type": "selector"
