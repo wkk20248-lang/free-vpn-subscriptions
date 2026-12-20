@@ -345,36 +345,6 @@ proxies:
       type: vless
       udp: true
       uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-    - name: vless-2178248671
-      network: ws
-      port: 443
-      server: 18.66.102.11
-      servername: d1qgbph83a8fw2.cloudfront.net
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 33bee56c-5708-417d-8f4a-2c132601a033
-    - name: vless-2178348455
-      network: ws
-      port: 443
-      server: 18.66.102.11
-      servername: d1qgbph83a8fw2.cloudfront.net
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 33bee56c-5708-417d-8f4a-2c132601a033
-    - name: vless-2182115850
-      network: ws
-      port: 443
-      server: 18.66.102.11
-      servername: d1qgbph83a8fw2.cloudfront.net
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 33bee56c-5708-417d-8f4a-2c132601a033
     - name: vless-2186617654
       network: ws
       port: 22573
@@ -382,16 +352,6 @@ proxies:
       type: vless
       udp: true
       uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-    - name: vless-2188086124
-      network: ws
-      port: 443
-      server: 18.66.102.11
-      servername: d1qgbph83a8fw2.cloudfront.net
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 33bee56c-5708-417d-8f4a-2c132601a033
     - name: vless-2188712271
       network: ws
       port: 14430
@@ -399,16 +359,6 @@ proxies:
       type: vless
       udp: true
       uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-    - name: vless-2191139576
-      network: ws
-      port: 443
-      server: 18.66.102.11
-      servername: d1qgbph83a8fw2.cloudfront.net
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 33bee56c-5708-417d-8f4a-2c132601a033
 proxy-groups:
     - interval: 300
       name: auto
@@ -461,13 +411,8 @@ proxy-groups:
         - vless-2095200542
         - vless-2095960807
         - vless-2144742137
-        - vless-2178248671
-        - vless-2178348455
-        - vless-2182115850
         - vless-2186617654
-        - vless-2188086124
         - vless-2188712271
-        - vless-2191139576
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -521,13 +466,8 @@ proxy-groups:
         - vless-2095200542
         - vless-2095960807
         - vless-2144742137
-        - vless-2178248671
-        - vless-2178348455
-        - vless-2182115850
         - vless-2186617654
-        - vless-2188086124
         - vless-2188712271
-        - vless-2191139576
       type: select
 rules:
     - MATCH,select

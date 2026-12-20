@@ -56,33 +56,7 @@ proxies:
       type: ss
       udp: true
     - client-fingerprint: firefox
-      name: vless-2140845311
-      network: grpc
-      port: 443
-      reality-opts:
-        public-key: Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0
-        short-id: "09487e55"
-      server: 130.49.189.27
-      servername: dji.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
-    - client-fingerprint: firefox
       name: vless-2141085044
-      network: grpc
-      port: 443
-      reality-opts:
-        public-key: Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0
-        short-id: "09487e55"
-      server: 130.49.189.27
-      servername: dji.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
-    - client-fingerprint: chrome
-      name: vless-2149396096
       network: grpc
       port: 443
       reality-opts:
@@ -290,6 +264,17 @@ proxies:
       udp: true
       uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
     - flow: xtls-rprx-vision
+      name: vless-2199896089
+      network: tcp
+      port: 443
+      server: 78.232.6.168
+      servername: y0ag4t.qevdul.ir
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+    - flow: xtls-rprx-vision
       name: vless-2199896092
       network: tcp
       port: 443
@@ -322,10 +307,53 @@ proxies:
       udp: true
       uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
     - flow: xtls-rprx-vision
-      name: vless-2200541125
+      name: vless-2201520762
       network: tcp
       port: 443
-      server: 0beb557c63.xorvia.ir
+      server: 78.232.32.197
+      servername: y0ag4t.qevdul.ir
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+    - flow: xtls-rprx-vision
+      name: vless-2201767659
+      network: tcp
+      port: 443
+      server: 5.78.26.136
+      servername: y0ag4t.qevdul.ir
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+    - flow: xtls-rprx-vision
+      name: vless-2201767715
+      network: tcp
+      port: 443
+      server: 78.232.4.117
+      servername: y0ag4t.qevdul.ir
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+    - name: vless-2201767717
+      network: tcp
+      port: 443
+      server: 78.232.4.117
+      servername: y0ag4t.qevdul.ir
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b7eb5c3-dc0c-4013-ac34-1aabea0cbe30
+    - flow: xtls-rprx-vision
+      name: vless-2202463185
+      network: tcp
+      port: 443
+      server: 5.78.28.39
       servername: y0ag4t.qevdul.ir
       skip-cert-verify: false
       tls: true
@@ -344,9 +372,7 @@ proxy-groups:
         - shadowsocks-2074022415
         - shadowsocks-2076503272
         - shadowsocks-2136261086
-        - vless-2140845311
         - vless-2141085044
-        - vless-2149396096
         - shadowsocks-2186284676
         - vless-2194988771
         - vless-2195838116
@@ -364,10 +390,15 @@ proxy-groups:
         - vless-2199401051
         - vless-2199401929
         - vless-2199401932
+        - vless-2199896089
         - vless-2199896092
         - vless-2199896100
         - vless-2200530635
-        - vless-2200541125
+        - vless-2201520762
+        - vless-2201767659
+        - vless-2201767715
+        - vless-2201767717
+        - vless-2202463185
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -381,9 +412,7 @@ proxy-groups:
         - shadowsocks-2074022415
         - shadowsocks-2076503272
         - shadowsocks-2136261086
-        - vless-2140845311
         - vless-2141085044
-        - vless-2149396096
         - shadowsocks-2186284676
         - vless-2194988771
         - vless-2195838116
@@ -401,10 +430,15 @@ proxy-groups:
         - vless-2199401051
         - vless-2199401929
         - vless-2199401932
+        - vless-2199896089
         - vless-2199896092
         - vless-2199896100
         - vless-2200530635
-        - vless-2200541125
+        - vless-2201520762
+        - vless-2201767659
+        - vless-2201767715
+        - vless-2201767717
+        - vless-2202463185
       type: select
 rules:
     - MATCH,select

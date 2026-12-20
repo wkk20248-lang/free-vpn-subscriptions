@@ -14,13 +14,6 @@ proxies:
       type: ss
       udp: true
     - cipher: aes-256-cfb
-      name: shadowsocks-1827146247
-      password: qYEN5HX4JKeVCdEC
-      port: 9039
-      server: 195.238.126.84
-      type: ss
-      udp: true
-    - cipher: aes-256-cfb
       name: shadowsocks-1827967866
       password: b8KkNDjEd5QqFyRm
       port: 9002
@@ -438,13 +431,89 @@ proxies:
       skip-cert-verify: false
       sni: hy-lt-443.w-mebel.pro
       type: hysteria2
+    - name: hysteria2-2201766796
+      password: 432a6c28-d3f3-4738-9324-a94141ae01f4
+      port: 443
+      server: 84.32.215.90
+      skip-cert-verify: false
+      sni: hy-lt-443.w-mebel.pro
+      type: hysteria2
+    - name: hysteria2-2201766817
+      password: 432a6c28-d3f3-4738-9324-a94141ae01f4
+      port: 443
+      server: 84.32.209.213
+      skip-cert-verify: false
+      sni: hy-lt-443.w-mebel.pro
+      type: hysteria2
+    - name: hysteria2-2201766822
+      password: 432a6c28-d3f3-4738-9324-a94141ae01f4
+      port: 443
+      server: 84.32.215.93
+      skip-cert-verify: false
+      sni: hy-lt-443.w-mebel.pro
+      type: hysteria2
+    - name: hysteria2-2201766828
+      password: 432a6c28-d3f3-4738-9324-a94141ae01f4
+      port: 443
+      server: 84.32.151.202
+      skip-cert-verify: false
+      sni: hy-lt-443.w-mebel.pro
+      type: hysteria2
+    - name: hysteria2-2201766863
+      password: 432a6c28-d3f3-4738-9324-a94141ae01f4
+      port: 443
+      server: 88.216.127.2
+      skip-cert-verify: false
+      sni: hy-lt-443.w-mebel.pro
+      type: hysteria2
+    - name: hysteria2-2201766876
+      password: 432a6c28-d3f3-4738-9324-a94141ae01f4
+      port: 443
+      server: 84.32.209.211
+      skip-cert-verify: false
+      sni: hy-lt-443.w-mebel.pro
+      type: hysteria2
+    - name: hysteria2-2201867714
+      password: 432a6c28-d3f3-4738-9324-a94141ae01f4
+      port: 443
+      server: 84.32.214.233
+      skip-cert-verify: true
+      sni: hy-lt-443.w-mebel.pro
+      type: hysteria2
+    - name: hysteria2-2201867719
+      password: 432a6c28-d3f3-4738-9324-a94141ae01f4
+      port: 443
+      server: 84.32.214.156
+      skip-cert-verify: true
+      sni: hy-lt-443.w-mebel.pro
+      type: hysteria2
+    - name: hysteria2-2201867730
+      password: 432a6c28-d3f3-4738-9324-a94141ae01f4
+      port: 443
+      server: 84.32.214.165
+      skip-cert-verify: true
+      sni: hy-lt-443.w-mebel.pro
+      type: hysteria2
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: vless-2201942784
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: vrcsm8L_tY7sNbnCEdLCEjOthh_w9bdWS3wFPgsIomk
+        short-id: 4fa44664f6a566d3
+      server: llnddns.aether-runet.top
+      servername: ltnew.aether-runet.top
+      tls: true
+      type: vless
+      udp: true
+      uuid: 55ae8ab5-3601-4b9a-afa9-fde9f4f53670
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
         - shadowsocks-1827146021
         - shadowsocks-1827146201
-        - shadowsocks-1827146247
         - shadowsocks-1827967866
         - shadowsocks-1827967959
         - shadowsocks-1827967999
@@ -486,6 +555,16 @@ proxy-groups:
         - hysteria2-2198253428
         - hysteria2-2198253546
         - hysteria2-2198253605
+        - hysteria2-2201766796
+        - hysteria2-2201766817
+        - hysteria2-2201766822
+        - hysteria2-2201766828
+        - hysteria2-2201766863
+        - hysteria2-2201766876
+        - hysteria2-2201867714
+        - hysteria2-2201867719
+        - hysteria2-2201867730
+        - vless-2201942784
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -493,7 +572,6 @@ proxy-groups:
         - auto
         - shadowsocks-1827146021
         - shadowsocks-1827146201
-        - shadowsocks-1827146247
         - shadowsocks-1827967866
         - shadowsocks-1827967959
         - shadowsocks-1827967999
@@ -535,6 +613,16 @@ proxy-groups:
         - hysteria2-2198253428
         - hysteria2-2198253546
         - hysteria2-2198253605
+        - hysteria2-2201766796
+        - hysteria2-2201766817
+        - hysteria2-2201766822
+        - hysteria2-2201766828
+        - hysteria2-2201766863
+        - hysteria2-2201766876
+        - hysteria2-2201867714
+        - hysteria2-2201867719
+        - hysteria2-2201867730
+        - vless-2201942784
       type: select
 rules:
     - MATCH,select
