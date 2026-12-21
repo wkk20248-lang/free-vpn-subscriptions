@@ -35,6 +35,13 @@ proxies:
       type: ss
       udp: true
     - cipher: aes-256-cfb
+      name: shadowsocks-1827969291
+      password: cp8pRSUAyLhTfVWH
+      port: 9064
+      server: 213.183.63.60
+      type: ss
+      udp: true
+    - cipher: aes-256-cfb
       name: shadowsocks-1827969348
       password: 9eeJ2fwnZA5Fxgz8
       port: 9028
@@ -484,19 +491,6 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - client-fingerprint: chrome
-      name: vless-2194002921
-      network: tcp
-      port: 1270
-      reality-opts:
-        public-key: xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8
-        short-id: 9b60d3
-      server: p1real5.greewebservices.ir
-      servername: play.googleapis.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 47cac3ca-595a-4175-b77c-494e7b65fb37
     - client-fingerprint: random
       flow: xtls-rprx-vision
       name: vless-2195159326
@@ -771,6 +765,89 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - flow: xtls-rprx-vision
+      name: vless-2202683935
+      network: tcp
+      port: 443
+      server: 9693b9f980.xorvia.ir
+      servername: e2wvh8.qevdul.ir
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+    - flow: xtls-rprx-vision
+      name: vless-2202973521
+      network: tcp
+      port: 443
+      server: 78.232.4.205
+      servername: e2wvh8.qevdul.ir
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+    - flow: xtls-rprx-vision
+      name: vless-2202973522
+      network: tcp
+      port: 443
+      server: 78.232.2.237
+      servername: e2wvh8.qevdul.ir
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2203286203
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: YmHjZINwVCcN7d_OmNrppS_zK3s_VF25XwcEml-z6Fs
+        short-id: 6a8b59d74c19a6bf
+      server: unknown.subnexus.top
+      servername: www.yahoo.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: fa84ac51-da15-41d3-846f-7a89b92332e9
+    - flow: xtls-rprx-vision
+      name: vless-2203365171
+      network: tcp
+      port: 443
+      server: 5.78.27.142
+      servername: e2wvh8.qevdul.ir
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+    - flow: xtls-rprx-vision
+      name: vless-2203398141
+      network: tcp
+      port: 443
+      server: 9693b9f980.xorvia.ir
+      servername: e2wvh8.qevdul.ir
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2204018867
+      network: raw
+      port: 443
+      reality-opts:
+        public-key: YmHjZINwVCcN7d_OmNrppS_zK3s_VF25XwcEml-z6Fs
+        short-id: 6a8b59d74c19a6bf
+      server: unknown.subnexus.top
+      servername: www.yahoo.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: fa84ac51-da15-41d3-846f-7a89b92332e9
 proxy-groups:
     - interval: 300
       name: auto
@@ -779,6 +856,7 @@ proxy-groups:
         - shadowsocks-1827887435
         - shadowsocks-1827968913
         - shadowsocks-1827969065
+        - shadowsocks-1827969291
         - shadowsocks-1827969348
         - shadowsocks-1827969381
         - shadowsocks-1827969512
@@ -817,7 +895,6 @@ proxy-groups:
         - vmess-2186622519
         - vmess-2186804149
         - vless-2191773013
-        - vless-2194002921
         - vless-2195159326
         - vless-2195264645
         - vless-2195838117
@@ -842,6 +919,13 @@ proxy-groups:
         - vless-2201767661
         - vless-2201767704
         - vmess-2201979473
+        - vless-2202683935
+        - vless-2202973521
+        - vless-2202973522
+        - vless-2203286203
+        - vless-2203365171
+        - vless-2203398141
+        - vless-2204018867
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -851,6 +935,7 @@ proxy-groups:
         - shadowsocks-1827887435
         - shadowsocks-1827968913
         - shadowsocks-1827969065
+        - shadowsocks-1827969291
         - shadowsocks-1827969348
         - shadowsocks-1827969381
         - shadowsocks-1827969512
@@ -889,7 +974,6 @@ proxy-groups:
         - vmess-2186622519
         - vmess-2186804149
         - vless-2191773013
-        - vless-2194002921
         - vless-2195159326
         - vless-2195264645
         - vless-2195838117
@@ -914,6 +998,13 @@ proxy-groups:
         - vless-2201767661
         - vless-2201767704
         - vmess-2201979473
+        - vless-2202683935
+        - vless-2202973521
+        - vless-2202973522
+        - vless-2203286203
+        - vless-2203365171
+        - vless-2203398141
+        - vless-2204018867
       type: select
 rules:
     - MATCH,select

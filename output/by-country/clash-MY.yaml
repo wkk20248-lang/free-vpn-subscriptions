@@ -13,7 +13,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: vmess-2194677139
+      name: vmess-2201549866
       network: tcp
       port: 1270
       server: 152.233.3.33
@@ -25,7 +25,7 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: vmess-2191997554
+      name: vmess-2194677139
       network: tcp
       port: 1270
       server: 152.233.3.33
@@ -40,16 +40,16 @@ proxy-groups:
       name: auto
       proxies:
         - vmess-2198576661
+        - vmess-2201549866
         - vmess-2194677139
-        - vmess-2191997554
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
         - vmess-2198576661
+        - vmess-2201549866
         - vmess-2194677139
-        - vmess-2191997554
       type: select
 rules:
     - MATCH,select
