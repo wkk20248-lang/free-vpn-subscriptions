@@ -1,4 +1,12 @@
 proxies:
+    - name: trojan-1827937823
+      password: ba07a8af-5544-48ac-ab62-3b6c00a44fa6
+      port: 20085
+      server: 157.254.38.210
+      skip-cert-verify: false
+      sni: hk.catxstar.com
+      type: trojan
+      udp: true
     - alterId: 0
       cipher: auto
       name: vmess-2170337384
@@ -303,10 +311,73 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - client-fingerprint: random
+      flow: xtls-rprx-vision
+      name: vless-2206968818
+      network: tcp
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 87.229.35.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - alterId: 0
+      cipher: auto
+      name: vmess-2207506569
+      network: tcp
+      port: 1270
+      server: 87.229.35.17
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2207570939
+      network: tcp
+      port: 1270
+      server: 87.229.35.17
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2207571979
+      network: tcp
+      port: 1270
+      server: 87.229.35.8
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2208401502
+      network: tcp
+      port: 1270
+      server: 87.229.35.17
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
+        - trojan-1827937823
         - vmess-2170337384
         - vmess-2170830674
         - vmess-2170937759
@@ -331,11 +402,17 @@ proxy-groups:
         - vmess-2200677059
         - vless-2201868479
         - vmess-2203398143
+        - vless-2206968818
+        - vmess-2207506569
+        - vmess-2207570939
+        - vmess-2207571979
+        - vmess-2208401502
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
+        - trojan-1827937823
         - vmess-2170337384
         - vmess-2170830674
         - vmess-2170937759
@@ -360,6 +437,11 @@ proxy-groups:
         - vmess-2200677059
         - vless-2201868479
         - vmess-2203398143
+        - vless-2206968818
+        - vmess-2207506569
+        - vmess-2207570939
+        - vmess-2207571979
+        - vmess-2208401502
       type: select
 rules:
     - MATCH,select
