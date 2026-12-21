@@ -55,7 +55,7 @@ proxies:
       uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
     - alterId: 0
       cipher: auto
-      name: vmess-1827161900
+      name: vmess-1827161955
       network: ws
       port: 80
       server: 38.107.234.57
@@ -101,6 +101,15 @@ proxies:
     - alterId: 0
       cipher: auto
       name: vmess-1827533675
+      network: ws
+      port: 80
+      server: 38.107.234.57
+      type: vmess
+      udp: true
+      uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+    - alterId: 0
+      cipher: auto
+      name: vmess-1853359085
       network: ws
       port: 80
       server: 38.107.234.57
@@ -163,6 +172,15 @@ proxies:
       uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
     - alterId: 0
       cipher: auto
+      name: vmess-1856394330
+      network: ws
+      port: 80
+      server: 38.107.234.57
+      type: vmess
+      udp: true
+      uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+    - alterId: 0
+      cipher: auto
       name: vmess-1870701049
       network: ws
       port: 80
@@ -215,6 +233,16 @@ proxies:
       type: vmess
       udp: true
       uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+    - name: vless-1927185327
+      network: ws
+      port: 8443
+      server: 3h-kazakhstan1.09vpn.com
+      servername: ""
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
     - alterId: 0
       cipher: auto
       name: vmess-1927713089
@@ -292,16 +320,6 @@ proxies:
       type: vless
       udp: true
       uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
-    - name: vless-2029248082
-      network: ws
-      port: 8443
-      server: 3h-kazakhstan1.09vpn.com
-      servername: ""
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
     - alterId: 0
       cipher: auto
       name: vmess-2062924075
@@ -367,16 +385,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-    - name: vless-2091400673
-      network: ws
-      port: 8443
-      server: 38.107.234.57
-      servername: 3h-kazakhstan1.09vpn.com
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 2424febb-43cb-488d-bdd1-401e923c8e48
     - name: vless-2095114708
       network: ws
       port: 8443
@@ -415,20 +423,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2189697500
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: NHwkB-GPCyHwfUUusAll9OxB9PHpK8LzGFjNvc1wSEM
-        short-id: 9141a2d41d3b968f
-      server: 46.8.79.62
-      servername: tent.clubster.org.uk
-      tls: true
-      type: vless
-      udp: true
-      uuid: 345cb1b7-b96d-4933-8a69-67ad563a0264
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
       name: vless-2189698458
@@ -481,17 +475,6 @@ proxies:
       type: vless
       udp: true
       uuid: 2caa574c-0a1d-4311-a06f-ee3fac0f786a
-    - flow: xtls-rprx-vision
-      name: vless-2195654579
-      network: tcp
-      port: 20107
-      server: 168.113.128.68
-      servername: giantbarrel.net
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: d028b600-c9ec-413e-afe2-015e40ce1a47
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
       name: vless-2195654591
@@ -506,23 +489,53 @@ proxies:
       type: vless
       udp: true
       uuid: 8f489265-e43e-4d42-b0a9-91690679a17f
-    - client-fingerprint: firefox
+    - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: vless-2201767736
+      name: vless-2205459712
       network: tcp
       port: 443
       reality-opts:
-        public-key: kh2TWmA1TNgVJcfLD8Ychy_M2xnrk8TNZl46h5Mvs0Y
-        short-id: 9c2378562188c3cb
-      server: 80.247.201.2
-      servername: 721a6718.nosok-top.com
+        public-key: NHwkB-GPCyHwfUUusAll9OxB9PHpK8LzGFjNvc1wSEM
+        short-id: 9141a2d41d3b968f
+      server: 46.8.79.62
+      servername: tent.clubster.org.uk
       tls: true
       type: vless
       udp: true
-      uuid: dfec96f8-1dd2-4a3d-b3fb-69ccc967290e
+      uuid: d433cd75-f7fd-4e95-b4c2-082c2649c324
+    - name: vless-2205813590
+      network: ws
+      port: 443
+      server: 194.87.71.110
+      servername: menugateway.obsch-self.co.uk
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: dffe8b27-1583-0002-bf68-702bc2f98ccb
+    - name: vless-2205813593
+      network: ws
+      port: 443
+      server: 194.87.71.110
+      servername: menugateway.obsch-self.co.uk
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: dffe8b27-1583-0002-bf68-702bc2f98ccb
+    - name: vless-2205945534
+      network: ws
+      port: 443
+      server: 194.87.71.110
+      servername: menugateway.obsch-self.co.uk
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: dffe8b27-1583-0002-bf68-702bc2f98ccb
     - client-fingerprint: qq
       flow: xtls-rprx-vision
-      name: vless-2201942822
+      name: vless-2206267267
       network: tcp
       port: 2087
       reality-opts:
@@ -533,32 +546,7 @@ proxies:
       tls: true
       type: vless
       udp: true
-      uuid: f16f8e41-c592-4f77-b065-d0092b200f7f
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2203247022
-      network: tcp
-      port: 8462
-      reality-opts:
-        public-key: N8OP9B8bvNM7iIEl6PWpn6BMqP3hOueQdcguqZTmmX8
-        short-id: b03ccd69f3ee7173
-      server: 77.232.138.61
-      servername: portal.globalcacher.uk
-      tls: true
-      type: vless
-      udp: true
-      uuid: c522b3d9-91ed-492c-8146-097c9b7a4354
-    - flow: xtls-rprx-vision
-      name: vless-2203277443
-      network: tcp
-      port: 20107
-      server: 168.113.128.68
-      servername: giantbarrel.net
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 8f5c825f-02c6-435f-a462-7f6c4c7b49a8
+      uuid: 1f8a4a1e-8f58-4665-bca7-fec322a5b12f
 proxy-groups:
     - interval: 300
       name: auto
@@ -569,24 +557,27 @@ proxy-groups:
         - vmess-1827158764
         - vmess-1827159855
         - vmess-1827161840
-        - vmess-1827161900
+        - vmess-1827161955
         - vmess-1827161958
         - vmess-1827161974
         - vmess-1827161991
         - vmess-1827161996
         - vmess-1827533675
+        - vmess-1853359085
         - vmess-1853975411
         - vmess-1853975480
         - vmess-1853975557
         - vmess-1853975705
         - vmess-1853975712
         - vmess-1856261758
+        - vmess-1856394330
         - vmess-1870701049
         - vmess-1870701070
         - vmess-1870701259
         - vmess-1875791287
         - vmess-1877437089
         - vmess-1913366984
+        - vless-1927185327
         - vmess-1927713089
         - vmess-1935612135
         - vless-1950242588
@@ -595,7 +586,6 @@ proxy-groups:
         - vmess-1975440509
         - vless-1999385426
         - vless-2001094088
-        - vless-2029248082
         - vmess-2062924075
         - vmess-2071589304
         - vless-2075092238
@@ -603,22 +593,20 @@ proxy-groups:
         - vmess-2081190515
         - vless-2081523359
         - vmess-2084892642
-        - vless-2091400673
         - vless-2095114708
         - vless-2113272756
         - vmess-2149696712
         - vmess-2152786759
-        - vless-2189697500
         - vless-2189698458
         - vless-2193402982
         - vless-2194648447
         - vless-2195653634
-        - vless-2195654579
         - vless-2195654591
-        - vless-2201767736
-        - vless-2201942822
-        - vless-2203247022
-        - vless-2203277443
+        - vless-2205459712
+        - vless-2205813590
+        - vless-2205813593
+        - vless-2205945534
+        - vless-2206267267
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -630,24 +618,27 @@ proxy-groups:
         - vmess-1827158764
         - vmess-1827159855
         - vmess-1827161840
-        - vmess-1827161900
+        - vmess-1827161955
         - vmess-1827161958
         - vmess-1827161974
         - vmess-1827161991
         - vmess-1827161996
         - vmess-1827533675
+        - vmess-1853359085
         - vmess-1853975411
         - vmess-1853975480
         - vmess-1853975557
         - vmess-1853975705
         - vmess-1853975712
         - vmess-1856261758
+        - vmess-1856394330
         - vmess-1870701049
         - vmess-1870701070
         - vmess-1870701259
         - vmess-1875791287
         - vmess-1877437089
         - vmess-1913366984
+        - vless-1927185327
         - vmess-1927713089
         - vmess-1935612135
         - vless-1950242588
@@ -656,7 +647,6 @@ proxy-groups:
         - vmess-1975440509
         - vless-1999385426
         - vless-2001094088
-        - vless-2029248082
         - vmess-2062924075
         - vmess-2071589304
         - vless-2075092238
@@ -664,22 +654,20 @@ proxy-groups:
         - vmess-2081190515
         - vless-2081523359
         - vmess-2084892642
-        - vless-2091400673
         - vless-2095114708
         - vless-2113272756
         - vmess-2149696712
         - vmess-2152786759
-        - vless-2189697500
         - vless-2189698458
         - vless-2193402982
         - vless-2194648447
         - vless-2195653634
-        - vless-2195654579
         - vless-2195654591
-        - vless-2201767736
-        - vless-2201942822
-        - vless-2203247022
-        - vless-2203277443
+        - vless-2205459712
+        - vless-2205813590
+        - vless-2205813593
+        - vless-2205945534
+        - vless-2206267267
       type: select
 rules:
     - MATCH,select

@@ -77,6 +77,24 @@ proxies:
       udp: true
     - alterId: 0
       cipher: auto
+      name: vmess-1853350294
+      network: tcp
+      port: 10000
+      server: 47.250.135.244
+      type: vmess
+      udp: true
+      uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+    - alterId: 0
+      cipher: auto
+      name: vmess-1853463184
+      network: raw
+      port: 10000
+      server: 47.250.135.244
+      type: vmess
+      udp: true
+      uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
+    - alterId: 0
+      cipher: auto
       name: vmess-1854042048
       network: tcp
       port: 10000
@@ -97,15 +115,6 @@ proxies:
       cipher: auto
       name: vmess-1855813654
       network: tcp
-      port: 10000
-      server: 47.250.135.244
-      type: vmess
-      udp: true
-      uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-    - alterId: 0
-      cipher: auto
-      name: vmess-1864907658
-      network: raw
       port: 10000
       server: 47.250.135.244
       type: vmess
@@ -335,6 +344,14 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - name: trojan-2204635058
+      password: 5931134d1cde66bf83a54acdfebe7ab2
+      port: 443
+      server: 47.250.84.25
+      skip-cert-verify: true
+      sni: ""
+      type: trojan
+      udp: true
 proxy-groups:
     - interval: 300
       name: auto
@@ -348,10 +365,11 @@ proxy-groups:
         - vmess-1828395710
         - trojan-1829089487
         - trojan-1853338708
+        - vmess-1853350294
+        - vmess-1853463184
         - vmess-1854042048
         - vmess-1854343766
         - vmess-1855813654
-        - vmess-1864907658
         - vmess-1871754014
         - vmess-1878371169
         - vmess-1985993265
@@ -377,6 +395,7 @@ proxy-groups:
         - vmess-2198576661
         - vmess-2201549866
         - vmess-2203399053
+        - trojan-2204635058
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -391,10 +410,11 @@ proxy-groups:
         - vmess-1828395710
         - trojan-1829089487
         - trojan-1853338708
+        - vmess-1853350294
+        - vmess-1853463184
         - vmess-1854042048
         - vmess-1854343766
         - vmess-1855813654
-        - vmess-1864907658
         - vmess-1871754014
         - vmess-1878371169
         - vmess-1985993265
@@ -420,6 +440,7 @@ proxy-groups:
         - vmess-2198576661
         - vmess-2201549866
         - vmess-2203399053
+        - trojan-2204635058
       type: select
 rules:
     - MATCH,select

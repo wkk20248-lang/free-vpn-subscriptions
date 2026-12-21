@@ -1,29 +1,6 @@
 {
   "outbounds": [
     {
-      "password": "f426d3c9-fb43-43c0-868b-898dfa451a74",
-      "server": "194.5.98.83",
-      "server_port": 8443,
-      "tag": "trojan-2097189281",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "likejennie.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "headers": {
-          "Host": "likejennie.pages.dev"
-        },
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "trojan"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "server": "82.40.51.16",
       "server_port": 52014,
@@ -326,6 +303,28 @@
       "server_port": 19999,
       "tag": "shadowsocks-2175252812",
       "type": "shadowsocks"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "84.32.102.169",
+      "server_port": 443,
+      "tag": "vless-2176485499",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "HxIEwKgVSpjE6w4ad32tZ_wSD3wi1Du-AUplDBwkoTg",
+          "short_id": "08e1c3640e92c931"
+        },
+        "server_name": "live47.radiowelle24.online",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "type": "vless",
+      "uuid": "97e3c3bb-dffa-434b-a2a0-e66ed00947cb"
     },
     {
       "alter_id": 0,
@@ -1452,7 +1451,6 @@
     {
       "interval": "5m",
       "outbounds": [
-        "trojan-2097189281",
         "vless-2169848533",
         "vless-2169888572",
         "vmess-2170337369",
@@ -1472,6 +1470,7 @@
         "vmess-2173690055",
         "vmess-2173871784",
         "shadowsocks-2175252812",
+        "vless-2176485499",
         "vmess-2176747098",
         "shadowsocks-2176857893",
         "vmess-2176858596",
@@ -1546,7 +1545,6 @@
     {
       "outbounds": [
         "auto",
-        "trojan-2097189281",
         "vless-2169848533",
         "vless-2169888572",
         "vmess-2170337369",
@@ -1566,6 +1564,7 @@
         "vmess-2173690055",
         "vmess-2173871784",
         "shadowsocks-2175252812",
+        "vless-2176485499",
         "vmess-2176747098",
         "shadowsocks-2176857893",
         "vmess-2176858596",

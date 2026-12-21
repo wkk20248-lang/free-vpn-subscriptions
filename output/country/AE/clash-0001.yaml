@@ -174,24 +174,10 @@ proxies:
       type: vless
       udp: true
       uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-    - name: vless-1877176106
-      network: ws
-      port: 22573
-      server: uae.unixzone.us
-      type: vless
-      udp: true
-      uuid: 39947382-3212-41c9-bc3a-589574ac8b23
     - name: vless-1882338664
       network: ws
       port: 22573
       server: 84.235.244.108
-      type: vless
-      udp: true
-      uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-    - name: vless-1883010553
-      network: ws
-      port: 22573
-      server: uae.unixzone.us
       type: vless
       udp: true
       uuid: 39947382-3212-41c9-bc3a-589574ac8b23
@@ -366,18 +352,6 @@ proxies:
       type: vless
       udp: true
       uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-    - alterId: 0
-      cipher: auto
-      name: vmess-2203418260
-      network: raw
-      port: 1270
-      server: 68.67.199.143
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
@@ -407,9 +381,7 @@ proxy-groups:
         - vless-1873476710
         - vless-1875791294
         - vless-1876876191
-        - vless-1877176106
         - vless-1882338664
-        - vless-1883010553
         - vless-1887076390
         - vless-1888164789
         - vless-1897162562
@@ -433,7 +405,6 @@ proxy-groups:
         - vless-2144742137
         - vless-2186617654
         - vless-2188712271
-        - vmess-2203418260
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -464,9 +435,7 @@ proxy-groups:
         - vless-1873476710
         - vless-1875791294
         - vless-1876876191
-        - vless-1877176106
         - vless-1882338664
-        - vless-1883010553
         - vless-1887076390
         - vless-1888164789
         - vless-1897162562
@@ -490,7 +459,6 @@ proxy-groups:
         - vless-2144742137
         - vless-2186617654
         - vless-2188712271
-        - vmess-2203418260
       type: select
 rules:
     - MATCH,select
