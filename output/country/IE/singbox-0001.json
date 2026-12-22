@@ -1,6 +1,25 @@
 {
   "outbounds": [
     {
+      "server": "5.157.30.3",
+      "server_port": 8443,
+      "tag": "vless-2095954151",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "v6-95o.pages.dev"
+      },
+      "transport": {
+        "headers": {
+          "Host": "v6-95o.pages.dev"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "bf14dc50-e9f2-49fd-8642-620446edeafb"
+    },
+    {
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "server": "151.245.149.18",
@@ -835,8 +854,23 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "151.245.149.17",
+      "server_port": 1270,
+      "tag": "vmess-2208781785",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "xmfhlpy.com"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
       "interval": "5m",
       "outbounds": [
+        "vless-2095954151",
         "shadowsocks-2170854285",
         "vmess-2170934347",
         "vmess-2170937751",
@@ -886,7 +920,8 @@
         "vless-2206968759",
         "vmess-2207506574",
         "vmess-2207570901",
-        "vmess-2208401457"
+        "vmess-2208401457",
+        "vmess-2208781785"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -895,6 +930,7 @@
     {
       "outbounds": [
         "auto",
+        "vless-2095954151",
         "shadowsocks-2170854285",
         "vmess-2170934347",
         "vmess-2170937751",
@@ -944,7 +980,8 @@
         "vless-2206968759",
         "vmess-2207506574",
         "vmess-2207570901",
-        "vmess-2208401457"
+        "vmess-2208401457",
+        "vmess-2208781785"
       ],
       "tag": "select",
       "type": "selector"
