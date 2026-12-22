@@ -6,6 +6,13 @@ proxies:
       skip-cert-verify: true
       sni: 202.146.222.29
       type: hysteria2
+    - cipher: chacha20-ietf
+      name: shadowsocks-1827146164
+      password: asd123456
+      port: 8388
+      server: 103.36.91.32
+      type: ss
+      udp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
       name: vless-1827151299
@@ -15,20 +22,6 @@ proxies:
         public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
         short-id: e8daed2d
       server: hk3n.wxgqlfx.vip
-      servername: www.apple.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-1827151311
-      network: raw
-      port: 35193
-      reality-opts:
-        public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
-        short-id: e8daed2d
-      server: 156.226.168.221
       servername: www.apple.com
       tls: true
       type: vless
@@ -61,6 +54,20 @@ proxies:
       type: vmess
       udp: true
       uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-1827163684
+      network: tcp
+      port: 35193
+      reality-opts:
+        public-key: d_pn_DMaIxhCkNh80h0Mc7nP94hrlN--I8liOIREDxE
+        short-id: e8daed2d
+      server: 156.226.168.221
+      servername: www.apple.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
       name: vless-1827266845
@@ -181,6 +188,15 @@ proxies:
       type: vless
       udp: true
       uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
+    - alterId: 0
+      cipher: auto
+      name: vmess-1828400943
+      network: tcp
+      port: 21020
+      server: dog-hk.kunlun01dns.com
+      type: vmess
+      udp: true
+      uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
     - client-fingerprint: random
       flow: xtls-rprx-vision
       name: vless-1828531923
@@ -574,15 +590,6 @@ proxies:
     - alterId: 0
       cipher: auto
       name: vmess-1854366158
-      network: ws
-      port: 35043
-      server: 156.245.232.239
-      type: vmess
-      udp: true
-      uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-    - alterId: 0
-      cipher: auto
-      name: vmess-1854366250
       network: ws
       port: 35043
       server: 156.245.232.239
@@ -1086,14 +1093,6 @@ proxies:
       server: ddrr2.tube-cat.com
       skip-cert-verify: true
       sni: r.hk13.cat.bilibili.com
-      type: trojan
-      udp: true
-    - name: trojan-2072455031
-      password: d7563108-615c-4338-a7bd-77f359869a4a
-      port: 30492
-      server: ddrr2.tube-cat.com
-      skip-cert-verify: true
-      sni: r.hk9.cat.bilibili.com
       type: trojan
       udp: true
     - client-fingerprint: chrome
@@ -1765,14 +1764,6 @@ proxies:
       sni: peaceful-lamprey.otter826.click
       type: trojan
       udp: true
-    - name: trojan-2148157307
-      password: c08498df-c401-4371-b517-159ccd497137
-      port: 2053
-      server: 104.17.120.134
-      skip-cert-verify: false
-      sni: vota-hp92.kabe-j644wz.workers.dev
-      type: trojan
-      udp: true
     - name: trojan-2149463363
       password: UX82473651
       port: 443
@@ -1825,6 +1816,20 @@ proxies:
       sni: peaceful-lamprey.otter826.click
       type: trojan
       udp: true
+    - client-fingerprint: random
+      flow: xtls-rprx-vision
+      name: vless-2155455428
+      network: tcp
+      port: 25330
+      reality-opts:
+        public-key: -F6NAsel9IcUOersJdLwRnQ8C-nQaae9lsFofHkfOE8
+        short-id: d5ecb7f638c7d229
+      server: 169.40.37.218
+      servername: 35752dr.es1.hopnode.icu
+      tls: true
+      type: vless
+      udp: true
+      uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
     - name: vless-2155457302
       network: tcp
       port: 443
@@ -3206,19 +3211,6 @@ proxies:
       skip-cert-verify: true
       sni: ""
       type: hysteria2
-    - client-fingerprint: chrome
-      name: vless-2189335097
-      network: raw
-      port: 443
-      reality-opts:
-        public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-        short-id: ca82ffe0b09674f2
-      server: 210.0.244.253
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
     - name: trojan-2189342311
       password: UX82473651
       port: 443
@@ -3282,19 +3274,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: chrome
-      name: vless-2196106533
-      network: raw
-      port: 443
-      reality-opts:
-        public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-        short-id: ca82ffe0b09674f2
-      server: 210.0.244.253
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
     - alterId: 0
       cipher: auto
       name: vmess-2196106547
@@ -3501,15 +3480,6 @@ proxies:
       type: hysteria2
     - alterId: 0
       cipher: auto
-      name: vmess-2201088438
-      network: tcp
-      port: 21021
-      server: dog-hk.kunlun01dns.com
-      type: vmess
-      udp: true
-      uuid: 9464ca40-dd75-3742-a628-d931a9f413b2
-    - alterId: 0
-      cipher: auto
       name: vmess-2201090079
       network: tcp
       port: 11371
@@ -3520,31 +3490,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: vmess-2201989586
-      network: tcp
-      port: 1270
-      server: 151.247.44.8
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: random
-      name: vless-2203417273
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: sHpcftFhtFlGhECuIQAzBTu2Cu2mrKF2Gs6rpSKIsUE
-        short-id: ca82ffe0b09674f2
-      server: 210.0.244.253
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 29bd7fe5-59dd-4f34-becf-36b2f8527c52
     - name: trojan-2203417299
       password: UX82473651
       port: 443
@@ -3611,16 +3556,67 @@ proxies:
       type: vless
       udp: true
       uuid: d482e657-ef11-45d1-8fc9-1533a26ae35a
+    - name: hysteria2-2209553486
+      password: 2dd2ce58-d12b-4e89-9dee-71cc71872411
+      port: 21538
+      server: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com
+      skip-cert-verify: true
+      sni: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com
+      type: hysteria2
+    - name: hysteria2-2209553502
+      password: c5e21de6-b90c-4243-be2c-77f5dae7704a
+      port: 21537
+      server: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com
+      skip-cert-verify: true
+      sni: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com
+      type: hysteria2
+    - name: hysteria2-2209553515
+      password: ec6eeb08-8130-49ce-9ae6-47dbfc7d00f4
+      port: 21538
+      server: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com
+      skip-cert-verify: true
+      sni: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com
+      type: hysteria2
+    - name: hysteria2-2209553523
+      password: ec6eeb08-8130-49ce-9ae6-47dbfc7d00f4
+      port: 21537
+      server: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com
+      skip-cert-verify: true
+      sni: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com
+      type: hysteria2
+    - name: hysteria2-2209553527
+      password: c5e21de6-b90c-4243-be2c-77f5dae7704a
+      port: 21538
+      server: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com
+      skip-cert-verify: true
+      sni: snasdhj.fanajkshy38.fandjlsadhlkadhlkqwdsadasjhas.com
+      type: hysteria2
+    - name: hysteria2-2209553537
+      password: 2dd2ce58-d12b-4e89-9dee-71cc71872411
+      port: 21537
+      server: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com
+      skip-cert-verify: true
+      sni: snasdhj.fanajkshy37.fandjlsadhlkadhlkqwdsadasjhas.com
+      type: hysteria2
+    - name: trojan-2209555996
+      password: bd596c57-76fe-4da7-8832-4fa46c67d02d
+      port: 27120
+      server: f01.fzvip1.com
+      skip-cert-verify: true
+      sni: www.biliimg.com
+      type: trojan
+      udp: true
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
         - hysteria2-1827145886
+        - shadowsocks-1827146164
         - vless-1827151299
-        - vless-1827151311
         - vmess-1827156290
         - vmess-1827161094
         - vmess-1827161111
+        - vless-1827163684
         - vless-1827266845
         - trojan-1827960084
         - hysteria2-1828371224
@@ -3636,6 +3632,7 @@ proxy-groups:
         - hysteria2-1828371657
         - hysteria2-1828371668
         - vless-1828371692
+        - vmess-1828400943
         - vless-1828531923
         - hysteria2-1832764034
         - hysteria2-1832765391
@@ -3685,7 +3682,6 @@ proxy-groups:
         - vmess-1854050095
         - vmess-1854342784
         - vmess-1854366158
-        - vmess-1854366250
         - vmess-1855893711
         - hysteria2-1856441679
         - hysteria2-1856442510
@@ -3738,7 +3734,6 @@ proxy-groups:
         - vless-2071831154
         - vless-2072391689
         - trojan-2072455029
-        - trojan-2072455031
         - vless-2073662464
         - vmess-2074110224
         - vless-2074119975
@@ -3808,13 +3803,13 @@ proxy-groups:
         - trojan-2143752959
         - trojan-2144721734
         - trojan-2145248460
-        - trojan-2148157307
         - trojan-2149463363
         - trojan-2149748081
         - hysteria2-2152213182
         - hysteria2-2152761534
         - vless-2153968568
         - trojan-2154899767
+        - vless-2155455428
         - vless-2155457302
         - trojan-2155860656
         - trojan-2158695930
@@ -3944,14 +3939,12 @@ proxy-groups:
         - vmess-2188086162
         - vmess-2188187928
         - hysteria2-2188347765
-        - vless-2189335097
         - trojan-2189342311
         - vless-2190217513
         - vmess-2190797561
         - vless-2191183487
         - hysteria2-2192924192
         - vmess-2194212843
-        - vless-2196106533
         - vmess-2196106547
         - vless-2196887366
         - hysteria2-2199597881
@@ -3980,27 +3973,32 @@ proxy-groups:
         - hysteria2-2199597905
         - hysteria2-2199597906
         - hysteria2-2199597907
-        - vmess-2201088438
         - vmess-2201090079
-        - vmess-2201989586
-        - vless-2203417273
         - trojan-2203417299
         - vless-2205137238
         - trojan-2205743609
         - vless-2205911774
         - vmess-2208306558
         - vless-2209045465
+        - hysteria2-2209553486
+        - hysteria2-2209553502
+        - hysteria2-2209553515
+        - hysteria2-2209553523
+        - hysteria2-2209553527
+        - hysteria2-2209553537
+        - trojan-2209555996
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
         - hysteria2-1827145886
+        - shadowsocks-1827146164
         - vless-1827151299
-        - vless-1827151311
         - vmess-1827156290
         - vmess-1827161094
         - vmess-1827161111
+        - vless-1827163684
         - vless-1827266845
         - trojan-1827960084
         - hysteria2-1828371224
@@ -4016,6 +4014,7 @@ proxy-groups:
         - hysteria2-1828371657
         - hysteria2-1828371668
         - vless-1828371692
+        - vmess-1828400943
         - vless-1828531923
         - hysteria2-1832764034
         - hysteria2-1832765391
@@ -4065,7 +4064,6 @@ proxy-groups:
         - vmess-1854050095
         - vmess-1854342784
         - vmess-1854366158
-        - vmess-1854366250
         - vmess-1855893711
         - hysteria2-1856441679
         - hysteria2-1856442510
@@ -4118,7 +4116,6 @@ proxy-groups:
         - vless-2071831154
         - vless-2072391689
         - trojan-2072455029
-        - trojan-2072455031
         - vless-2073662464
         - vmess-2074110224
         - vless-2074119975
@@ -4188,13 +4185,13 @@ proxy-groups:
         - trojan-2143752959
         - trojan-2144721734
         - trojan-2145248460
-        - trojan-2148157307
         - trojan-2149463363
         - trojan-2149748081
         - hysteria2-2152213182
         - hysteria2-2152761534
         - vless-2153968568
         - trojan-2154899767
+        - vless-2155455428
         - vless-2155457302
         - trojan-2155860656
         - trojan-2158695930
@@ -4324,14 +4321,12 @@ proxy-groups:
         - vmess-2188086162
         - vmess-2188187928
         - hysteria2-2188347765
-        - vless-2189335097
         - trojan-2189342311
         - vless-2190217513
         - vmess-2190797561
         - vless-2191183487
         - hysteria2-2192924192
         - vmess-2194212843
-        - vless-2196106533
         - vmess-2196106547
         - vless-2196887366
         - hysteria2-2199597881
@@ -4360,16 +4355,20 @@ proxy-groups:
         - hysteria2-2199597905
         - hysteria2-2199597906
         - hysteria2-2199597907
-        - vmess-2201088438
         - vmess-2201090079
-        - vmess-2201989586
-        - vless-2203417273
         - trojan-2203417299
         - vless-2205137238
         - trojan-2205743609
         - vless-2205911774
         - vmess-2208306558
         - vless-2209045465
+        - hysteria2-2209553486
+        - hysteria2-2209553502
+        - hysteria2-2209553515
+        - hysteria2-2209553523
+        - hysteria2-2209553527
+        - hysteria2-2209553537
+        - trojan-2209555996
       type: select
 rules:
     - MATCH,select

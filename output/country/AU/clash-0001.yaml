@@ -1,24 +1,4 @@
 proxies:
-    - name: vless-1827619963
-      network: ws
-      port: 443
-      server: 104.18.155.229
-      servername: www.genflix.co.id.r3xxe.eu.cc
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 42026ed0-7d74-4585-8e46-0fe6aa4d665a
-    - name: vless-2068009087
-      network: ws
-      port: 443
-      server: 170.64.135.128
-      servername: v9-eim.pages.dev
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
     - name: vless-2079106498
       network: tcp
       port: 443
@@ -155,14 +135,6 @@ proxies:
       server: liked-doe.otter826.click
       skip-cert-verify: true
       sni: liked-doe.otter826.click
-      type: trojan
-      udp: true
-    - name: trojan-2155860645
-      password: UX82473651
-      port: 443
-      server: inviting-serval.otter826.click
-      skip-cert-verify: true
-      sni: inviting-serval.otter826.click
       type: trojan
       udp: true
     - name: trojan-2155860654
@@ -637,19 +609,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: chrome
-      name: vless-2187094631
-      network: tcp
-      port: 2053
-      reality-opts:
-        public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-        short-id: 3611e663b53177f2
-      server: 46.250.240.80
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 85d72005-1b03-442e-b7db-c5c72caac94e
     - name: trojan-2188187909
       password: UX82473651
       port: 443
@@ -722,19 +681,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: chrome
-      name: vless-2196106550
-      network: tcp
-      port: 2053
-      reality-opts:
-        public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-        short-id: 3611e663b53177f2
-      server: 46.250.240.80
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 85d72005-1b03-442e-b7db-c5c72caac94e
     - name: trojan-2196106557
       password: UX82473651
       port: 443
@@ -1051,19 +997,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: random
-      name: vless-2206589299
-      network: tcp
-      port: 2053
-      reality-opts:
-        public-key: nrG0dLD2wazG9wHwqCDb7sF6UNRophzBmCX3hDxuqAE
-        short-id: 3611e663b53177f2
-      server: 46.250.240.80
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 85d72005-1b03-442e-b7db-c5c72caac94e
     - alterId: 0
       cipher: auto
       name: vmess-2206805551
@@ -1208,46 +1141,20 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: vmess-2208920888
-      network: tcp
-      port: 2066
-      server: res.romapanel.ir
+      name: vmess-2209568748
+      network: raw
+      port: 1270
+      server: 155.117.215.8
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
       type: vmess
       udp: true
-      uuid: e3300b59-a086-4fb1-abd5-0aa1ad89cd7b
-    - alterId: 0
-      cipher: auto
-      name: vmess-2208920892
-      network: tcp
-      port: 2065
-      server: karaj.romapanel.ir
-      type: vmess
-      udp: true
-      uuid: e3300b59-a086-4fb1-abd5-0aa1ad89cd7b
-    - alterId: 0
-      cipher: auto
-      name: vmess-2208932178
-      network: tcp
-      port: 2066
-      server: res.romapanel.ir
-      type: vmess
-      udp: true
-      uuid: e3300b59-a086-4fb1-abd5-0aa1ad89cd7b
-    - alterId: 0
-      cipher: auto
-      name: vmess-2208932179
-      network: tcp
-      port: 2065
-      server: karaj.romapanel.ir
-      type: vmess
-      udp: true
-      uuid: e3300b59-a086-4fb1-abd5-0aa1ad89cd7b
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - vless-1827619963
-        - vless-2068009087
         - vless-2079106498
         - trojan-2152772646
         - trojan-2152772652
@@ -1265,7 +1172,6 @@ proxy-groups:
         - trojan-2155585581
         - trojan-2155585583
         - trojan-2155860644
-        - trojan-2155860645
         - trojan-2155860654
         - trojan-2156497892
         - trojan-2156870674
@@ -1314,7 +1220,6 @@ proxy-groups:
         - vmess-2184830592
         - vmess-2184830599
         - vmess-2185170111
-        - vless-2187094631
         - trojan-2188187909
         - trojan-2188187980
         - vmess-2188577021
@@ -1322,7 +1227,6 @@ proxy-groups:
         - trojan-2192284546
         - vmess-2193746956
         - vmess-2195720794
-        - vless-2196106550
         - trojan-2196106557
         - trojan-2196106563
         - vmess-2197533843
@@ -1350,7 +1254,6 @@ proxy-groups:
         - vmess-2205849310
         - vmess-2206344453
         - vmess-2206344463
-        - vless-2206589299
         - vmess-2206805551
         - vless-2207352493
         - vmess-2207506597
@@ -1362,17 +1265,12 @@ proxy-groups:
         - vless-2208427961
         - vmess-2208781799
         - vmess-2208920036
-        - vmess-2208920888
-        - vmess-2208920892
-        - vmess-2208932178
-        - vmess-2208932179
+        - vmess-2209568748
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - vless-1827619963
-        - vless-2068009087
         - vless-2079106498
         - trojan-2152772646
         - trojan-2152772652
@@ -1390,7 +1288,6 @@ proxy-groups:
         - trojan-2155585581
         - trojan-2155585583
         - trojan-2155860644
-        - trojan-2155860645
         - trojan-2155860654
         - trojan-2156497892
         - trojan-2156870674
@@ -1439,7 +1336,6 @@ proxy-groups:
         - vmess-2184830592
         - vmess-2184830599
         - vmess-2185170111
-        - vless-2187094631
         - trojan-2188187909
         - trojan-2188187980
         - vmess-2188577021
@@ -1447,7 +1343,6 @@ proxy-groups:
         - trojan-2192284546
         - vmess-2193746956
         - vmess-2195720794
-        - vless-2196106550
         - trojan-2196106557
         - trojan-2196106563
         - vmess-2197533843
@@ -1475,7 +1370,6 @@ proxy-groups:
         - vmess-2205849310
         - vmess-2206344453
         - vmess-2206344463
-        - vless-2206589299
         - vmess-2206805551
         - vless-2207352493
         - vmess-2207506597
@@ -1487,10 +1381,7 @@ proxy-groups:
         - vless-2208427961
         - vmess-2208781799
         - vmess-2208920036
-        - vmess-2208920888
-        - vmess-2208920892
-        - vmess-2208932178
-        - vmess-2208932179
+        - vmess-2209568748
       type: select
 rules:
     - MATCH,select

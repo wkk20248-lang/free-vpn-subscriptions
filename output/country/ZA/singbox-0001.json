@@ -61,6 +61,51 @@
       "type": "shadowsocks"
     },
     {
+      "server": "139.84.242.103",
+      "server_port": 443,
+      "tag": "vless-1853465143",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "vlso5.1d.mom",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "headers": {
+          "Host": "vlso5.1d.mom"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "a1de0630-5786-48a0-84f6-dc6f2de10d6d"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "129.232.175.90",
+      "server_port": 8443,
+      "tag": "vless-2170934344",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "adfstat.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
       "flow": "xtls-rprx-vision",
       "server": "129.232.175.90",
       "server_port": 8443,
@@ -863,6 +908,24 @@
     {
       "alter_id": 0,
       "security": "auto",
+      "server": "172.99.189.98",
+      "server_port": 1270,
+      "tag": "vmess-2207880689",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
       "server": "217.217.207.15",
       "server_port": 11371,
       "tag": "vmess-2208401475",
@@ -889,12 +952,28 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "217.217.207.15",
+      "server_port": 11371,
+      "tag": "vmess-2209567514",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "xmfhlpy.com"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
       "interval": "5m",
       "outbounds": [
         "shadowsocks-1827146396",
         "shadowsocks-1827146619",
         "wireguard-1853439809",
         "wireguard-1853463346",
+        "vless-1853465143",
+        "vless-2170934344",
         "vless-2171253418",
         "vmess-2172650368",
         "vmess-2173243037",
@@ -944,8 +1023,10 @@
         "vmess-2207069619",
         "vmess-2207257498",
         "vless-2207879765",
+        "vmess-2207880689",
         "vmess-2208401475",
-        "vmess-2208845710"
+        "vmess-2208845710",
+        "vmess-2209567514"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -958,6 +1039,8 @@
         "shadowsocks-1827146619",
         "wireguard-1853439809",
         "wireguard-1853463346",
+        "vless-1853465143",
+        "vless-2170934344",
         "vless-2171253418",
         "vmess-2172650368",
         "vmess-2173243037",
@@ -1007,8 +1090,10 @@
         "vmess-2207069619",
         "vmess-2207257498",
         "vless-2207879765",
+        "vmess-2207880689",
         "vmess-2208401475",
-        "vmess-2208845710"
+        "vmess-2208845710",
+        "vmess-2209567514"
       ],
       "tag": "select",
       "type": "selector"
