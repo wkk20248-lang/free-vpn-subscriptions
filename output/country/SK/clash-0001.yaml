@@ -611,6 +611,20 @@ proxies:
       server: 178.83.150.9
       type: ss
       udp: true
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: vless-2189698435
+      network: tcp
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 178.83.150.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     - alterId: 0
       cipher: auto
       name: vmess-2190868945
@@ -791,6 +805,30 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - alterId: 0
+      cipher: auto
+      name: vmess-2209666617
+      network: tcp
+      port: 1270
+      server: leviko-sk5332.shopingggg.ir
+      servername: ""
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2210626867
+      network: tcp
+      port: 1270
+      server: leviko-sk5332.shopingggg.ir
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
@@ -843,6 +881,7 @@ proxy-groups:
         - vless-2186636048
         - vmess-2186972887
         - shadowsocks-2189567248
+        - vless-2189698435
         - vmess-2190868945
         - vless-2194779110
         - vmess-2195920207
@@ -857,6 +896,8 @@ proxy-groups:
         - vmess-2202982417
         - vless-2203136504
         - vless-2207727352
+        - vmess-2209666617
+        - vmess-2210626867
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -910,6 +951,7 @@ proxy-groups:
         - vless-2186636048
         - vmess-2186972887
         - shadowsocks-2189567248
+        - vless-2189698435
         - vmess-2190868945
         - vless-2194779110
         - vmess-2195920207
@@ -924,6 +966,8 @@ proxy-groups:
         - vmess-2202982417
         - vless-2203136504
         - vless-2207727352
+        - vmess-2209666617
+        - vmess-2210626867
       type: select
 rules:
     - MATCH,select
