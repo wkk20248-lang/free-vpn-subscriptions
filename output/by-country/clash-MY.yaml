@@ -1,7 +1,7 @@
 proxies:
     - alterId: 0
       cipher: auto
-      name: vmess-2198576661
+      name: vmess-2201549866
       network: tcp
       port: 1270
       server: 152.233.3.33
@@ -15,13 +15,13 @@ proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - vmess-2198576661
+        - vmess-2201549866
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - vmess-2198576661
+        - vmess-2201549866
       type: select
 rules:
     - MATCH,select
