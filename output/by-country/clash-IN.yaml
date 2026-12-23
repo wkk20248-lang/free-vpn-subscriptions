@@ -12,14 +12,19 @@ proxies:
       type: vless
       udp: true
       uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-    - name: trojan-2210611805
-      password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
-      port: 55619
-      server: 152.175.12.244
-      skip-cert-verify: true
-      sni: www.biliimg.com
-      type: trojan
+    - client-fingerprint: random
+      name: vless-2085730572
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+        short-id: 6bdc8320
+      server: in.smrtai.top
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
       udp: true
+      uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
     - client-fingerprint: chrome
       name: vless-1928317282
       network: tcp
@@ -33,8 +38,8 @@ proxies:
       type: vless
       udp: true
       uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
-    - client-fingerprint: chrome
-      name: vless-1885509385
+    - client-fingerprint: random
+      name: vless-1894626282
       network: tcp
       port: 443
       reality-opts:
@@ -64,9 +69,9 @@ proxy-groups:
       name: auto
       proxies:
         - vless-2178348462
-        - trojan-2210611805
+        - vless-2085730572
         - vless-1928317282
-        - vless-1885509385
+        - vless-1894626282
         - vless-1914959320
       type: url-test
       url: https://www.gstatic.com/generate_204
@@ -74,9 +79,9 @@ proxy-groups:
       proxies:
         - auto
         - vless-2178348462
-        - trojan-2210611805
+        - vless-2085730572
         - vless-1928317282
-        - vless-1885509385
+        - vless-1894626282
         - vless-1914959320
       type: select
 rules:

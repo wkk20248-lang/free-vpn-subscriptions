@@ -225,6 +225,14 @@ proxies:
       skip-cert-verify: true
       sni: https://t.me/oneclickvpnkeys
       type: hysteria2
+    - name: trojan-2027214823
+      password: f04de0d9d524231179110ce2f2556fae
+      port: 59443
+      server: ja304.magiclampcloud.cn
+      skip-cert-verify: true
+      sni: ja304.magiclampcloud.cn
+      type: trojan
+      udp: true
     - name: hysteria2-2060961657
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
@@ -269,6 +277,14 @@ proxies:
       server: 218.33.111.31
       skip-cert-verify: true
       sni: r.tw3.cat.bilibili.com
+      type: trojan
+      udp: true
+    - name: trojan-2073006684
+      password: 85dd0cc3-fa1b-49be-9e38-a56e8d76ab4b
+      port: 20208
+      server: sclass-01.catcat321.com
+      skip-cert-verify: true
+      sni: ""
       type: trojan
       udp: true
     - name: vless-2074021712
@@ -399,6 +415,20 @@ proxies:
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
       name: vless-2149441225
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 5m097eI1NG5Dp1moupuIcsLaBKUJt9EQfk_nW0Qn51I
+        short-id: 67e88077ab331caa
+      server: 154.9.247.40
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 3963f2bd-4aea-4461-b8e5-d485c76de9ce
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: vless-2149441321
       network: tcp
       port: 443
       reality-opts:
@@ -582,12 +612,14 @@ proxy-groups:
         - hysteria2-1854059937
         - hysteria2-1854131186
         - hysteria2-1877087164
+        - trojan-2027214823
         - hysteria2-2060961657
         - hysteria2-2063831137
         - trojan-2072053613
         - trojan-2072455062
         - trojan-2072953093
         - trojan-2072953099
+        - trojan-2073006684
         - vless-2074021712
         - trojan-2074414048
         - trojan-2074630278
@@ -604,6 +636,7 @@ proxy-groups:
         - vless-2142570779
         - vless-2142947588
         - vless-2149441225
+        - vless-2149441321
         - vless-2149463361
         - vless-2149712815
         - vless-2150056221
@@ -657,12 +690,14 @@ proxy-groups:
         - hysteria2-1854059937
         - hysteria2-1854131186
         - hysteria2-1877087164
+        - trojan-2027214823
         - hysteria2-2060961657
         - hysteria2-2063831137
         - trojan-2072053613
         - trojan-2072455062
         - trojan-2072953093
         - trojan-2072953099
+        - trojan-2073006684
         - vless-2074021712
         - trojan-2074414048
         - trojan-2074630278
@@ -679,6 +714,7 @@ proxy-groups:
         - vless-2142570779
         - vless-2142947588
         - vless-2149441225
+        - vless-2149441321
         - vless-2149463361
         - vless-2149712815
         - vless-2150056221

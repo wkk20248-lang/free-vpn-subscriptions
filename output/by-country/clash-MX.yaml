@@ -6,6 +6,42 @@ proxies:
       server: 151.242.20.36
       type: ss
       udp: true
+    - alterId: 0
+      cipher: auto
+      name: vmess-2193742954
+      network: tcp
+      port: 11371
+      server: 151.242.20.15
+      servername: ""
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2196105555
+      network: tcp
+      port: 1270
+      server: 151.242.20.35
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2196107516
+      network: tcp
+      port: 11371
+      server: 151.242.20.6
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: random
       flow: xtls-rprx-vision
       name: vless-2199605404
@@ -25,6 +61,9 @@ proxy-groups:
       name: auto
       proxies:
         - shadowsocks-2187435784
+        - vmess-2193742954
+        - vmess-2196105555
+        - vmess-2196107516
         - vless-2199605404
       type: url-test
       url: https://www.gstatic.com/generate_204
@@ -32,6 +71,9 @@ proxy-groups:
       proxies:
         - auto
         - shadowsocks-2187435784
+        - vmess-2193742954
+        - vmess-2196105555
+        - vmess-2196107516
         - vless-2199605404
       type: select
 rules:

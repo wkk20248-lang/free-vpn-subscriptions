@@ -1,6 +1,26 @@
 {
   "outbounds": [
     {
+      "server": "87.232.116.50",
+      "server_port": 443,
+      "tag": "vless-2074451065",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "7sc8q8kwlv0z9d5h.cdn.cachefleet.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "service_name": "67h2o3erm0t9imsj",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "645710cd-317d-420b-bb07-db6620cc65d0"
+    },
+    {
       "server": "79.182.72.77",
       "server_port": 443,
       "tag": "vless-2174470718",
@@ -542,6 +562,27 @@
     {
       "server": "79.182.72.98",
       "server_port": 443,
+      "tag": "vless-2211061683",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI",
+          "short_id": "e8295d03424ff37a"
+        },
+        "server_name": "4d4f0et.ee5.tidalnest.shop",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "63752397-93b6-4508-960e-d02af372e220"
+    },
+    {
+      "server": "79.182.72.98",
+      "server_port": 443,
       "tag": "vless-2211558949",
       "tls": {
         "enabled": true,
@@ -586,31 +627,6 @@
       "uuid": "e15cf973-ea3f-4414-8872-47e886354356"
     },
     {
-      "server": "48.102.218.208",
-      "server_port": 9443,
-      "tag": "vless-2211767355",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "reality": {
-          "enabled": true,
-          "public_key": "wSZ-HG-c86AH8sHhf8Sv4gyLODSO-Dt2hpNtbdmjI0s",
-          "short_id": "f091cfa65c1fabc3"
-        },
-        "server_name": "www.abb.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "ios"
-        }
-      },
-      "transport": {
-        "service_name": "grpc",
-        "type": "grpc"
-      },
-      "type": "vless",
-      "uuid": "e15cf973-ea3f-4414-8872-47e886354356"
-    },
-    {
       "password": "3736a333-65ab-4d59-a7c8-6f2023b4c930",
       "server": "daa92e0e9a3f276b529e6a07.excloud.fun",
       "server_port": 25005,
@@ -623,8 +639,40 @@
       "type": "hysteria2"
     },
     {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "77.247.111.25",
+      "server_port": 19999,
+      "tag": "shadowsocks-2212404482",
+      "type": "shadowsocks"
+    },
+    {
+      "server": "daa92e0e9a3f276b529e6a07.excloud.fun",
+      "server_port": 25012,
+      "tag": "vless-2212617941",
+      "tls": {
+        "alpn": [
+          "h2"
+        ],
+        "enabled": true,
+        "insecure": false,
+        "server_name": "daa92e0e9a3f276b529e6a07.excloud.fun",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "service_name": "grpc",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "3736a333-65ab-4d59-a7c8-6f2023b4c930"
+    },
+    {
       "interval": "5m",
       "outbounds": [
+        "vless-2074451065",
         "vless-2174470718",
         "vless-2174928309",
         "shadowsocks-2175252797",
@@ -651,10 +699,12 @@
         "vless-2208793489",
         "vless-2210708173",
         "vless-2211059726",
+        "vless-2211061683",
         "vless-2211558949",
         "vless-2211767306",
-        "vless-2211767355",
-        "hysteria2-2212054684"
+        "hysteria2-2212054684",
+        "shadowsocks-2212404482",
+        "vless-2212617941"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -663,6 +713,7 @@
     {
       "outbounds": [
         "auto",
+        "vless-2074451065",
         "vless-2174470718",
         "vless-2174928309",
         "shadowsocks-2175252797",
@@ -689,10 +740,12 @@
         "vless-2208793489",
         "vless-2210708173",
         "vless-2211059726",
+        "vless-2211061683",
         "vless-2211558949",
         "vless-2211767306",
-        "vless-2211767355",
-        "hysteria2-2212054684"
+        "hysteria2-2212054684",
+        "shadowsocks-2212404482",
+        "vless-2212617941"
       ],
       "tag": "select",
       "type": "selector"

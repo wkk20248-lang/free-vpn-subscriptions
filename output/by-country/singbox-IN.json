@@ -25,16 +25,25 @@
       "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
     },
     {
-      "password": "02e79dc6-40ed-41f6-b810-1c59980da3fe",
-      "server": "152.175.12.244",
-      "server_port": 55619,
-      "tag": "trojan-2210611805",
+      "server": "in.smrtai.top",
+      "server_port": 443,
+      "tag": "vless-2085730572",
       "tls": {
         "enabled": true,
-        "insecure": true,
-        "server_name": "www.biliimg.com"
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
+          "short_id": "6bdc8320"
+        },
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
       },
-      "type": "trojan"
+      "type": "vless",
+      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
     },
     {
       "server": "178.212.35.198",
@@ -60,7 +69,7 @@
     {
       "server": "in.smrtai.top",
       "server_port": 443,
-      "tag": "vless-1885509385",
+      "tag": "vless-1894626282",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -72,7 +81,7 @@
         "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         }
       },
       "type": "vless",
@@ -103,9 +112,9 @@
       "interval": "5m",
       "outbounds": [
         "vless-2178348462",
-        "trojan-2210611805",
+        "vless-2085730572",
         "vless-1928317282",
-        "vless-1885509385",
+        "vless-1894626282",
         "vless-1914959320"
       ],
       "tag": "auto",
@@ -116,9 +125,9 @@
       "outbounds": [
         "auto",
         "vless-2178348462",
-        "trojan-2210611805",
+        "vless-2085730572",
         "vless-1928317282",
-        "vless-1885509385",
+        "vless-1894626282",
         "vless-1914959320"
       ],
       "tag": "select",
