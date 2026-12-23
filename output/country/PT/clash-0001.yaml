@@ -1,15 +1,6 @@
 proxies:
     - alterId: 0
       cipher: auto
-      name: vmess-2066695185
-      network: tcp
-      port: 11946
-      server: board-01.ddnskunlun.com
-      type: vmess
-      udp: true
-      uuid: 4fa65799-694e-316b-b2d3-30c793777cbf
-    - alterId: 0
-      cipher: auto
       name: vmess-2170337379
       network: tcp
       port: 11371
@@ -517,11 +508,22 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2216080108
+      network: tcp
+      port: 1270
+      server: 185.222.203.17
+      servername: ""
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - vmess-2066695185
         - vmess-2170337379
         - vmess-2170420167
         - vmess-2170436466
@@ -564,12 +566,12 @@ proxy-groups:
         - vmess-2214043760
         - vmess-2214427261
         - vmess-2214809655
+        - vmess-2216080108
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - vmess-2066695185
         - vmess-2170337379
         - vmess-2170420167
         - vmess-2170436466
@@ -612,6 +614,7 @@ proxy-groups:
         - vmess-2214043760
         - vmess-2214427261
         - vmess-2214809655
+        - vmess-2216080108
       type: select
 rules:
     - MATCH,select

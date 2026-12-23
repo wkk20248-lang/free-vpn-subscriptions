@@ -431,6 +431,18 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2201359717
+      network: tcp
+      port: 1270
+      server: 178.94.237.8
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: random
       flow: xtls-rprx-vision
       name: vless-2202693506
@@ -525,6 +537,39 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2216502502
+      network: tcp
+      port: 1270
+      server: 178.94.237.8
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2216622884
+      network: tcp
+      port: 11371
+      server: 178.94.237.6
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2216668707
+      network: tcp
+      port: 5014
+      server: 81.12.35.187
+      type: vmess
+      udp: true
+      uuid: 248e9b42-4ef0-4bd5-b28e-85615214cf56
 proxy-groups:
     - interval: 300
       name: auto
@@ -564,6 +609,7 @@ proxy-groups:
         - vmess-2198264467
         - vless-2199895234
         - vmess-2200519383
+        - vmess-2201359717
         - vless-2202693506
         - vless-2206520370
         - vless-2206589294
@@ -572,6 +618,9 @@ proxy-groups:
         - vmess-2211064903
         - trojan-2212045293
         - vmess-2214809831
+        - vmess-2216502502
+        - vmess-2216622884
+        - vmess-2216668707
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -612,6 +661,7 @@ proxy-groups:
         - vmess-2198264467
         - vless-2199895234
         - vmess-2200519383
+        - vmess-2201359717
         - vless-2202693506
         - vless-2206520370
         - vless-2206589294
@@ -620,6 +670,9 @@ proxy-groups:
         - vmess-2211064903
         - trojan-2212045293
         - vmess-2214809831
+        - vmess-2216502502
+        - vmess-2216622884
+        - vmess-2216668707
       type: select
 rules:
     - MATCH,select
