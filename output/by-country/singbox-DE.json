@@ -1,15 +1,20 @@
 {
   "outbounds": [
     {
-      "server": "160.21.150.180",
-      "server_port": 2083,
-      "tag": "vless-2186995229",
-      "transport": {
-        "service_name": "service-26a089e89452",
-        "type": "grpc"
-      },
-      "type": "vless",
-      "uuid": "e3a869b9-b2cd-4070-a209-0e7ada53de9c"
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "82.153.62.18",
+      "server_port": 19999,
+      "tag": "shadowsocks-2178649068",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "64.204.147.54",
+      "server_port": 19999,
+      "tag": "shadowsocks-2186688345",
+      "type": "shadowsocks"
     },
     {
       "server": "179.69.116.216",
@@ -25,17 +30,18 @@
     {
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "server": "158.173.199.18",
+      "server": "151.242.31.126",
       "server_port": 19999,
-      "tag": "shadowsocks-2179486745",
+      "tag": "shadowsocks-2209579102",
       "type": "shadowsocks"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "vless-2186995229",
+        "shadowsocks-2178649068",
+        "shadowsocks-2186688345",
         "vless-2188561302",
-        "shadowsocks-2179486745"
+        "shadowsocks-2209579102"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -44,9 +50,10 @@
     {
       "outbounds": [
         "auto",
-        "vless-2186995229",
+        "shadowsocks-2178649068",
+        "shadowsocks-2186688345",
         "vless-2188561302",
-        "shadowsocks-2179486745"
+        "shadowsocks-2209579102"
       ],
       "tag": "select",
       "type": "selector"

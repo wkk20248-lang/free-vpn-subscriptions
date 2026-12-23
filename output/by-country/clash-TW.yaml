@@ -1,10 +1,24 @@
 proxies:
-    - name: hysteria2-2170104374
+    - name: hysteria2-2178793855
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
       server: 103.115.109.49
       skip-cert-verify: true
-      sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525f0%25259f%252587%2525a8%2525f0%25259f%252587%2525b3
+      sni: https%25253a%25252f%25252ft.me%25252fwangcai2
+      type: hysteria2
+    - name: hysteria2-1828374855
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 103.115.109.49
+      skip-cert-verify: true
+      sni: https
+      type: hysteria2
+    - name: hysteria2-2076273602
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 103.115.109.49
+      skip-cert-verify: true
+      sni: https%25253a
       type: hysteria2
     - name: hysteria2-1853331426
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
@@ -13,14 +27,14 @@ proxies:
       skip-cert-verify: true
       sni: https%3a%2f%2ft.me%2foneclickvpnkeys
       type: hysteria2
-    - name: hysteria2-2175266119
+    - name: hysteria2-2063831137
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
       server: 103.115.109.49
       skip-cert-verify: true
-      sni: off,tw
+      sni: "off"
       type: hysteria2
-    - name: trojan-2178253780
+    - name: trojan-2176615574
       password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
       port: 9444
       server: iikk.j7qe.47mb.a.rros.cc
@@ -28,21 +42,7 @@ proxies:
       sni: iikk.j7qe.47mb.a.rros.cc
       type: trojan
       udp: true
-    - name: hysteria2-2076273606
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: 103.115.109.49
-      skip-cert-verify: true
-      sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
-      type: hysteria2
-    - name: hysteria2-1830466990
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: 103.115.109.49
-      skip-cert-verify: true
-      sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3
-      type: hysteria2
-    - name: trojan-2176615574
+    - name: trojan-2178253780
       password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
       port: 9444
       server: iikk.j7qe.47mb.a.rros.cc
@@ -54,25 +54,25 @@ proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - hysteria2-2170104374
+        - hysteria2-2178793855
+        - hysteria2-1828374855
+        - hysteria2-2076273602
         - hysteria2-1853331426
-        - hysteria2-2175266119
-        - trojan-2178253780
-        - hysteria2-2076273606
-        - hysteria2-1830466990
+        - hysteria2-2063831137
         - trojan-2176615574
+        - trojan-2178253780
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - hysteria2-2170104374
+        - hysteria2-2178793855
+        - hysteria2-1828374855
+        - hysteria2-2076273602
         - hysteria2-1853331426
-        - hysteria2-2175266119
-        - trojan-2178253780
-        - hysteria2-2076273606
-        - hysteria2-1830466990
+        - hysteria2-2063831137
         - trojan-2176615574
+        - trojan-2178253780
       type: select
 rules:
     - MATCH,select

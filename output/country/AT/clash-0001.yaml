@@ -119,16 +119,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - name: vless-2075302168
-      network: ws
-      port: 443
-      server: 62.83.11.210
-      servername: v1n4.11676767.xyz
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
     - alterId: 0
       cipher: auto
       name: vmess-2100440820
@@ -567,18 +557,6 @@ proxies:
       network: tcp
       port: 1270
       server: 31.77.117.17
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: vmess-2173411067
-      network: raw
-      port: 11371
-      server: 178.208.186.6
       servername: xmfhlpy.com
       skip-cert-verify: true
       tls: true
@@ -3175,20 +3153,6 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2211767331
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-        short-id: a8
-      server: 189.74.115.10
-      servername: api.erlenwiese.top
-      tls: true
-      type: vless
-      udp: true
-      uuid: 7b874035-5cb5-4942-9998-5789ff17462e
     - name: hysteria2-2212043791
       password: 0eb8aa8e7d845ff385fb1f6307c8a95a
       port: 8443
@@ -3308,6 +3272,44 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2214809654
+      network: tcp
+      port: 1270
+      server: 95.177.87.46
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2214809725
+      network: tcp
+      port: 1270
+      server: 82.110.60.26
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2214922466
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
+        short-id: a8
+      server: 189.74.115.10
+      servername: api.erlenwiese.top
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7b874035-5cb5-4942-9998-5789ff17462e
 proxy-groups:
     - interval: 300
       name: auto
@@ -3323,7 +3325,6 @@ proxy-groups:
         - vless-2037511299
         - vmess-2062901665
         - vmess-2066682859
-        - vless-2075302168
         - vmess-2100440820
         - vmess-2141858988
         - vmess-2141859009
@@ -3361,7 +3362,6 @@ proxy-groups:
         - vmess-2171835958
         - vmess-2171893825
         - vmess-2172268269
-        - vmess-2173411067
         - vmess-2173415913
         - vmess-2173415914
         - vmess-2173415916
@@ -3571,7 +3571,6 @@ proxy-groups:
         - vmess-2211064468
         - vmess-2211318661
         - vless-2211558926
-        - vless-2211767331
         - hysteria2-2212043791
         - vmess-2212226403
         - vmess-2212384925
@@ -3582,6 +3581,9 @@ proxy-groups:
         - vless-2213756733
         - vmess-2213757223
         - vmess-2214029233
+        - vmess-2214809654
+        - vmess-2214809725
+        - vless-2214922466
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -3598,7 +3600,6 @@ proxy-groups:
         - vless-2037511299
         - vmess-2062901665
         - vmess-2066682859
-        - vless-2075302168
         - vmess-2100440820
         - vmess-2141858988
         - vmess-2141859009
@@ -3636,7 +3637,6 @@ proxy-groups:
         - vmess-2171835958
         - vmess-2171893825
         - vmess-2172268269
-        - vmess-2173411067
         - vmess-2173415913
         - vmess-2173415914
         - vmess-2173415916
@@ -3846,7 +3846,6 @@ proxy-groups:
         - vmess-2211064468
         - vmess-2211318661
         - vless-2211558926
-        - vless-2211767331
         - hysteria2-2212043791
         - vmess-2212226403
         - vmess-2212384925
@@ -3857,6 +3856,9 @@ proxy-groups:
         - vless-2213756733
         - vmess-2213757223
         - vmess-2214029233
+        - vmess-2214809654
+        - vmess-2214809725
+        - vless-2214922466
       type: select
 rules:
     - MATCH,select
