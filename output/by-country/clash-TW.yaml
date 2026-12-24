@@ -1,68 +1,94 @@
 proxies:
-    - name: hysteria2-1828372303
+    - name: hysteria2-2178793856
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 103.115.109.49
+      skip-cert-verify: true
+      sni: https%2525253a
+      type: hysteria2
+    - name: hysteria2-1828374855
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 103.115.109.49
+      skip-cert-verify: true
+      sni: https
+      type: hysteria2
+    - name: hysteria2-1853331609
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 160.187.100.109
+      skip-cert-verify: true
+      sni: ""
+      type: hysteria2
+    - name: hysteria2-1830466990
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 103.115.109.49
+      skip-cert-verify: true
+      sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3
+      type: hysteria2
+    - name: hysteria2-2063831137
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 103.115.109.49
+      skip-cert-verify: true
+      sni: "off"
+      type: hysteria2
+    - name: hysteria2-2178793855
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 103.115.109.49
+      skip-cert-verify: true
+      sni: https%25253a%25252f%25252ft.me%25252fwangcai2
+      type: hysteria2
+    - name: hysteria2-1828371253
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 103.115.109.49
+      skip-cert-verify: true
+      sni: 103.115.109.49
+      type: hysteria2
+    - name: hysteria2-1828372442
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
       server: vpn-tw-002.fastervpn.world
       skip-cert-verify: true
-      sni: vpn-tw-002.fastervpn.world\u0026insecure=1\u0026allowinsecure=1
+      sni: vpn-tw-002.fastervpn.world
       type: hysteria2
-    - name: hysteria2-1828372344
+    - name: hysteria2-2076273606
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
-      server: vpn-tw-002.fastervpn.world
+      server: 103.115.109.49
       skip-cert-verify: true
-      sni: vk.com
+      sni: https%253a%252f%252ft.me%252fwangcai2%25f0%259f%2587%25a8%25f0%259f%2587%25b3
       type: hysteria2
-    - name: hysteria2-2170104373
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: vpn-tw-002.fastervpn.world
-      skip-cert-verify: true
-      sni: vpn-tw-002.fastervpn.world%25255cu0026insecure%25253d1%25255cu0026allowinsecure%25253d1
-      type: hysteria2
-    - name: hysteria2-1828372812
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: vpn-tw-002.fastervpn.world
-      skip-cert-verify: true
-      sni: speedtest.tinkoff.ru
-      type: hysteria2
-    - name: hysteria2-1827145791
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: vpn-tw-002.fastervpn.world
-      skip-cert-verify: true
-      sni: whatsapp.com
-      type: hysteria2
-    - name: trojan-2178253780
-      password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-      port: 9444
-      server: iikk.j7qe.47mb.a.rros.cc
-      skip-cert-verify: true
-      sni: iikk.j7qe.47mb.a.rros.cc
-      type: trojan
-      udp: true
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - hysteria2-1828372303
-        - hysteria2-1828372344
-        - hysteria2-2170104373
-        - hysteria2-1828372812
-        - hysteria2-1827145791
-        - trojan-2178253780
+        - hysteria2-2178793856
+        - hysteria2-1828374855
+        - hysteria2-1853331609
+        - hysteria2-1830466990
+        - hysteria2-2063831137
+        - hysteria2-2178793855
+        - hysteria2-1828371253
+        - hysteria2-1828372442
+        - hysteria2-2076273606
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - hysteria2-1828372303
-        - hysteria2-1828372344
-        - hysteria2-2170104373
-        - hysteria2-1828372812
-        - hysteria2-1827145791
-        - trojan-2178253780
+        - hysteria2-2178793856
+        - hysteria2-1828374855
+        - hysteria2-1853331609
+        - hysteria2-1830466990
+        - hysteria2-2063831137
+        - hysteria2-2178793855
+        - hysteria2-1828371253
+        - hysteria2-1828372442
+        - hysteria2-2076273606
       type: select
 rules:
     - MATCH,select

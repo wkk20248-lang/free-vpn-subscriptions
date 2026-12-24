@@ -20,27 +20,6 @@
       "private_key": "cIq+3tcHVT7gRMl4kIv0WE68ERiTmDtA7rhyHhLJ/mg=",
       "tag": "wireguard-1853439809",
       "type": "wireguard"
-    },
-    {
-      "address": [
-        "100.80.234.177/32"
-      ],
-      "peers": [
-        {
-          "address": "197.242.159.229",
-          "allowed_ips": [
-            "0.0.0.0/0",
-            "::/0"
-          ],
-          "port": 65142,
-          "pre_shared_key": "N/gfMZSjvP8mbXfVP2hnD5CX8BkGvOyheJ67mCpD+QQ=",
-          "public_key": "Nh5LEJT44xbuvTQnv3OZ0bXi09BFXV4SBB1XVMI12Ec=",
-          "reserved": "AAAA"
-        }
-      ],
-      "private_key": "cIq+3tcHVT7gRMl4kIv0WE68ERiTmDtA7rhyHhLJ/mg=",
-      "tag": "wireguard-1853463346",
-      "type": "wireguard"
     }
   ],
   "outbounds": [
@@ -51,6 +30,51 @@
       "server_port": 443,
       "tag": "shadowsocks-1827146619",
       "type": "shadowsocks"
+    },
+    {
+      "server": "139.84.242.103",
+      "server_port": 443,
+      "tag": "vless-1853465143",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "vlso5.1d.mom",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "headers": {
+          "Host": "vlso5.1d.mom"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "a1de0630-5786-48a0-84f6-dc6f2de10d6d"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "129.232.175.90",
+      "server_port": 8443,
+      "tag": "vless-2170934344",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "adfstat.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
       "alter_id": 0,
@@ -873,18 +897,6 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "password": "02bc16fa-86f3-4f12-8d83-132264bfd20d",
-      "server": "152.175.12.244",
-      "server_port": 55619,
-      "tag": "trojan-2212540247",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "www.biliimg.com"
-      },
-      "type": "trojan"
-    },
-    {
       "alter_id": 0,
       "security": "auto",
       "server": "217.217.207.15",
@@ -897,22 +909,6 @@
       },
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "password": "02bc16fa-86f3-4f12-8d83-132264bfd20d",
-      "server": "152.175.12.244",
-      "server_port": 55619,
-      "tag": "trojan-2213537738",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "www.biliimg.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "trojan"
     },
     {
       "password": "02bc16fa-86f3-4f12-8d83-132264bfd20d",
@@ -963,7 +959,8 @@
       "outbounds": [
         "shadowsocks-1827146619",
         "wireguard-1853439809",
-        "wireguard-1853463346",
+        "vless-1853465143",
+        "vless-2170934344",
         "vmess-2172650368",
         "vmess-2173243037",
         "vmess-2173363285",
@@ -1015,9 +1012,7 @@
         "vmess-2208401475",
         "vmess-2208845710",
         "vmess-2209567514",
-        "trojan-2212540247",
         "vmess-2213318603",
-        "trojan-2213537738",
         "trojan-2214544749",
         "vmess-2217303852",
         "vmess-2217795818"
@@ -1031,7 +1026,8 @@
         "auto",
         "shadowsocks-1827146619",
         "wireguard-1853439809",
-        "wireguard-1853463346",
+        "vless-1853465143",
+        "vless-2170934344",
         "vmess-2172650368",
         "vmess-2173243037",
         "vmess-2173363285",
@@ -1083,9 +1079,7 @@
         "vmess-2208401475",
         "vmess-2208845710",
         "vmess-2209567514",
-        "trojan-2212540247",
         "vmess-2213318603",
-        "trojan-2213537738",
         "trojan-2214544749",
         "vmess-2217303852",
         "vmess-2217795818"

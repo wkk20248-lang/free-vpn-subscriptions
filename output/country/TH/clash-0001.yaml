@@ -1,12 +1,4 @@
 proxies:
-    - name: trojan-1832864237
-      password: 53b0c468a3ef95de5ec22f517072bdcd
-      port: 59443
-      server: ja304.magiclampcloud.cn
-      skip-cert-verify: false
-      sni: ja304.magiclampcloud.cn
-      type: trojan
-      udp: true
     - name: vless-2143625204
       network: ws
       port: 80
@@ -49,6 +41,13 @@ proxies:
       type: vless
       udp: true
       uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
+    - name: vless-2183261651
+      network: ws
+      port: 80
+      server: 143.204.1.73
+      type: vless
+      udp: true
+      uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
     - name: vless-2191138696
       network: ws
       port: 80
@@ -74,13 +73,13 @@ proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - trojan-1832864237
         - vless-2143625204
         - vless-2145248474
         - vless-2162309874
         - vless-2165026346
         - vless-2169036132
         - vless-2169036142
+        - vless-2183261651
         - vless-2191138696
         - vless-2198324694
         - vless-2200356947
@@ -89,13 +88,13 @@ proxy-groups:
     - name: select
       proxies:
         - auto
-        - trojan-1832864237
         - vless-2143625204
         - vless-2145248474
         - vless-2162309874
         - vless-2165026346
         - vless-2169036132
         - vless-2169036142
+        - vless-2183261651
         - vless-2191138696
         - vless-2198324694
         - vless-2200356947
