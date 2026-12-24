@@ -1,11 +1,4 @@
 proxies:
-    - name: hysteria2-2175266119
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: 103.115.109.49
-      skip-cert-verify: true
-      sni: off,tw
-      type: hysteria2
     - name: hysteria2-1828371253
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
@@ -13,64 +6,35 @@ proxies:
       skip-cert-verify: true
       sni: 103.115.109.49
       type: hysteria2
-    - name: hysteria2-1828372344
+    - name: hysteria2-1828371338
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 103.115.109.49
+      skip-cert-verify: true
+      sni: https://t.me/wangcai2
+      type: hysteria2
+    - name: hysteria2-1828372303
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
       server: vpn-tw-002.fastervpn.world
       skip-cert-verify: true
-      sni: vk.com
-      type: hysteria2
-    - name: hysteria2-2076273625
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: vpn-tw-002.fastervpn.world
-      skip-cert-verify: true
-      sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
-      type: hysteria2
-    - name: hysteria2-1832765000
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: 103.115.109.49
-      skip-cert-verify: true
-      sni: ""
-      type: hysteria2
-    - name: hysteria2-2076273602
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: 103.115.109.49
-      skip-cert-verify: true
-      sni: https%25253a
-      type: hysteria2
-    - name: hysteria2-2178810325
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: 103.115.109.49
-      skip-cert-verify: true
-      sni: https%2525253a%2525252f%2525252ft.me%2525252fwangcai2%252525f0%2525259f%25252587%252525a8%252525f0%2525259f%25252587%252525b3
+      sni: vpn-tw-002.fastervpn.world\u0026insecure=1\u0026allowinsecure=1
       type: hysteria2
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - hysteria2-2175266119
         - hysteria2-1828371253
-        - hysteria2-1828372344
-        - hysteria2-2076273625
-        - hysteria2-1832765000
-        - hysteria2-2076273602
-        - hysteria2-2178810325
+        - hysteria2-1828371338
+        - hysteria2-1828372303
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - hysteria2-2175266119
         - hysteria2-1828371253
-        - hysteria2-1828372344
-        - hysteria2-2076273625
-        - hysteria2-1832765000
-        - hysteria2-2076273602
-        - hysteria2-2178810325
+        - hysteria2-1828371338
+        - hysteria2-1828372303
       type: select
 rules:
     - MATCH,select
