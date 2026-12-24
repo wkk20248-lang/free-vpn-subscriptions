@@ -517,6 +517,49 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - name: hysteria2-2219622616
+      password: f25f19f29ce3fb53a35bf1b35b452a43
+      port: 50160
+      server: 129.159.156.109
+      skip-cert-verify: true
+      sni: maps.google.com
+      type: hysteria2
+    - alterId: 0
+      cipher: auto
+      name: vmess-2219643045
+      network: tcp
+      port: 11371
+      server: 79.176.255.6
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2219838072
+      network: tcp
+      port: 11371
+      server: 79.176.255.6
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2220119632
+      network: tcp
+      port: 11371
+      server: 79.176.255.6
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
@@ -564,6 +607,10 @@ proxy-groups:
         - vmess-2217453035
         - vmess-2219000782
         - vmess-2219303111
+        - hysteria2-2219622616
+        - vmess-2219643045
+        - vmess-2219838072
+        - vmess-2220119632
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -612,6 +659,10 @@ proxy-groups:
         - vmess-2217453035
         - vmess-2219000782
         - vmess-2219303111
+        - hysteria2-2219622616
+        - vmess-2219643045
+        - vmess-2219838072
+        - vmess-2220119632
       type: select
 rules:
     - MATCH,select
