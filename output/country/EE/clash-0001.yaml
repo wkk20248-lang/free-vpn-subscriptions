@@ -478,6 +478,19 @@ proxies:
       type: vless
       udp: true
       uuid: 9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0
+    - client-fingerprint: firefox
+      name: vless-2215953269
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+        short-id: e8295d03424ff37a
+      server: 79.182.72.77
+      servername: 4d4f0et.ee5.tidalnest.shop
+      tls: true
+      type: vless
+      udp: true
+      uuid: 63752397-93b6-4508-960e-d02af372e220
     - client-fingerprint: chrome
       name: vless-2216075825
       network: tcp
@@ -517,6 +530,34 @@ proxies:
       type: vless
       udp: true
       uuid: 63752397-93b6-4508-960e-d02af372e220
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: vless-2217485239
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: 13nLTYkdBEFR-A4CfK2beOx-5LKEsXh1QHPq8Kt52BQ
+        short-id: 7271129440ade8fa
+      server: 23.230.179.112
+      servername: login.sakhweb.fyi
+      tls: true
+      type: vless
+      udp: true
+      uuid: cb89fb81-3038-407d-b0f1-8ec3840dc489
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: vless-2217763875
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: JRvrwtcTPe6IJPg6GYCxLl2wefVHByD6fd_jZod8jk8
+        short-id: f015891af294adaf
+      server: 194.76.114.113
+      servername: ee01.importmsk.org
+      tls: true
+      type: vless
+      udp: true
+      uuid: 16cabb49-682e-47da-b569-480be47dcb82
 proxy-groups:
     - interval: 300
       name: auto
@@ -558,9 +599,12 @@ proxy-groups:
         - vless-2213631970
         - vless-2215356637
         - vless-2215691897
+        - vless-2215953269
         - vless-2216075825
         - vless-2216247088
         - vless-2216319225
+        - vless-2217485239
+        - vless-2217763875
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -603,9 +647,12 @@ proxy-groups:
         - vless-2213631970
         - vless-2215356637
         - vless-2215691897
+        - vless-2215953269
         - vless-2216075825
         - vless-2216247088
         - vless-2216319225
+        - vless-2217485239
+        - vless-2217763875
       type: select
 rules:
     - MATCH,select
