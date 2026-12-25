@@ -1,29 +1,28 @@
 proxies:
     - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2218087658
-      network: raw
+      name: vless-2178348462
+      network: tcp
       port: 443
       reality-opts:
-        public-key: vmfBYuIZJyp4UALCypVQObv91pn1NfkpYnOePp4JyDI
-        short-id: ""
-      server: 150.40.126.61
-      servername: rs01.importmsk.org
+        public-key: 3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q
+        short-id: 6bdc8320
+      server: 178.212.35.198
+      servername: www.cloudflare.com
       tls: true
       type: vless
       udp: true
-      uuid: 507138da-7e9c-45e5-b72c-2afacab290a5
+      uuid: 6bdc8320-7eae-46fc-be08-f5f54e65dfc8
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - vless-2218087658
+        - vless-2178348462
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - vless-2218087658
+        - vless-2178348462
       type: select
 rules:
     - MATCH,select

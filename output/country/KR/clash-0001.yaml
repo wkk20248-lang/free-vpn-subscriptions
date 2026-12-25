@@ -61,6 +61,13 @@ proxies:
       type: vless
       udp: true
       uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
+    - cipher: chacha20-ietf-poly1305
+      name: shadowsocks-1827963182
+      password: "12242"
+      port: 10099
+      server: 115.161.136.145
+      type: ss
+      udp: true
     - alterId: 0
       cipher: auto
       name: vmess-1827963301
@@ -387,6 +394,26 @@ proxies:
       type: vless
       udp: true
       uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+    - name: vless-1986723795
+      network: ws
+      port: 443
+      server: 104.26.1.117
+      servername: erupencompanypdr.pages.dev
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: bdde0eb9-62c6-4d30-ac96-ab10d8eb7939
+    - name: vless-2007877119
+      network: ws
+      port: 443
+      server: 130.94.29.155
+      servername: v1n3.11676767.xyz
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
     - alterId: 0
       cipher: auto
       name: vmess-2009645526
@@ -1594,6 +1621,20 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
+      name: vless-2190044166
+      network: tcp
+      port: 8443
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 141.164.34.105
+      servername: adfstat.yandex.ru
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
       name: vless-2190044205
       network: raw
       port: 2053
@@ -2111,19 +2152,6 @@ proxies:
       skip-cert-verify: true
       sni: maps.google.com
       type: hysteria2
-    - client-fingerprint: chrome
-      name: vless-2221093764
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: cE6TcI1vtDNH8Qf1Q9bzS3oVb8NZpHcz7X7b9ltBExk
-        short-id: 17386762087dee01
-      server: 221.168.46.13
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7da2b6b-ae4b-4190-b01b-12595b399c1b
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
       name: vless-2221119312
@@ -2153,21 +2181,74 @@ proxies:
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
     - client-fingerprint: chrome
-      name: vless-2221436380
-      network: raw
-      port: 443
+      flow: xtls-rprx-vision
+      name: vless-2221440343
+      network: tcp
+      port: 15774
       reality-opts:
-        public-key: cE6TcI1vtDNH8Qf1Q9bzS3oVb8NZpHcz7X7b9ltBExk
-        short-id: 17386762087dee01
-      server: 221.168.46.13
-      servername: www.cloudflare.com
+        public-key: Mp9JHwGWY_pc1NZFVBjheFRvObh55VDh5Lv-vIEAPSs
+        short-id: ff9fae48e4ad279c
+      server: lb7.yqlink.top
+      servername: www.taobao.com
       tls: true
       type: vless
       udp: true
-      uuid: a7da2b6b-ae4b-4190-b01b-12595b399c1b
-    - client-fingerprint: chrome
+      uuid: 8485a09c-9f3b-4aa7-b006-59c555f44ba5
+    - name: vless-2222076344
+      network: ws
+      port: 443
+      server: 162.159.237.72
+      servername: xx.jimobenpao.com
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+    - client-fingerprint: firefox
       flow: xtls-rprx-vision
-      name: vless-2221440343
+      name: vless-2222327661
+      network: tcp
+      port: 15774
+      reality-opts:
+        public-key: Mp9JHwGWY_pc1NZFVBjheFRvObh55VDh5Lv-vIEAPSs
+        short-id: ff9fae48e4ad279c
+      server: 47.76.47.117
+      servername: www.taobao.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 8485a09c-9f3b-4aa7-b006-59c555f44ba5
+    - name: hysteria2-2222687249
+      password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+      port: 443
+      server: 52.79.200.27
+      skip-cert-verify: true
+      sni: www.bing.com
+      type: hysteria2
+    - cipher: chacha20-ietf-poly1305
+      name: shadowsocks-2222784175
+      password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+      port: 8443
+      server: 52.79.200.27
+      type: ss
+      udp: true
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: vless-2223056200
+      network: tcp
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 64.176.226.66
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: vless-2223056203
       network: tcp
       port: 15774
       reality-opts:
@@ -2189,6 +2270,7 @@ proxy-groups:
         - vmess-1827161044
         - vmess-1827161110
         - vless-1827188309
+        - shadowsocks-1827963182
         - vmess-1827963301
         - shadowsocks-1827983920
         - hysteria2-1828373224
@@ -2227,6 +2309,8 @@ proxy-groups:
         - vmess-1966186682
         - vmess-1968791910
         - vless-1982592806
+        - vless-1986723795
+        - vless-2007877119
         - vmess-2009645526
         - vless-2033987213
         - vmess-2050892277
@@ -2334,6 +2418,7 @@ proxy-groups:
         - hysteria2-2183667479
         - vless-2184262113
         - vmess-2184803276
+        - vless-2190044166
         - vless-2190044205
         - vless-2193740562
         - vmess-2194212847
@@ -2377,11 +2462,15 @@ proxy-groups:
         - vmess-2214389327
         - vmess-2214394278
         - hysteria2-2219622631
-        - vless-2221093764
         - vless-2221119312
         - vless-2221417217
-        - vless-2221436380
         - vless-2221440343
+        - vless-2222076344
+        - vless-2222327661
+        - hysteria2-2222687249
+        - shadowsocks-2222784175
+        - vless-2223056200
+        - vless-2223056203
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -2393,6 +2482,7 @@ proxy-groups:
         - vmess-1827161044
         - vmess-1827161110
         - vless-1827188309
+        - shadowsocks-1827963182
         - vmess-1827963301
         - shadowsocks-1827983920
         - hysteria2-1828373224
@@ -2431,6 +2521,8 @@ proxy-groups:
         - vmess-1966186682
         - vmess-1968791910
         - vless-1982592806
+        - vless-1986723795
+        - vless-2007877119
         - vmess-2009645526
         - vless-2033987213
         - vmess-2050892277
@@ -2538,6 +2630,7 @@ proxy-groups:
         - hysteria2-2183667479
         - vless-2184262113
         - vmess-2184803276
+        - vless-2190044166
         - vless-2190044205
         - vless-2193740562
         - vmess-2194212847
@@ -2581,11 +2674,15 @@ proxy-groups:
         - vmess-2214389327
         - vmess-2214394278
         - hysteria2-2219622631
-        - vless-2221093764
         - vless-2221119312
         - vless-2221417217
-        - vless-2221436380
         - vless-2221440343
+        - vless-2222076344
+        - vless-2222327661
+        - hysteria2-2222687249
+        - shadowsocks-2222784175
+        - vless-2223056200
+        - vless-2223056203
       type: select
 rules:
     - MATCH,select

@@ -1,15 +1,24 @@
 proxies:
-    - flow: xtls-rprx-vision
-      name: vless-2130901475
-      network: tcp
-      port: 8443
-      server: 196.198.111.244
-      servername: 6b128932-v4.cervantes.org.uk
+    - name: vless-2074451065
+      network: grpc
+      port: 443
+      server: 87.232.116.50
+      servername: 7sc8q8kwlv0z9d5h.cdn.cachefleet.com
       skip-cert-verify: false
       tls: true
       type: vless
       udp: true
-      uuid: adef9c8a-7d40-45c6-86a5-83aa26990e25
+      uuid: 645710cd-317d-420b-bb07-db6620cc65d0
+    - name: vless-2077967398
+      network: grpc
+      port: 443
+      server: 87.232.116.50
+      servername: 7sc8q8kwlv0z9d5h.cdn.cachefleet.com
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 645710cd-317d-420b-bb07-db6620cc65d0
     - client-fingerprint: firefox
       name: vless-2174470718
       network: tcp
@@ -476,19 +485,6 @@ proxies:
       type: vless
       udp: true
       uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-    - client-fingerprint: chrome
-      name: vless-2215691897
-      network: grpc
-      port: 443
-      reality-opts:
-        public-key: a41E7TMLeqdLvKuyUSEoe1vPiRbZNB1RBGqOxIj75wA
-        short-id: 7c63822f8f097d92
-      server: 1a62abg.ee4.quillpoint.pics
-      servername: 1a62abg.ee4.quillpoint.pics
-      tls: true
-      type: vless
-      udp: true
-      uuid: 9b8bf9a6-0299-4c9f-ad28-54eaabaa5ce0
     - client-fingerprint: firefox
       name: vless-2215953269
       network: tcp
@@ -568,11 +564,51 @@ proxies:
       type: vless
       udp: true
       uuid: 63752397-93b6-4508-960e-d02af372e220
+    - client-fingerprint: firefox
+      name: vless-2222146437
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+        short-id: e8295d03424ff37a
+      server: 79.182.72.202
+      servername: 4d4f0et.ee5.tidalnest.shop
+      tls: true
+      type: vless
+      udp: true
+      uuid: 63752397-93b6-4508-960e-d02af372e220
+    - client-fingerprint: firefox
+      name: vless-2223205691
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+        short-id: e8295d03424ff37a
+      server: 4d4f0et.ee5.tidalnest.shop
+      servername: 4d4f0et.ee5.tidalnest.shop
+      tls: true
+      type: vless
+      udp: true
+      uuid: 63752397-93b6-4508-960e-d02af372e220
+    - client-fingerprint: firefox
+      name: vless-2223791107
+      network: raw
+      port: 443
+      reality-opts:
+        public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+        short-id: e8295d03424ff37a
+      server: 79.182.72.202
+      servername: 4d4f0et.ee5.tidalnest.shop
+      tls: true
+      type: vless
+      udp: true
+      uuid: 63752397-93b6-4508-960e-d02af372e220
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - vless-2130901475
+        - vless-2074451065
+        - vless-2077967398
         - vless-2174470718
         - vless-2174928309
         - shadowsocks-2175252797
@@ -609,19 +645,22 @@ proxy-groups:
         - vless-2213631961
         - vless-2213631970
         - vless-2215356637
-        - vless-2215691897
         - vless-2215953269
         - vless-2216075825
         - vless-2216247088
         - vless-2216319225
         - vless-2220117733
         - vless-2220166608
+        - vless-2222146437
+        - vless-2223205691
+        - vless-2223791107
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - vless-2130901475
+        - vless-2074451065
+        - vless-2077967398
         - vless-2174470718
         - vless-2174928309
         - shadowsocks-2175252797
@@ -658,13 +697,15 @@ proxy-groups:
         - vless-2213631961
         - vless-2213631970
         - vless-2215356637
-        - vless-2215691897
         - vless-2215953269
         - vless-2216075825
         - vless-2216247088
         - vless-2216319225
         - vless-2220117733
         - vless-2220166608
+        - vless-2222146437
+        - vless-2223205691
+        - vless-2223791107
       type: select
 rules:
     - MATCH,select
