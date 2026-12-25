@@ -93,6 +93,18 @@
       "type": "trojan"
     },
     {
+      "password": "5931134d1cde66bf83a54acdfebe7ab2",
+      "server": "47.250.84.25",
+      "server_port": 443,
+      "tag": "trojan-1853338708",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "47.250.84.25"
+      },
+      "type": "trojan"
+    },
+    {
       "alter_id": 0,
       "security": "auto",
       "server": "47.250.135.244",
@@ -444,6 +456,28 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "server": "107.149.188.183",
+      "server_port": 443,
+      "tag": "vless-2225660380",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "8-mXzYkKz20Ky5o_BWYYvFDBiFn6jPgG37dJ9A8c51g",
+          "short_id": "d775f62d2182fd20"
+        },
+        "server_name": "www.17173.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "f40527d6-6a30-418c-a42b-4bc17e898780"
+    },
+    {
       "interval": "5m",
       "outbounds": [
         "trojan-1827147881",
@@ -454,6 +488,7 @@
         "trojan-1828372359",
         "vmess-1828395710",
         "trojan-1829089487",
+        "trojan-1853338708",
         "vmess-1853350294",
         "vmess-1854042048",
         "vmess-1854343766",
@@ -483,7 +518,8 @@
         "shadowsocks-2212706039",
         "shadowsocks-2212706041",
         "vmess-2215580311",
-        "vmess-2218168363"
+        "vmess-2218168363",
+        "vless-2225660380"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -500,6 +536,7 @@
         "trojan-1828372359",
         "vmess-1828395710",
         "trojan-1829089487",
+        "trojan-1853338708",
         "vmess-1853350294",
         "vmess-1854042048",
         "vmess-1854343766",
@@ -529,7 +566,8 @@
         "shadowsocks-2212706039",
         "shadowsocks-2212706041",
         "vmess-2215580311",
-        "vmess-2218168363"
+        "vmess-2218168363",
+        "vless-2225660380"
       ],
       "tag": "select",
       "type": "selector"

@@ -281,20 +281,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2221910325
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: yV5L3uAs0sXblP5zHJ1VBEuv0B3BuW1ncKJNSxNb8Q0
-        short-id: ""
-      server: 103.200.28.189
-      servername: cz.unlocknet.store
-      tls: true
-      type: vless
-      udp: true
-      uuid: 5a4df113-cb28-4acf-a947-0aa5c11aa992
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
       name: vless-2222016402
@@ -309,40 +295,32 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - client-fingerprint: firefox
+    - client-fingerprint: random
       flow: xtls-rprx-vision
-      name: vless-2222992352
-      network: raw
-      port: 443
+      name: vless-2226299159
+      network: tcp
+      port: 52014
       reality-opts:
-        public-key: yV5L3uAs0sXblP5zHJ1VBEuv0B3BuW1ncKJNSxNb8Q0
-        short-id: ""
-      server: 103.200.28.189
-      servername: cz.unlocknet.store
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 91.146.124.7
+      servername: cloudflare.com
       tls: true
       type: vless
       udp: true
-      uuid: 5a4df113-cb28-4acf-a947-0aa5c11aa992
-    - name: vless-2223205723
-      network: grpc
-      port: 443
-      server: vltavacore.top
-      servername: api.visteno.site
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - alterId: 0
+      cipher: auto
+      name: vmess-2226418359
+      network: tcp
+      port: 11371
+      server: 91.146.124.15
+      servername: xmfhlpy.com
       skip-cert-verify: false
       tls: true
-      type: vless
+      type: vmess
       udp: true
-      uuid: 46003b17-f0cd-4c8b-a1de-3e8da52c3f5b
-    - name: vless-2223705368
-      network: grpc
-      port: 443
-      server: 189.74.118.22
-      servername: api.visteno.site
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 46003b17-f0cd-4c8b-a1de-3e8da52c3f5b
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
@@ -370,11 +348,9 @@ proxy-groups:
         - vmess-2213519606
         - vmess-2214396280
         - vmess-2221716291
-        - vless-2221910325
         - vless-2222016402
-        - vless-2222992352
-        - vless-2223205723
-        - vless-2223705368
+        - vless-2226299159
+        - vmess-2226418359
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -403,11 +379,9 @@ proxy-groups:
         - vmess-2213519606
         - vmess-2214396280
         - vmess-2221716291
-        - vless-2221910325
         - vless-2222016402
-        - vless-2222992352
-        - vless-2223205723
-        - vless-2223705368
+        - vless-2226299159
+        - vmess-2226418359
       type: select
 rules:
     - MATCH,select

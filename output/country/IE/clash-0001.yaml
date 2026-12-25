@@ -1,14 +1,4 @@
 proxies:
-    - name: vless-2077967511
-      network: ws
-      port: 8443
-      server: 5.157.30.3
-      servername: v6-95o.pages.dev
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
     - cipher: aes-256-gcm
       name: shadowsocks-2170854285
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -338,6 +328,18 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
+      name: vmess-2183720982
+      network: tcp
+      port: 1270
+      server: 82.153.62.62
+      servername: ""
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
       name: vmess-2184780615
       network: tcp
       port: 11371
@@ -469,6 +471,20 @@ proxies:
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
       name: vless-2191122279
+      network: tcp
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 151.245.149.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2192156374
       network: tcp
       port: 52014
       reality-opts:
@@ -744,6 +760,16 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - name: vless-2216075805
+      network: ws
+      port: 443
+      server: aws32-6220.ir-learn.com
+      servername: aws32-6220.ir-learn.com
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: b2c1eb5d-8c0e-4fbe-8949-d45e86a096a4
     - name: vless-2216159163
       network: ws
       port: 443
@@ -1075,11 +1101,30 @@ proxies:
       type: vless
       udp: true
       uuid: 23edfcca-b804-4fbf-a284-f54ca645192c
+    - name: vless-2226214286
+      network: ws
+      port: 443
+      server: 54.77.118.105
+      servername: aws50-3e74.ir-learn.com
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 23edfcca-b804-4fbf-a284-f54ca645192c
+    - name: vless-2226254469
+      network: ws
+      port: 443
+      server: 54.77.118.105
+      servername: aws50-3e74.ir-learn.com
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 23edfcca-b804-4fbf-a284-f54ca645192c
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - vless-2077967511
         - shadowsocks-2170854285
         - vmess-2170934347
         - vmess-2170937751
@@ -1107,6 +1152,7 @@ proxy-groups:
         - vmess-2179491343
         - vmess-2182187222
         - vmess-2183414216
+        - vmess-2183720982
         - vmess-2184780615
         - vmess-2185170172
         - vless-2185585374
@@ -1118,6 +1164,7 @@ proxy-groups:
         - vless-2190478519
         - vmess-2190826793
         - vless-2191122279
+        - vless-2192156374
         - vmess-2193957557
         - vmess-2195268698
         - vless-2196134895
@@ -1140,6 +1187,7 @@ proxy-groups:
         - vless-2215653491
         - vless-2215834831
         - vmess-2215980148
+        - vless-2216075805
         - vless-2216159163
         - vless-2216319256
         - vless-2216397483
@@ -1173,12 +1221,13 @@ proxy-groups:
         - vless-2223056196
         - vless-2223130421
         - vless-2223699114
+        - vless-2226214286
+        - vless-2226254469
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - vless-2077967511
         - shadowsocks-2170854285
         - vmess-2170934347
         - vmess-2170937751
@@ -1206,6 +1255,7 @@ proxy-groups:
         - vmess-2179491343
         - vmess-2182187222
         - vmess-2183414216
+        - vmess-2183720982
         - vmess-2184780615
         - vmess-2185170172
         - vless-2185585374
@@ -1217,6 +1267,7 @@ proxy-groups:
         - vless-2190478519
         - vmess-2190826793
         - vless-2191122279
+        - vless-2192156374
         - vmess-2193957557
         - vmess-2195268698
         - vless-2196134895
@@ -1239,6 +1290,7 @@ proxy-groups:
         - vless-2215653491
         - vless-2215834831
         - vmess-2215980148
+        - vless-2216075805
         - vless-2216159163
         - vless-2216319256
         - vless-2216397483
@@ -1272,6 +1324,8 @@ proxy-groups:
         - vless-2223056196
         - vless-2223130421
         - vless-2223699114
+        - vless-2226214286
+        - vless-2226254469
       type: select
 rules:
     - MATCH,select
