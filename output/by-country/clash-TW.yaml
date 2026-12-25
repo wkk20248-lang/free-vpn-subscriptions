@@ -1,11 +1,4 @@
 proxies:
-    - name: hysteria2-1827534250
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: vpn-tw-002.fastervpn.world
-      skip-cert-verify: true
-      sni: 127.0.0.1
-      type: hysteria2
     - name: hysteria2-1828373437
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
@@ -13,56 +6,71 @@ proxies:
       skip-cert-verify: true
       sni: css.rbxcdn.com
       type: hysteria2
-    - name: hysteria2-1854131186
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: vpn-tw-002.fastervpn.world
-      skip-cert-verify: true
-      sni: ""
-      type: hysteria2
-    - name: hysteria2-2063831137
+    - name: hysteria2-1828374855
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
       server: 103.115.109.49
       skip-cert-verify: true
-      sni: "off"
+      sni: https
       type: hysteria2
-    - name: hysteria2-1828371613
+    - name: hysteria2-2076273625
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
-      server: 160.187.100.109
+      server: vpn-tw-002.fastervpn.world
       skip-cert-verify: true
-      sni: 160.187.100.109
+      sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
       type: hysteria2
-    - name: trojan-2176615574
-      password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-      port: 9444
-      server: iikk.j7qe.47mb.a.rros.cc
+    - name: hysteria2-1853489128
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: vpn-tw-002.fastervpn.world
       skip-cert-verify: true
-      sni: iikk.j7qe.47mb.a.rros.cc
-      type: trojan
-      udp: true
+      sni: vpn-tw-002.fastervpn.world%5cu0026insecure%3d1%5cu0026allowinsecure%3d1
+      type: hysteria2
+    - name: hysteria2-1828372700
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 103.115.109.49
+      skip-cert-verify: true
+      sni: 'https:'
+      type: hysteria2
+    - name: hysteria2-1828371723
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 103.115.109.49
+      skip-cert-verify: true
+      sni: "https://t.me/wangcai2\U0001F1E8\U0001F1F3"
+      type: hysteria2
+    - name: hysteria2-1828372344
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: vpn-tw-002.fastervpn.world
+      skip-cert-verify: true
+      sni: vk.com
+      type: hysteria2
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - hysteria2-1827534250
         - hysteria2-1828373437
-        - hysteria2-1854131186
-        - hysteria2-2063831137
-        - hysteria2-1828371613
-        - trojan-2176615574
+        - hysteria2-1828374855
+        - hysteria2-2076273625
+        - hysteria2-1853489128
+        - hysteria2-1828372700
+        - hysteria2-1828371723
+        - hysteria2-1828372344
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - hysteria2-1827534250
         - hysteria2-1828373437
-        - hysteria2-1854131186
-        - hysteria2-2063831137
-        - hysteria2-1828371613
-        - trojan-2176615574
+        - hysteria2-1828374855
+        - hysteria2-2076273625
+        - hysteria2-1853489128
+        - hysteria2-1828372700
+        - hysteria2-1828371723
+        - hysteria2-1828372344
       type: select
 rules:
     - MATCH,select

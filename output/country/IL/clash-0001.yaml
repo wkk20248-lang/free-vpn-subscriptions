@@ -13,13 +13,6 @@ proxies:
       server: 79.176.255.9
       type: ss
       udp: true
-    - cipher: aes-256-gcm
-      name: shadowsocks-2178649025
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 169.150.248.97
-      type: ss
-      udp: true
     - client-fingerprint: random
       flow: xtls-rprx-vision
       name: vless-2180000236
@@ -605,13 +598,26 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2227943411
+      network: tcp
+      port: 14105
+      reality-opts:
+        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+        short-id: c6c33208
+      server: 13.231.196.219
+      servername: makona.is
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
         - hysteria2-1828512872
         - shadowsocks-2170854286
-        - shadowsocks-2178649025
         - vless-2180000236
         - vless-2180353801
         - vless-2181346918
@@ -660,6 +666,7 @@ proxy-groups:
         - vmess-2222682035
         - shadowsocks-2222789175
         - vless-2226300083
+        - vless-2227943411
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -667,7 +674,6 @@ proxy-groups:
         - auto
         - hysteria2-1828512872
         - shadowsocks-2170854286
-        - shadowsocks-2178649025
         - vless-2180000236
         - vless-2180353801
         - vless-2181346918
@@ -716,6 +722,7 @@ proxy-groups:
         - vmess-2222682035
         - shadowsocks-2222789175
         - vless-2226300083
+        - vless-2227943411
       type: select
 rules:
     - MATCH,select

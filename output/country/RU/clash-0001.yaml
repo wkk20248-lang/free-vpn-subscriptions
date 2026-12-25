@@ -1,5 +1,5 @@
 proxies:
-    - name: vless-2073673527
+    - name: vless-1880401179
       network: ws
       port: 2200
       server: 194.26.229.207
@@ -42,6 +42,14 @@ proxies:
       sni: www.biliimg.com
       type: trojan
       udp: true
+    - name: trojan-2216076742
+      password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+      port: 55619
+      server: 152.175.12.244
+      skip-cert-verify: true
+      sni: www.biliimg.com
+      type: trojan
+      udp: true
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
       name: vless-2216681185
@@ -77,28 +85,6 @@ proxies:
       type: vless
       udp: true
       uuid: 45e66283-51ea-4184-8104-bef27b73b989
-    - flow: xtls-rprx-vision
-      name: vless-2224928221
-      network: tcp
-      port: 443
-      server: 48.102.213.12
-      servername: shopper.applepie-recipe.ru
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 83c42c6f-df3b-4375-847d-791aaa53328d
-    - flow: xtls-rprx-vision
-      name: vless-2225660742
-      network: tcp
-      port: 443
-      server: 48.102.213.12
-      servername: shopper.applepie-recipe.ru
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 83c42c6f-df3b-4375-847d-791aaa53328d
     - cipher: chacha20-ietf-poly1305
       name: shadowsocks-2226664718
       password: wVLeGJNfDXwqQflLCSryq2
@@ -110,30 +96,28 @@ proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - vless-2073673527
+        - vless-1880401179
         - vless-2128912146
         - vless-2169903518
         - trojan-2210616716
+        - trojan-2216076742
         - vless-2216681185
         - shadowsocks-2221176207
         - vless-2222389270
-        - vless-2224928221
-        - vless-2225660742
         - shadowsocks-2226664718
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - vless-2073673527
+        - vless-1880401179
         - vless-2128912146
         - vless-2169903518
         - trojan-2210616716
+        - trojan-2216076742
         - vless-2216681185
         - shadowsocks-2221176207
         - vless-2222389270
-        - vless-2224928221
-        - vless-2225660742
         - shadowsocks-2226664718
       type: select
 rules:
