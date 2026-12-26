@@ -272,13 +272,6 @@ proxies:
       type: vless
       udp: true
       uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
-    - name: hysteria2-2222969564
-      password: 21a94b87-449a-4542-8537-af5f97599d5b
-      port: 33000
-      server: hy0.kipfel.dev
-      skip-cert-verify: false
-      sni: ""
-      type: hysteria2
     - client-fingerprint: chrome
       name: vless-2224073708
       network: tcp
@@ -544,6 +537,13 @@ proxies:
       type: vless
       udp: true
       uuid: b44f9be6-c8e0-4cc9-8d5e-b63976d16e22
+    - name: vless-2236619254
+      network: ws
+      port: 80
+      server: 13.225.61.121
+      type: vless
+      udp: true
+      uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
 proxy-groups:
     - interval: 300
       name: auto
@@ -584,7 +584,6 @@ proxy-groups:
         - hysteria2-2221436362
         - vless-2221436363
         - vless-2222529880
-        - hysteria2-2222969564
         - vless-2224073708
         - vless-2224230728
         - vless-2226298171
@@ -611,6 +610,7 @@ proxy-groups:
         - hysteria2-2233841570
         - vless-2235847915
         - vless-2235854866
+        - vless-2236619254
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -652,7 +652,6 @@ proxy-groups:
         - hysteria2-2221436362
         - vless-2221436363
         - vless-2222529880
-        - hysteria2-2222969564
         - vless-2224073708
         - vless-2224230728
         - vless-2226298171
@@ -679,6 +678,7 @@ proxy-groups:
         - hysteria2-2233841570
         - vless-2235847915
         - vless-2235854866
+        - vless-2236619254
       type: select
 rules:
     - MATCH,select

@@ -6,13 +6,6 @@ proxies:
       type: vless
       udp: true
       uuid: f2d2907c-1d74-43eb-8fd2-fc55dfd92427
-    - name: vless-1880401179
-      network: ws
-      port: 2200
-      server: 194.26.229.207
-      type: vless
-      udp: true
-      uuid: f2d2907c-1d74-43eb-8fd2-fc55dfd92427
     - client-fingerprint: random
       flow: xtls-rprx-vision
       name: vless-2128912146
@@ -121,6 +114,20 @@ proxies:
       type: vless
       udp: true
       uuid: 45e66283-51ea-4184-8104-bef27b73b989
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2234724106
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+        short-id: 2c88f347d4db6b6c
+      server: 92.243.66.100
+      servername: 9a7c6ct.msk5.hopnode.icu
+      tls: true
+      type: vless
+      udp: true
+      uuid: 45e66283-51ea-4184-8104-bef27b73b989
     - client-fingerprint: safari
       flow: xtls-rprx-vision
       name: vless-2235530801
@@ -135,12 +142,19 @@ proxies:
       type: vless
       udp: true
       uuid: 45e66283-51ea-4184-8104-bef27b73b989
+    - name: trojan-2236618311
+      password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+      port: 55619
+      server: 152.175.12.244
+      skip-cert-verify: true
+      sni: 152.175.12.244
+      type: trojan
+      udp: true
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
         - vless-1831113799
-        - vless-1880401179
         - vless-2128912146
         - vless-2169903518
         - vless-2183392722
@@ -150,14 +164,15 @@ proxy-groups:
         - vless-2216681185
         - vless-2220117905
         - vless-2222389270
+        - vless-2234724106
         - vless-2235530801
+        - trojan-2236618311
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
         - vless-1831113799
-        - vless-1880401179
         - vless-2128912146
         - vless-2169903518
         - vless-2183392722
@@ -167,7 +182,9 @@ proxy-groups:
         - vless-2216681185
         - vless-2220117905
         - vless-2222389270
+        - vless-2234724106
         - vless-2235530801
+        - trojan-2236618311
       type: select
 rules:
     - MATCH,select

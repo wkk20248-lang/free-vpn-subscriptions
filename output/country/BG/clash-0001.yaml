@@ -745,6 +745,18 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2212384941
+      network: tcp
+      port: 1270
+      server: 162.251.61.162
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: random
       flow: xtls-rprx-vision
       name: vless-2212540245
@@ -961,6 +973,20 @@ proxies:
       type: vless
       udp: true
       uuid: ea536de8-b654-44f4-b5f4-64f21d4c74a4
+    - client-fingerprint: random
+      flow: xtls-rprx-vision
+      name: vless-2226803675
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I
+        short-id: 7c6ddbd9d5a814ad
+      server: 217.12.210.29
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: ea536de8-b654-44f4-b5f4-64f21d4c74a4
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
       name: vless-2227689396
@@ -1036,6 +1062,36 @@ proxies:
       type: vless
       udp: true
       uuid: 729fb096-fbee-11f1-8229-2b51a9fc0fbf
+    - name: vless-2236692790
+      network: tcp
+      port: 443
+      server: bg.puflino.com
+      servername: bg.guildharbor.net
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
+    - name: vless-2236697727
+      network: tcp
+      port: 443
+      server: bg.puflino.com
+      servername: bg.guildharbor.net
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
+    - name: vless-2236710240
+      network: tcp
+      port: 443
+      server: bg.puflino.com
+      servername: bg.guildharbor.net
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
 proxy-groups:
     - interval: 300
       name: auto
@@ -1104,6 +1160,7 @@ proxy-groups:
         - vless-2209911221
         - vmess-2211064324
         - vmess-2212160229
+        - vmess-2212384941
         - vless-2212540245
         - vless-2213756738
         - vmess-2214032447
@@ -1120,6 +1177,7 @@ proxy-groups:
         - vless-2226314314
         - vless-2226366458
         - vless-2226419112
+        - vless-2226803675
         - vless-2227689396
         - hysteria2-2229413744
         - vmess-2233431179
@@ -1127,6 +1185,9 @@ proxy-groups:
         - vless-2233832631
         - hysteria2-2233834812
         - vless-2234723123
+        - vless-2236692790
+        - vless-2236697727
+        - vless-2236710240
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -1196,6 +1257,7 @@ proxy-groups:
         - vless-2209911221
         - vmess-2211064324
         - vmess-2212160229
+        - vmess-2212384941
         - vless-2212540245
         - vless-2213756738
         - vmess-2214032447
@@ -1212,6 +1274,7 @@ proxy-groups:
         - vless-2226314314
         - vless-2226366458
         - vless-2226419112
+        - vless-2226803675
         - vless-2227689396
         - hysteria2-2229413744
         - vmess-2233431179
@@ -1219,6 +1282,9 @@ proxy-groups:
         - vless-2233832631
         - hysteria2-2233834812
         - vless-2234723123
+        - vless-2236692790
+        - vless-2236697727
+        - vless-2236710240
       type: select
 rules:
     - MATCH,select

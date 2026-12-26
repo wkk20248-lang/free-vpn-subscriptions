@@ -1,20 +1,16 @@
 {
   "outbounds": [
     {
-      "method": "chacha20-ietf-poly1305",
-      "password": "oZIoA69Q8yhcQV8ka3Pa3A",
-      "server": "178.83.185.156",
-      "server_port": 8080,
-      "tag": "shadowsocks-1830344687",
-      "type": "shadowsocks"
-    },
-    {
-      "method": "chacha20-ietf-poly1305",
-      "password": "4a2rfixophdjffa8KVA4Aa",
-      "server": "193.29.139.234",
-      "server_port": 8080,
-      "tag": "shadowsocks-1827145438",
-      "type": "shadowsocks"
+      "password": "9acefc01-f649-42f8-a09e-9d62414f140b",
+      "server": "146.103.102.187",
+      "server_port": 443,
+      "tag": "hysteria2-2219622583",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "maps.google.com"
+      },
+      "type": "hysteria2"
     },
     {
       "method": "aes-256-gcm",
@@ -25,20 +21,10 @@
       "type": "shadowsocks"
     },
     {
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "server": "89.222.112.203",
-      "server_port": 19999,
-      "tag": "shadowsocks-2179486799",
-      "type": "shadowsocks"
-    },
-    {
       "interval": "5m",
       "outbounds": [
-        "shadowsocks-1830344687",
-        "shadowsocks-1827145438",
-        "shadowsocks-2224576523",
-        "shadowsocks-2179486799"
+        "hysteria2-2219622583",
+        "shadowsocks-2224576523"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -47,10 +33,8 @@
     {
       "outbounds": [
         "auto",
-        "shadowsocks-1830344687",
-        "shadowsocks-1827145438",
-        "shadowsocks-2224576523",
-        "shadowsocks-2179486799"
+        "hysteria2-2219622583",
+        "shadowsocks-2224576523"
       ],
       "tag": "select",
       "type": "selector"
