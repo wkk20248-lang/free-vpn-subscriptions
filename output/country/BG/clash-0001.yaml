@@ -445,18 +445,6 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: vmess-2185755186
-      network: tcp
-      port: 11371
-      server: 82.22.99.15
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
       name: vmess-2186621527
       network: tcp
       port: 11371
@@ -633,20 +621,6 @@ proxies:
       type: vless
       udp: true
       uuid: 729fb096-fbee-11f1-8229-2b51a9fc0fbf
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2206267257
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I
-        short-id: 7c6ddbd9d5a814ad
-      server: 217.12.210.29
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: ea536de8-b654-44f4-b5f4-64f21d4c74a4
     - alterId: 0
       cipher: auto
       name: vmess-2206805555
@@ -1020,6 +994,13 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - name: hysteria2-2233452241
+      password: 8045f409-8bee-4719-9ca0-724d851628a3
+      port: 443
+      server: 187.54.4.240
+      skip-cert-verify: true
+      sni: maps.google.com
+      type: hysteria2
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
       name: vless-2233832631
@@ -1041,6 +1022,20 @@ proxies:
       skip-cert-verify: true
       sni: bg-hy2.static-s3.org
       type: hysteria2
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2234723123
+      network: tcp
+      port: 4443
+      reality-opts:
+        public-key: RUEbF1_5M5q5FOruXFAS30LXXsVYijYCrZnvLksTRyo
+        short-id: c12684306c7cd4ec
+      server: 195.123.227.30
+      servername: www.chatgpt.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 729fb096-fbee-11f1-8229-2b51a9fc0fbf
 proxy-groups:
     - interval: 300
       name: auto
@@ -1085,7 +1080,6 @@ proxy-groups:
         - vmess-2181965114
         - vmess-2183720960
         - vmess-2184830582
-        - vmess-2185755186
         - vmess-2186621527
         - vmess-2186622519
         - vmess-2186804149
@@ -1100,7 +1094,6 @@ proxy-groups:
         - vmess-2205783816
         - vmess-2205827560
         - vless-2205899310
-        - vless-2206267257
         - vmess-2206805555
         - vmess-2207506618
         - vmess-2207570946
@@ -1130,8 +1123,10 @@ proxy-groups:
         - vless-2227689396
         - hysteria2-2229413744
         - vmess-2233431179
+        - hysteria2-2233452241
         - vless-2233832631
         - hysteria2-2233834812
+        - vless-2234723123
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -1177,7 +1172,6 @@ proxy-groups:
         - vmess-2181965114
         - vmess-2183720960
         - vmess-2184830582
-        - vmess-2185755186
         - vmess-2186621527
         - vmess-2186622519
         - vmess-2186804149
@@ -1192,7 +1186,6 @@ proxy-groups:
         - vmess-2205783816
         - vmess-2205827560
         - vless-2205899310
-        - vless-2206267257
         - vmess-2206805555
         - vmess-2207506618
         - vmess-2207570946
@@ -1222,8 +1215,10 @@ proxy-groups:
         - vless-2227689396
         - hysteria2-2229413744
         - vmess-2233431179
+        - hysteria2-2233452241
         - vless-2233832631
         - hysteria2-2233834812
+        - vless-2234723123
       type: select
 rules:
     - MATCH,select

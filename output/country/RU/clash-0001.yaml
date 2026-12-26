@@ -1,11 +1,18 @@
 proxies:
-    - name: vless-1856097434
+    - name: vless-1831113799
       network: ws
       port: 2200
       server: 194.26.229.207
       type: vless
       udp: true
-      uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
+      uuid: f2d2907c-1d74-43eb-8fd2-fc55dfd92427
+    - name: vless-1880401179
+      network: ws
+      port: 2200
+      server: 194.26.229.207
+      type: vless
+      udp: true
+      uuid: f2d2907c-1d74-43eb-8fd2-fc55dfd92427
     - client-fingerprint: random
       flow: xtls-rprx-vision
       name: vless-2128912146
@@ -114,18 +121,26 @@ proxies:
       type: vless
       udp: true
       uuid: 45e66283-51ea-4184-8104-bef27b73b989
-    - cipher: aes-256-gcm
-      name: shadowsocks-2230710979
-      password: v6g7YiydVUNPs89Tc8xMsWswvCLwqgJQHGOv+kNw8S4=
-      port: 16012
-      server: 193.233.88.87
-      type: ss
+    - client-fingerprint: safari
+      flow: xtls-rprx-vision
+      name: vless-2235530801
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
+        short-id: 2c88f347d4db6b6c
+      server: 9a7c6ct.msk5.hopnode.icu
+      servername: 9a7c6ct.msk5.hopnode.icu
+      tls: true
+      type: vless
       udp: true
+      uuid: 45e66283-51ea-4184-8104-bef27b73b989
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - vless-1856097434
+        - vless-1831113799
+        - vless-1880401179
         - vless-2128912146
         - vless-2169903518
         - vless-2183392722
@@ -135,13 +150,14 @@ proxy-groups:
         - vless-2216681185
         - vless-2220117905
         - vless-2222389270
-        - shadowsocks-2230710979
+        - vless-2235530801
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - vless-1856097434
+        - vless-1831113799
+        - vless-1880401179
         - vless-2128912146
         - vless-2169903518
         - vless-2183392722
@@ -151,7 +167,7 @@ proxy-groups:
         - vless-2216681185
         - vless-2220117905
         - vless-2222389270
-        - shadowsocks-2230710979
+        - vless-2235530801
       type: select
 rules:
     - MATCH,select

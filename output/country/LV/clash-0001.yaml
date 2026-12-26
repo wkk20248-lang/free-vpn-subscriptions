@@ -1,4 +1,11 @@
 proxies:
+    - cipher: aes-256-cfb
+      name: shadowsocks-1827146842
+      password: rpgbNnU9rDDU4aWZ
+      port: 9094
+      server: 185.135.86.175
+      type: ss
+      udp: true
     - name: trojan-1827957767
       password: 7e70223b-f331-41d5-9313-02b8d2df2885
       port: 20098
@@ -6,6 +13,27 @@ proxies:
       skip-cert-verify: true
       sni: hk.catxstar.com
       type: trojan
+      udp: true
+    - cipher: aes-256-cfb
+      name: shadowsocks-1827967195
+      password: 45xgMgm386pjWjTx
+      port: 9082
+      server: 185.135.86.175
+      type: ss
+      udp: true
+    - cipher: aes-256-cfb
+      name: shadowsocks-1827967377
+      password: Yg4MbdXFQ9HFFVY6
+      port: 9034
+      server: 185.135.86.175
+      type: ss
+      udp: true
+    - cipher: aes-256-cfb
+      name: shadowsocks-1827967446
+      password: kSPmvwdFzGMMW5pY
+      port: 9007
+      server: 185.135.86.175
+      type: ss
       udp: true
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
@@ -98,20 +126,13 @@ proxies:
       type: vless
       udp: true
       uuid: d59ebc9b-7dbb-4794-a033-c6688b986d70
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-2233839683
-      network: tcp
+    - name: hysteria2-2233452245
+      password: e7884460-64ad-42d0-895d-119464e309b5
       port: 443
-      reality-opts:
-        public-key: AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM
-        short-id: 0487227ce0c90d69
-      server: 195.123.208.230
-      servername: www.ubuntu.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 703403ba-a2e8-48b4-9bb2-1afaa39694a6
+      server: 185.236.22.181
+      skip-cert-verify: true
+      sni: maps.google.com
+      type: hysteria2
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
       name: vless-2233839877
@@ -130,7 +151,11 @@ proxy-groups:
     - interval: 300
       name: auto
       proxies:
+        - shadowsocks-1827146842
         - trojan-1827957767
+        - shadowsocks-1827967195
+        - shadowsocks-1827967377
+        - shadowsocks-1827967446
         - vless-2208427973
         - vless-2219656922
         - hysteria2-2224928226
@@ -138,14 +163,18 @@ proxy-groups:
         - vless-2229448175
         - vless-2231760159
         - vless-2232119584
-        - vless-2233839683
+        - hysteria2-2233452245
         - vless-2233839877
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
+        - shadowsocks-1827146842
         - trojan-1827957767
+        - shadowsocks-1827967195
+        - shadowsocks-1827967377
+        - shadowsocks-1827967446
         - vless-2208427973
         - vless-2219656922
         - hysteria2-2224928226
@@ -153,7 +182,7 @@ proxy-groups:
         - vless-2229448175
         - vless-2231760159
         - vless-2232119584
-        - vless-2233839683
+        - hysteria2-2233452245
         - vless-2233839877
       type: select
 rules:

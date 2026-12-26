@@ -272,14 +272,6 @@ proxies:
       sni: hk.catxstar.com
       type: trojan
       udp: true
-    - name: trojan-1998944162
-      password: d9064589-74af-432a-9390-5d8a9da281bf
-      port: 20086
-      server: sclass-c1.catcat321.com
-      skip-cert-verify: false
-      sni: hk.catxstar.com
-      type: trojan
-      udp: true
     - name: vless-2014571688
       network: ws
       port: 22573
@@ -370,13 +362,6 @@ proxies:
       type: vless
       udp: true
       uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-    - name: vless-2095960807
-      network: ws
-      port: 22573
-      server: uae.unixzone.us
-      type: vless
-      udp: true
-      uuid: 39947382-3212-41c9-bc3a-589574ac8b23
     - name: vless-2144742137
       network: ws
       port: 22573
@@ -456,6 +441,20 @@ proxies:
       type: vless
       udp: true
       uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2235854904
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs
+        short-id: c074ddac9d44e25d
+      server: 95.174.68.18
+      servername: www.ubuntu.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 495b36e0-5743-4223-bf64-c910c5d41a45
 proxy-groups:
     - interval: 300
       name: auto
@@ -498,7 +497,6 @@ proxy-groups:
         - trojan-1984971097
         - trojan-1989304488
         - trojan-1997051540
-        - trojan-1998944162
         - vless-2014571688
         - trojan-2015440653
         - vless-2035835603
@@ -511,7 +509,6 @@ proxy-groups:
         - trojan-2075833682
         - vless-2077565797
         - vless-2095200542
-        - vless-2095960807
         - vless-2144742137
         - vless-2186617654
         - vless-2188712271
@@ -520,6 +517,7 @@ proxy-groups:
         - vless-2232290986
         - vless-2232291021
         - vless-2232291148
+        - vless-2235854904
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -563,7 +561,6 @@ proxy-groups:
         - trojan-1984971097
         - trojan-1989304488
         - trojan-1997051540
-        - trojan-1998944162
         - vless-2014571688
         - trojan-2015440653
         - vless-2035835603
@@ -576,7 +573,6 @@ proxy-groups:
         - trojan-2075833682
         - vless-2077565797
         - vless-2095200542
-        - vless-2095960807
         - vless-2144742137
         - vless-2186617654
         - vless-2188712271
@@ -585,6 +581,7 @@ proxy-groups:
         - vless-2232290986
         - vless-2232291021
         - vless-2232291148
+        - vless-2235854904
       type: select
 rules:
     - MATCH,select
