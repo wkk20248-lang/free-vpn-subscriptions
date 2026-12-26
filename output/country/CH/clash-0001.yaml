@@ -195,30 +195,6 @@ proxies:
       type: vless
       udp: true
       uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-    - name: vless-1884178579
-      network: ws
-      port: 52014
-      server: 57.129.130.34
-      servername: 3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: f5b055f4-ec96-4efb-8510-6934b255d63e
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-1917584854
-      network: none
-      port: 443
-      reality-opts:
-        public-key: P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY
-        short-id: 19253fae84102271
-      server: 45.90.59.15
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 3950b45e-740d-4dca-ac95-505ec8534592
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
       name: vless-1924748542
@@ -261,6 +237,14 @@ proxies:
       type: vless
       udp: true
       uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+    - name: trojan-1934991001
+      password: 7e62aec6f4a54b44cd439321c825d71b
+      port: 59443
+      server: tyy129.magiclampcloud.com
+      skip-cert-verify: false
+      sni: ""
+      type: trojan
+      udp: true
     - cipher: aes-256-gcm
       name: shadowsocks-1957196916
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -268,19 +252,6 @@ proxies:
       server: 79.127.184.75
       type: ss
       udp: true
-    - client-fingerprint: chrome
-      name: vless-1957574491
-      network: tcp
-      port: 21004
-      reality-opts:
-        public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-        short-id: 4e0418d648f86141
-      server: 103.106.229.177
-      servername: www.cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 67952583-8572-42e1-943d-0602794f885b
     - cipher: aes-256-gcm
       name: shadowsocks-1959050517
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -440,19 +411,6 @@ proxies:
       sni: hk.catxstar.com
       type: trojan
       udp: true
-    - client-fingerprint: firefox
-      name: vless-2111247278
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-        short-id: 8e80a263986b5eac
-      server: db66aft.ch1.h1clayd.click
-      servername: db66aft.ch1.h1clayd.click
-      tls: true
-      type: vless
-      udp: true
-      uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
     - client-fingerprint: random
       flow: xtls-rprx-vision
       name: vless-2113454026
@@ -467,32 +425,16 @@ proxies:
       type: vless
       udp: true
       uuid: 3950b45e-740d-4dca-ac95-505ec8534592
-    - client-fingerprint: firefox
-      name: vless-2140837201
-      network: raw
+    - name: vless-2130639495
+      network: grpc
       port: 443
-      reality-opts:
-        public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-        short-id: 8e80a263986b5eac
-      server: 185.223.57.113
-      servername: db66aft.ch1.h1clayd.click
+      server: 222.167.237.236
+      servername: tansy-crest.cdn.cachefleet.com
+      skip-cert-verify: false
       tls: true
       type: vless
       udp: true
-      uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    - client-fingerprint: firefox
-      name: vless-2169903598
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-        short-id: 8e80a263986b5eac
-      server: 185.223.57.113
-      servername: db66aft.ch1.h1clayd.click
-      tls: true
-      type: vless
-      udp: true
-      uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+      uuid: ec1df061-d747-4624-9bc6-439ddc5fa945
     - cipher: aes-256-gcm
       name: shadowsocks-2170321864
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -500,6 +442,18 @@ proxies:
       server: 178.94.213.9
       type: ss
       udp: true
+    - alterId: 0
+      cipher: auto
+      name: vmess-2171221836
+      network: tcp
+      port: 1270
+      server: 178.93.212.107
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
       name: vmess-2171249989
@@ -1027,43 +981,6 @@ proxies:
       sni: libredhistoirechinois.nl.eu.org
       type: trojan
       udp: true
-    - name: vless-2175900317
-      network: ws
-      port: 443
-      server: 172.67.159.162
-      servername: abibas.nl.eu.org
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2176494725
-      network: tcp
-      port: 52014
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 82.153.233.25
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - client-fingerprint: random
-      name: vless-2176503500
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-        short-id: 8e80a263986b5eac
-      server: 185.223.57.113
-      servername: db66aft.ch1.h1clayd.click
-      tls: true
-      type: vless
-      udp: true
-      uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
     - cipher: aes-256-gcm
       name: shadowsocks-2176593656
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -1997,19 +1914,6 @@ proxies:
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: chrome
-      name: vless-2182838528
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY
-        short-id: 8e80a263986b5eac
-      server: 185.223.57.113
-      servername: db66aft.ch1.h1clayd.click
-      tls: true
-      type: vless
-      udp: true
-      uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-    - client-fingerprint: chrome
       flow: xtls-rprx-vision
       name: vless-2182838531
       network: tcp
@@ -2210,18 +2114,6 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - alterId: 0
-      cipher: auto
-      name: vmess-2183687069
-      network: tcp
-      port: 1270
-      server: 82.153.233.80
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
       name: vmess-2183720955
@@ -5603,18 +5495,6 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: vmess-2197292511
-      network: tcp
-      port: 1270
-      server: 82.153.233.26
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
       name: vmess-2197299900
       network: tcp
       port: 11371
@@ -8974,6 +8854,44 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: vless-2231311247
+      network: ws
+      port: 443
+      server: 172.67.159.162
+      servername: abibas.nl.eu.org
+      skip-cert-verify: false
+      tls: true
+      type: vless
+      udp: true
+      uuid: 538193f3-8f09-483f-9a0c-4ee2b2af9d0e
+    - client-fingerprint: random
+      flow: xtls-rprx-vision
+      name: vless-2231361422
+      network: tcp
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 178.94.213.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2232103893
+      network: tcp
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 178.94.213.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
     - interval: 300
       name: auto
@@ -8994,13 +8912,11 @@ proxy-groups:
         - vless-1855697008
         - vless-1856638583
         - vless-1883910822
-        - vless-1884178579
-        - vless-1917584854
         - vless-1924748542
         - vless-1929491252
         - vless-1934850901
+        - trojan-1934991001
         - shadowsocks-1957196916
-        - vless-1957574491
         - shadowsocks-1959050517
         - shadowsocks-1959069401
         - vless-2006967122
@@ -9015,11 +8931,10 @@ proxy-groups:
         - vless-2081189626
         - vless-2093721482
         - trojan-2094122771
-        - vless-2111247278
         - vless-2113454026
-        - vless-2140837201
-        - vless-2169903598
+        - vless-2130639495
         - shadowsocks-2170321864
+        - vmess-2171221836
         - vmess-2171249989
         - vless-2171542094
         - vless-2171570244
@@ -9071,9 +8986,6 @@ proxy-groups:
         - shadowsocks-2175527487
         - vless-2175746619
         - trojan-2175900316
-        - vless-2175900317
-        - vless-2176494725
-        - vless-2176503500
         - shadowsocks-2176593656
         - shadowsocks-2176593658
         - vmess-2176638005
@@ -9154,7 +9066,6 @@ proxy-groups:
         - vmess-2182709673
         - vless-2182772626
         - vmess-2182838509
-        - vless-2182838528
         - vless-2182838531
         - vless-2182838590
         - vmess-2183283511
@@ -9171,7 +9082,6 @@ proxy-groups:
         - vmess-2183620463
         - vmess-2183620487
         - vless-2183625718
-        - vmess-2183687069
         - vmess-2183720955
         - vmess-2183720985
         - vmess-2183850830
@@ -9447,7 +9357,6 @@ proxy-groups:
         - vmess-2196887340
         - vmess-2196887347
         - vmess-2196887348
-        - vmess-2197292511
         - vmess-2197299900
         - vmess-2197334087
         - vmess-2197334093
@@ -9715,6 +9624,9 @@ proxy-groups:
         - vless-2229442972
         - vless-2229442986
         - vless-2229442999
+        - vless-2231311247
+        - vless-2231361422
+        - vless-2232103893
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -9736,13 +9648,11 @@ proxy-groups:
         - vless-1855697008
         - vless-1856638583
         - vless-1883910822
-        - vless-1884178579
-        - vless-1917584854
         - vless-1924748542
         - vless-1929491252
         - vless-1934850901
+        - trojan-1934991001
         - shadowsocks-1957196916
-        - vless-1957574491
         - shadowsocks-1959050517
         - shadowsocks-1959069401
         - vless-2006967122
@@ -9757,11 +9667,10 @@ proxy-groups:
         - vless-2081189626
         - vless-2093721482
         - trojan-2094122771
-        - vless-2111247278
         - vless-2113454026
-        - vless-2140837201
-        - vless-2169903598
+        - vless-2130639495
         - shadowsocks-2170321864
+        - vmess-2171221836
         - vmess-2171249989
         - vless-2171542094
         - vless-2171570244
@@ -9813,9 +9722,6 @@ proxy-groups:
         - shadowsocks-2175527487
         - vless-2175746619
         - trojan-2175900316
-        - vless-2175900317
-        - vless-2176494725
-        - vless-2176503500
         - shadowsocks-2176593656
         - shadowsocks-2176593658
         - vmess-2176638005
@@ -9896,7 +9802,6 @@ proxy-groups:
         - vmess-2182709673
         - vless-2182772626
         - vmess-2182838509
-        - vless-2182838528
         - vless-2182838531
         - vless-2182838590
         - vmess-2183283511
@@ -9913,7 +9818,6 @@ proxy-groups:
         - vmess-2183620463
         - vmess-2183620487
         - vless-2183625718
-        - vmess-2183687069
         - vmess-2183720955
         - vmess-2183720985
         - vmess-2183850830
@@ -10189,7 +10093,6 @@ proxy-groups:
         - vmess-2196887340
         - vmess-2196887347
         - vmess-2196887348
-        - vmess-2197292511
         - vmess-2197299900
         - vmess-2197334087
         - vmess-2197334093
@@ -10457,6 +10360,9 @@ proxy-groups:
         - vless-2229442972
         - vless-2229442986
         - vless-2229442999
+        - vless-2231311247
+        - vless-2231361422
+        - vless-2232103893
       type: select
 rules:
     - MATCH,select

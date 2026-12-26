@@ -397,6 +397,40 @@ proxies:
       type: vless
       udp: true
       uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+    - client-fingerprint: firefox
+      name: vless-2229701775
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+        short-id: a6d88500078b6e0e
+      server: 119.59.98.52
+      servername: www.cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+    - name: vless-2229864924
+      network: ws
+      port: 80
+      server: aisplay.ais.co.th
+      type: vless
+      udp: true
+      uuid: 32fd1872-8ab2-44b8-ea16-183924347c12
+    - name: vless-2230824289
+      network: ws
+      port: 80
+      server: 18.238.217.32
+      type: vless
+      udp: true
+      uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
+    - name: vless-2231342449
+      network: ws
+      port: 80
+      server: 13.227.65.73
+      type: vless
+      udp: true
+      uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
 proxy-groups:
     - interval: 300
       name: auto
@@ -450,6 +484,10 @@ proxy-groups:
         - vless-2227438271
         - vless-2227765313
         - vless-2227945894
+        - vless-2229701775
+        - vless-2229864924
+        - vless-2230824289
+        - vless-2231342449
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -504,6 +542,10 @@ proxy-groups:
         - vless-2227438271
         - vless-2227765313
         - vless-2227945894
+        - vless-2229701775
+        - vless-2229864924
+        - vless-2230824289
+        - vless-2231342449
       type: select
 rules:
     - MATCH,select

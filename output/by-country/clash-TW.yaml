@@ -1,86 +1,67 @@
 proxies:
-    - name: hysteria2-1828372344
+    - name: hysteria2-2076273625
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
       server: vpn-tw-002.fastervpn.world
       skip-cert-verify: true
-      sni: vk.com
+      sni: vpn-tw-002.fastervpn.world%255cu0026insecure%253d1%255cu0026allowinsecure%253d1
       type: hysteria2
-    - name: hysteria2-1828371253
+    - name: hysteria2-2076273602
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
       server: 103.115.109.49
       skip-cert-verify: true
-      sni: 103.115.109.49
+      sni: https%25253a
       type: hysteria2
-    - name: hysteria2-1853331426
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: 103.115.109.49
-      skip-cert-verify: true
-      sni: https%3a%2f%2ft.me%2foneclickvpnkeys
-      type: hysteria2
-    - name: hysteria2-1827534250
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: vpn-tw-002.fastervpn.world
-      skip-cert-verify: true
-      sni: 127.0.0.1
-      type: hysteria2
-    - name: hysteria2-2170104374
-      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
-      port: 443
-      server: 103.115.109.49
-      skip-cert-verify: true
-      sni: https%25253a%25252f%25252ft.me%25252fwangcai2%2525f0%25259f%252587%2525a8%2525f0%25259f%252587%2525b3
-      type: hysteria2
-    - name: trojan-2176615574
-      password: V9uirQlKS-ZRd4jw9MbQI9HsMQbyeMo4VHWtfXIj6sk
-      port: 9444
-      server: iikk.j7qe.47mb.a.rros.cc
-      skip-cert-verify: true
-      sni: iikk.j7qe.47mb.a.rros.cc
-      type: trojan
-      udp: true
-    - name: hysteria2-1828371613
+    - name: hysteria2-1827145501
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
       server: 160.187.100.109
       skip-cert-verify: true
-      sni: 160.187.100.109
+      sni: vpn-tw-002.fastervpn.world
       type: hysteria2
-    - name: hysteria2-1828371723
+    - name: hysteria2-1830466990
       password: H7mP2xY9kJ4nQ8wR5tF6vB3z
       port: 443
       server: 103.115.109.49
       skip-cert-verify: true
-      sni: "https://t.me/wangcai2\U0001F1E8\U0001F1F3"
+      sni: https%3a%2f%2ft.me%2fwangcai2%f0%9f%87%a8%f0%9f%87%b3
+      type: hysteria2
+    - name: hysteria2-2076273608
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 103.115.109.49
+      skip-cert-verify: true
+      sni: https%253a%252f%252ft.me%252foneclickvpnkeys
+      type: hysteria2
+    - name: hysteria2-1828371338
+      password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+      port: 443
+      server: 103.115.109.49
+      skip-cert-verify: true
+      sni: https://t.me/wangcai2
       type: hysteria2
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - hysteria2-1828372344
-        - hysteria2-1828371253
-        - hysteria2-1853331426
-        - hysteria2-1827534250
-        - hysteria2-2170104374
-        - trojan-2176615574
-        - hysteria2-1828371613
-        - hysteria2-1828371723
+        - hysteria2-2076273625
+        - hysteria2-2076273602
+        - hysteria2-1827145501
+        - hysteria2-1830466990
+        - hysteria2-2076273608
+        - hysteria2-1828371338
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - hysteria2-1828372344
-        - hysteria2-1828371253
-        - hysteria2-1853331426
-        - hysteria2-1827534250
-        - hysteria2-2170104374
-        - trojan-2176615574
-        - hysteria2-1828371613
-        - hysteria2-1828371723
+        - hysteria2-2076273625
+        - hysteria2-2076273602
+        - hysteria2-1827145501
+        - hysteria2-1830466990
+        - hysteria2-2076273608
+        - hysteria2-1828371338
       type: select
 rules:
     - MATCH,select

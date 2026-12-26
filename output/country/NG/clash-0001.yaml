@@ -7,6 +7,14 @@ proxies:
       sni: hk.catxstar.com
       type: trojan
       udp: true
+    - name: trojan-2021727954
+      password: d9064589-74af-432a-9390-5d8a9da281bf
+      port: 20051
+      server: sclass-c2.catcat321.com
+      skip-cert-verify: false
+      sni: hk.catxstar.com
+      type: trojan
+      udp: true
     - name: trojan-2023436274
       password: d7563108-615c-4338-a7bd-77f359869a4a
       port: 20051
@@ -109,14 +117,6 @@ proxies:
       server: sclass-c2.catcat321.com
       skip-cert-verify: true
       sni: sclass-c2.catcat321.com
-      type: trojan
-      udp: true
-    - name: trojan-2046941045
-      password: d7563108-615c-4338-a7bd-77f359869a4a
-      port: 20051
-      server: 157.254.38.210
-      skip-cert-verify: true
-      sni: hk.catxstar.com
       type: trojan
       udp: true
     - name: trojan-2047177032
@@ -497,14 +497,6 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - name: trojan-2209555999
-      password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
-      port: 55619
-      server: 152.175.12.244
-      skip-cert-verify: true
-      sni: www.biliimg.com
-      type: trojan
-      udp: true
     - name: trojan-2212045295
       password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
       port: 55619
@@ -632,11 +624,36 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2229883939
+      network: tcp
+      port: 11371
+      server: 31.57.98.15
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2231312643
+      network: tcp
+      port: 11371
+      server: 31.57.98.15
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
         - trojan-2014181275
+        - trojan-2021727954
         - trojan-2023436274
         - trojan-2023937182
         - trojan-2024742840
@@ -650,7 +667,6 @@ proxy-groups:
         - trojan-2031996497
         - trojan-2031996500
         - trojan-2035685579
-        - trojan-2046941045
         - trojan-2047177032
         - trojan-2066837143
         - trojan-2067640955
@@ -688,7 +704,6 @@ proxy-groups:
         - vmess-2204831826
         - vmess-2205783811
         - vless-2209019303
-        - trojan-2209555999
         - trojan-2212045295
         - trojan-2212054192
         - trojan-2215954201
@@ -701,12 +716,15 @@ proxy-groups:
         - vmess-2222331080
         - vmess-2222376848
         - vmess-2222382898
+        - vmess-2229883939
+        - vmess-2231312643
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
         - trojan-2014181275
+        - trojan-2021727954
         - trojan-2023436274
         - trojan-2023937182
         - trojan-2024742840
@@ -720,7 +738,6 @@ proxy-groups:
         - trojan-2031996497
         - trojan-2031996500
         - trojan-2035685579
-        - trojan-2046941045
         - trojan-2047177032
         - trojan-2066837143
         - trojan-2067640955
@@ -758,7 +775,6 @@ proxy-groups:
         - vmess-2204831826
         - vmess-2205783811
         - vless-2209019303
-        - trojan-2209555999
         - trojan-2212045295
         - trojan-2212054192
         - trojan-2215954201
@@ -771,6 +787,8 @@ proxy-groups:
         - vmess-2222331080
         - vmess-2222376848
         - vmess-2222382898
+        - vmess-2229883939
+        - vmess-2231312643
       type: select
 rules:
     - MATCH,select
