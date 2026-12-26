@@ -111,18 +111,6 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: vmess-2197401135
-      network: tcp
-      port: 1270
-      server: 82.47.13.17
-      servername: xmfhlpy.com
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
       name: vmess-2198254009
       network: tcp
       port: 1270
@@ -314,6 +302,86 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2232290976
+      network: tcp
+      port: 34105
+      reality-opts:
+        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+        short-id: c6c33208
+      server: 877mdj3de.szf-797q4z0thq1j-node.552213.xyz
+      servername: makona.is
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2232290988
+      network: tcp
+      port: 34105
+      reality-opts:
+        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+        short-id: c6c33208
+      server: 2dqmf90se.szf-797q4z0thq1j-node.552213.xyz
+      servername: makona.is
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2232291043
+      network: tcp
+      port: 34105
+      reality-opts:
+        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+        short-id: c6c33208
+      server: wz8j2304e.szf-797q4z0thq1j-node.552213.xyz
+      servername: makona.is
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    - alterId: 0
+      cipher: auto
+      name: vmess-2233430421
+      network: tcp
+      port: 1270
+      server: 79.127.176.65
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2233485639
+      network: tcp
+      port: 11371
+      server: 82.47.13.6
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - client-fingerprint: random
+      flow: xtls-rprx-vision
+      name: vless-2233815130
+      network: tcp
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 82.47.13.16
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
     - interval: 300
       name: auto
@@ -328,7 +396,6 @@ proxy-groups:
         - vmess-2196069905
         - shadowsocks-2196296815
         - vmess-2197334122
-        - vmess-2197401135
         - vmess-2198254009
         - vmess-2199128627
         - vmess-2200519387
@@ -345,6 +412,12 @@ proxy-groups:
         - vmess-2218176367
         - vmess-2221519167
         - vless-2226300077
+        - vless-2232290976
+        - vless-2232290988
+        - vless-2232291043
+        - vmess-2233430421
+        - vmess-2233485639
+        - vless-2233815130
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -360,7 +433,6 @@ proxy-groups:
         - vmess-2196069905
         - shadowsocks-2196296815
         - vmess-2197334122
-        - vmess-2197401135
         - vmess-2198254009
         - vmess-2199128627
         - vmess-2200519387
@@ -377,6 +449,12 @@ proxy-groups:
         - vmess-2218176367
         - vmess-2221519167
         - vless-2226300077
+        - vless-2232290976
+        - vless-2232290988
+        - vless-2232291043
+        - vmess-2233430421
+        - vmess-2233485639
+        - vless-2233815130
       type: select
 rules:
     - MATCH,select

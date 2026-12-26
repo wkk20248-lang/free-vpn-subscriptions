@@ -1,14 +1,12 @@
 proxies:
-    - name: vless-2073707568
-      network: ws
-      port: 8443
-      server: 49.13.31.189
-      servername: senflarelink-node-c43.pages.dev
-      skip-cert-verify: false
-      tls: true
-      type: vless
+    - name: trojan-1947502261
+      password: 4fa64bc99914bc5e4339589945720e94
+      port: 59443
+      server: tyy129.magiclampcloud.com
+      skip-cert-verify: true
+      sni: tyy129.magiclampcloud.com
+      type: trojan
       udp: true
-      uuid: b69cf773-da16-486e-afce-a45b94f998b3
     - alterId: 0
       cipher: auto
       name: vmess-2173530992
@@ -784,11 +782,49 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - alterId: 0
+      cipher: auto
+      name: vmess-2232653964
+      network: tcp
+      port: 1270
+      server: 178.83.150.8
+      servername: ""
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2233832855
+      network: tcp
+      port: 52014
+      reality-opts:
+        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+        short-id: d4b7e8c1a9f2b3e5
+      server: 178.83.150.7
+      servername: cloudflare.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - alterId: 0
+      cipher: auto
+      name: vmess-2233839566
+      network: tcp
+      port: 1270
+      server: 178.83.150.17
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - vless-2073707568
+        - trojan-1947502261
         - vmess-2173530992
         - vmess-2173531008
         - vless-2173531051
@@ -850,12 +886,15 @@ proxy-groups:
         - vless-2219650556
         - vmess-2226418367
         - vless-2232196569
+        - vmess-2232653964
+        - vless-2233832855
+        - vmess-2233839566
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - vless-2073707568
+        - trojan-1947502261
         - vmess-2173530992
         - vmess-2173531008
         - vless-2173531051
@@ -917,6 +956,9 @@ proxy-groups:
         - vless-2219650556
         - vmess-2226418367
         - vless-2232196569
+        - vmess-2232653964
+        - vless-2233832855
+        - vmess-2233839566
       type: select
 rules:
     - MATCH,select
