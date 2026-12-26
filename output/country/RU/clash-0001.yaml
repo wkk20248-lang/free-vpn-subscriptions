@@ -42,6 +42,14 @@ proxies:
       sni: www.biliimg.com
       type: trojan
       udp: true
+    - name: trojan-2212045284
+      password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+      port: 55619
+      server: 152.175.12.244
+      skip-cert-verify: true
+      sni: ""
+      type: trojan
+      udp: true
     - name: trojan-2216076742
       password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
       port: 55619
@@ -92,6 +100,13 @@ proxies:
       server: rucr.zanity.net
       type: ss
       udp: true
+    - cipher: chacha20-ietf-poly1305
+      name: shadowsocks-2228940375
+      password: wVLeGJNfDXwqQflLCSryq2
+      port: 41697
+      server: 31.76.65.253
+      type: ss
+      udp: true
 proxy-groups:
     - interval: 300
       name: auto
@@ -100,11 +115,13 @@ proxy-groups:
         - vless-2128912146
         - vless-2169903518
         - trojan-2210616716
+        - trojan-2212045284
         - trojan-2216076742
         - vless-2216681185
         - shadowsocks-2221176207
         - vless-2222389270
         - shadowsocks-2226664718
+        - shadowsocks-2228940375
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -114,11 +131,13 @@ proxy-groups:
         - vless-2128912146
         - vless-2169903518
         - trojan-2210616716
+        - trojan-2212045284
         - trojan-2216076742
         - vless-2216681185
         - shadowsocks-2221176207
         - vless-2222389270
         - shadowsocks-2226664718
+        - shadowsocks-2228940375
       type: select
 rules:
     - MATCH,select

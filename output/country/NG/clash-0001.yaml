@@ -7,14 +7,6 @@ proxies:
       sni: hk.catxstar.com
       type: trojan
       udp: true
-    - name: trojan-2021727954
-      password: d9064589-74af-432a-9390-5d8a9da281bf
-      port: 20051
-      server: sclass-c2.catcat321.com
-      skip-cert-verify: false
-      sni: hk.catxstar.com
-      type: trojan
-      udp: true
     - name: trojan-2023436274
       password: d7563108-615c-4338-a7bd-77f359869a4a
       port: 20051
@@ -505,6 +497,14 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - name: trojan-2209555999
+      password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
+      port: 55619
+      server: 152.175.12.244
+      skip-cert-verify: true
+      sni: www.biliimg.com
+      type: trojan
+      udp: true
     - name: trojan-2212045295
       password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
       port: 55619
@@ -637,7 +637,6 @@ proxy-groups:
       name: auto
       proxies:
         - trojan-2014181275
-        - trojan-2021727954
         - trojan-2023436274
         - trojan-2023937182
         - trojan-2024742840
@@ -689,6 +688,7 @@ proxy-groups:
         - vmess-2204831826
         - vmess-2205783811
         - vless-2209019303
+        - trojan-2209555999
         - trojan-2212045295
         - trojan-2212054192
         - trojan-2215954201
@@ -707,7 +707,6 @@ proxy-groups:
       proxies:
         - auto
         - trojan-2014181275
-        - trojan-2021727954
         - trojan-2023436274
         - trojan-2023937182
         - trojan-2024742840
@@ -759,6 +758,7 @@ proxy-groups:
         - vmess-2204831826
         - vmess-2205783811
         - vless-2209019303
+        - trojan-2209555999
         - trojan-2212045295
         - trojan-2212054192
         - trojan-2215954201

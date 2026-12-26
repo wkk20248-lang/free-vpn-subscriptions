@@ -1,6 +1,44 @@
 {
   "outbounds": [
     {
+      "server": "195.123.244.230",
+      "server_port": 443,
+      "tag": "vless-2095954054",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "v9-eim.pages.dev"
+      },
+      "transport": {
+        "headers": {
+          "Host": "v9-eim.pages.dev"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "bf14dc50-e9f2-49fd-8642-620446edeafb"
+    },
+    {
+      "server": "185.72.10.59",
+      "server_port": 443,
+      "tag": "vless-2095954226",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev"
+      },
+      "transport": {
+        "headers": {
+          "Host": "vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b"
+    },
+    {
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "server": "152.233.16.130",
@@ -468,8 +506,33 @@
       "uuid": "58499b8f-224e-40ca-85e7-492878cf0a1d"
     },
     {
+      "server": "kordivo.site",
+      "server_port": 443,
+      "tag": "vless-2228467221",
+      "tls": {
+        "alpn": [
+          "h2"
+        ],
+        "enabled": true,
+        "insecure": false,
+        "server_name": "kordivo.site",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "service_name": "r7Kp4mN9tQ2v",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "cb624e0d-0706-4bc5-bee6-aac871b7374b"
+    },
+    {
       "interval": "5m",
       "outbounds": [
+        "vless-2095954054",
+        "vless-2095954226",
         "shadowsocks-2169848545",
         "shadowsocks-2176858591",
         "vmess-2176858613",
@@ -496,7 +559,8 @@
         "vless-2222016402",
         "vless-2226299159",
         "vmess-2226418359",
-        "vless-2227822106"
+        "vless-2227822106",
+        "vless-2228467221"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -505,6 +569,8 @@
     {
       "outbounds": [
         "auto",
+        "vless-2095954054",
+        "vless-2095954226",
         "shadowsocks-2169848545",
         "shadowsocks-2176858591",
         "vmess-2176858613",
@@ -531,7 +597,8 @@
         "vless-2222016402",
         "vless-2226299159",
         "vmess-2226418359",
-        "vless-2227822106"
+        "vless-2227822106",
+        "vless-2228467221"
       ],
       "tag": "select",
       "type": "selector"
