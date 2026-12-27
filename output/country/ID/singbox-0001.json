@@ -1,18 +1,6 @@
 {
   "outbounds": [
     {
-      "password": "82a1c880-a864-4966-9cdd-d606ef82a83b",
-      "server": "sclass-01.catcat321.com",
-      "server_port": 20173,
-      "tag": "trojan-2073039748",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "hk.catxstar.com"
-      },
-      "type": "trojan"
-    },
-    {
       "password": "2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8",
       "server": "sclass-01.catcat321.com",
       "server_port": 20172,
@@ -219,9 +207,18 @@
       "uuid": "00f9eb23-97a7-45c2-84f5-2e977eb61a51"
     },
     {
+      "server": "168.110.215.172",
+      "server_port": 8443,
+      "tag": "vless-2242180792",
+      "transport": {
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "00f9eb23-97a7-45c2-84f5-2e977eb61a51"
+    },
+    {
       "interval": "5m",
       "outbounds": [
-        "trojan-2073039748",
         "trojan-2074132237",
         "vless-2227343515",
         "vless-2227421800",
@@ -236,7 +233,8 @@
         "vless-2238645399",
         "vless-2238899711",
         "vless-2239414995",
-        "vless-2239536998"
+        "vless-2239536998",
+        "vless-2242180792"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -245,7 +243,6 @@
     {
       "outbounds": [
         "auto",
-        "trojan-2073039748",
         "trojan-2074132237",
         "vless-2227343515",
         "vless-2227421800",
@@ -260,7 +257,8 @@
         "vless-2238645399",
         "vless-2238899711",
         "vless-2239414995",
-        "vless-2239536998"
+        "vless-2239536998",
+        "vless-2242180792"
       ],
       "tag": "select",
       "type": "selector"

@@ -194,6 +194,18 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
+      name: vmess-2183474165
+      network: tcp
+      port: 1270
+      server: 79.176.255.17
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
       name: vmess-2183620500
       network: tcp
       port: 11371
@@ -593,34 +605,6 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-2232291057
-      network: tcp
-      port: 14105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: g30pykfne.szf-797q4z0thq1j-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-2232291186
-      network: tcp
-      port: 14105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: qusdqha9e.szf-797q4z0thq1j-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
     - cipher: 2022-blake3-aes-128-gcm
       name: shadowsocks-2232645020
       password: EIIwJPg8YqgnjLLd58zoTg==
@@ -664,20 +648,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-2235846901
-      network: tcp
-      port: 14105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: 14l4y4cde.szf-797q4z0thq1j-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
     - alterId: 0
       cipher: auto
       name: vmess-2236112220
@@ -690,34 +660,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2237848385
-      network: tcp
-      port: 14105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: g30pykfne.szf-797q4z0thq1j-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2237848415
-      network: tcp
-      port: 14105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: 14l4y4cde.szf-797q4z0thq1j-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
     - alterId: 0
       cipher: auto
       name: vmess-2238639435
@@ -742,20 +684,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-2238648574
-      network: tcp
-      port: 14105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: g30pykfne.szf-797q4z0thq1j-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
 proxy-groups:
     - interval: 300
       name: auto
@@ -776,6 +704,7 @@ proxy-groups:
         - vmess-2183414220
         - vmess-2183414228
         - vmess-2183474151
+        - vmess-2183474165
         - vmess-2183620500
         - vmess-2183687077
         - vmess-2184093430
@@ -810,19 +739,13 @@ proxy-groups:
         - vmess-2222682035
         - shadowsocks-2222789175
         - vless-2226300083
-        - vless-2232291057
-        - vless-2232291186
         - shadowsocks-2232645020
         - vmess-2232653898
         - vmess-2233336119
         - vmess-2233336120
-        - vless-2235846901
         - vmess-2236112220
-        - vless-2237848385
-        - vless-2237848415
         - vmess-2238639435
         - vmess-2238646440
-        - vless-2238648574
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -844,6 +767,7 @@ proxy-groups:
         - vmess-2183414220
         - vmess-2183414228
         - vmess-2183474151
+        - vmess-2183474165
         - vmess-2183620500
         - vmess-2183687077
         - vmess-2184093430
@@ -878,19 +802,13 @@ proxy-groups:
         - vmess-2222682035
         - shadowsocks-2222789175
         - vless-2226300083
-        - vless-2232291057
-        - vless-2232291186
         - shadowsocks-2232645020
         - vmess-2232653898
         - vmess-2233336119
         - vmess-2233336120
-        - vless-2235846901
         - vmess-2236112220
-        - vless-2237848385
-        - vless-2237848415
         - vmess-2238639435
         - vmess-2238646440
-        - vless-2238648574
       type: select
 rules:
     - MATCH,select

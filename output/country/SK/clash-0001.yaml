@@ -1,22 +1,14 @@
 proxies:
-    - name: trojan-1947502261
-      password: 4fa64bc99914bc5e4339589945720e94
-      port: 59443
-      server: tyy129.magiclampcloud.com
-      skip-cert-verify: true
-      sni: tyy129.magiclampcloud.com
-      type: trojan
-      udp: true
-    - name: vless-2073707568
+    - name: vless-1856643294
       network: ws
-      port: 8443
-      server: 49.13.31.189
-      servername: senflarelink-node-c43.pages.dev
+      port: 443
+      server: 8.39.125.178
+      servername: tristandeng.cc.cd
       skip-cert-verify: false
       tls: true
       type: vless
       udp: true
-      uuid: b69cf773-da16-486e-afce-a45b94f998b3
+      uuid: 52f94104-7a84-4342-8bcd-96969eb46cbe
     - alterId: 0
       cipher: auto
       name: vmess-2173530992
@@ -304,6 +296,18 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+    - alterId: 0
+      cipher: auto
+      name: vmess-2176837797
+      network: tcp
+      port: 1270
+      server: 178.83.150.8
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
       name: vmess-2176838729
@@ -643,6 +647,18 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2191187228
+      network: tcp
+      port: 11371
+      server: 151.247.78.78
+      servername: xmfhlpy.com
+      skip-cert-verify: false
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
       name: vless-2194779110
@@ -858,8 +874,7 @@ proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - trojan-1947502261
-        - vless-2073707568
+        - vless-1856643294
         - vmess-2173530992
         - vmess-2173531008
         - vless-2173531051
@@ -883,6 +898,7 @@ proxy-groups:
         - vmess-2176703924
         - vmess-2176753234
         - vless-2176807274
+        - vmess-2176837797
         - vmess-2176838729
         - vmess-2177891236
         - vless-2178648886
@@ -909,6 +925,7 @@ proxy-groups:
         - shadowsocks-2189567248
         - vless-2189698435
         - vmess-2190868945
+        - vmess-2191187228
         - vless-2194779110
         - vmess-2195920207
         - vless-2201142342
@@ -931,8 +948,7 @@ proxy-groups:
     - name: select
       proxies:
         - auto
-        - trojan-1947502261
-        - vless-2073707568
+        - vless-1856643294
         - vmess-2173530992
         - vmess-2173531008
         - vless-2173531051
@@ -956,6 +972,7 @@ proxy-groups:
         - vmess-2176703924
         - vmess-2176753234
         - vless-2176807274
+        - vmess-2176837797
         - vmess-2176838729
         - vmess-2177891236
         - vless-2178648886
@@ -982,6 +999,7 @@ proxy-groups:
         - shadowsocks-2189567248
         - vless-2189698435
         - vmess-2190868945
+        - vmess-2191187228
         - vless-2194779110
         - vmess-2195920207
         - vless-2201142342

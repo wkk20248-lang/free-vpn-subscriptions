@@ -1,12 +1,4 @@
 proxies:
-    - name: trojan-2073039748
-      password: 82a1c880-a864-4966-9cdd-d606ef82a83b
-      port: 20173
-      server: sclass-01.catcat321.com
-      skip-cert-verify: true
-      sni: hk.catxstar.com
-      type: trojan
-      udp: true
     - name: trojan-2074132237
       password: 2e7ebefd-1572-4a4e-b1ec-51a9cb4157b8
       port: 20172
@@ -141,11 +133,17 @@ proxies:
       type: vless
       udp: true
       uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
+    - name: vless-2242180792
+      network: ws
+      port: 8443
+      server: 168.110.215.172
+      type: vless
+      udp: true
+      uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - trojan-2073039748
         - trojan-2074132237
         - vless-2227343515
         - vless-2227421800
@@ -161,12 +159,12 @@ proxy-groups:
         - vless-2238899711
         - vless-2239414995
         - vless-2239536998
+        - vless-2242180792
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - trojan-2073039748
         - trojan-2074132237
         - vless-2227343515
         - vless-2227421800
@@ -182,6 +180,7 @@ proxy-groups:
         - vless-2238899711
         - vless-2239414995
         - vless-2239536998
+        - vless-2242180792
       type: select
 rules:
     - MATCH,select

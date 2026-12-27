@@ -1,65 +1,49 @@
 proxies:
+    - name: hysteria2-1828373530
+      password: 84a506ca5aca505696a454d828420b3f
+      port: 50160
+      server: 140.238.213.114
+      skip-cert-verify: true
+      sni: www.bing.com
+      type: hysteria2
     - cipher: aes-256-gcm
-      name: shadowsocks-2174909874
+      name: shadowsocks-2208904996
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
-      server: 23.166.88.134
+      server: 178.83.209.9
       type: ss
       udp: true
     - cipher: aes-256-gcm
-      name: shadowsocks-2233462669
+      name: shadowsocks-1959069401
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
-      server: 178.83.209.27
+      server: 79.127.184.104
       type: ss
       udp: true
     - cipher: aes-256-gcm
-      name: shadowsocks-2176593658
+      name: shadowsocks-2240095362
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
-      server: 186.190.215.60
+      server: elenaaaa.mosikharast.abrdns.com
       type: ss
       udp: true
-    - cipher: aes-256-gcm
-      name: shadowsocks-2233461720
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 178.83.209.54
-      type: ss
-      udp: true
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-2195455232
-      network: tcp
-      port: 52014
-      reality-opts:
-        public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-        short-id: d4b7e8c1a9f2b3e5
-      server: 82.153.233.16
-      servername: cloudflare.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - shadowsocks-2174909874
-        - shadowsocks-2233462669
-        - shadowsocks-2176593658
-        - shadowsocks-2233461720
-        - vless-2195455232
+        - hysteria2-1828373530
+        - shadowsocks-2208904996
+        - shadowsocks-1959069401
+        - shadowsocks-2240095362
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - shadowsocks-2174909874
-        - shadowsocks-2233462669
-        - shadowsocks-2176593658
-        - shadowsocks-2233461720
-        - vless-2195455232
+        - hysteria2-1828373530
+        - shadowsocks-2208904996
+        - shadowsocks-1959069401
+        - shadowsocks-2240095362
       type: select
 rules:
     - MATCH,select

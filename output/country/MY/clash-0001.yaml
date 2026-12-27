@@ -95,15 +95,6 @@ proxies:
       uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
     - alterId: 0
       cipher: auto
-      name: vmess-1854343766
-      network: raw
-      port: 10000
-      server: 47.250.135.244
-      type: vmess
-      udp: true
-      uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-    - alterId: 0
-      cipher: auto
       name: vmess-1864907658
       network: raw
       port: 10000
@@ -122,16 +113,7 @@ proxies:
       uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
     - alterId: 0
       cipher: auto
-      name: vmess-1985993265
-      network: tcp
-      port: 10000
-      server: 47.250.135.244
-      type: vmess
-      udp: true
-      uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-    - alterId: 0
-      cipher: auto
-      name: vmess-1989741060
+      name: vmess-1878371169
       network: tcp
       port: 10000
       server: 47.250.135.244
@@ -164,15 +146,6 @@ proxies:
       udp: true
     - alterId: 0
       cipher: auto
-      name: vmess-2114223947
-      network: tcp
-      port: 10000
-      server: 47.250.135.244
-      type: vmess
-      udp: true
-      uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
-    - alterId: 0
-      cipher: auto
       name: vmess-2131711969
       network: tcp
       port: 10000
@@ -188,15 +161,6 @@ proxies:
       sni: ""
       type: trojan
       udp: true
-    - alterId: 0
-      cipher: auto
-      name: vmess-2154026991
-      network: tcp
-      port: 10000
-      server: 47.250.135.244
-      type: vmess
-      udp: true
-      uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
     - cipher: aes-256-gcm
       name: shadowsocks-2170321890
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -225,15 +189,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: none
-      name: vmess-2192162583
-      network: tcp
-      port: 10000
-      server: 47.250.135.244
-      type: vmess
-      udp: true
-      uuid: aedc66b8-99d7-4a21-8310-61870e7f870d
     - alterId: 0
       cipher: auto
       name: vmess-2194677139
@@ -352,16 +307,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - name: vless-2227911822
-      network: ws
-      port: 52014
-      server: 57.129.130.34
-      servername: 5iv93opy8jus9z.bjo5si35c9i9ud4242fado49188obkoiermjuxj7zgxu.workers.dev
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 6f33c3ef-ac0c-4138-8562-531d8d0eddb0
     - alterId: 0
       cipher: auto
       name: vmess-2233490632
@@ -400,20 +345,6 @@ proxies:
       type: vless
       udp: true
       uuid: ed7aa612-07d5-42e6-b578-c229aac1585c
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2234316886
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
-        short-id: 8bf0455972fa9141
-      server: 104.233.251.176
-      servername: www.17173.com
-      tls: true
-      type: vless
-      udp: true
-      uuid: ecf94f91-d273-44d6-aa61-b57b67668141
     - alterId: 0
       cipher: auto
       name: vmess-2235847898
@@ -534,6 +465,20 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - client-fingerprint: random
+      flow: xtls-rprx-vision
+      name: vless-2241839733
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: IgIq-0KkR6frFUiwmOdNtRO0lj-BcOmhk_TN2Cj9qVw
+        short-id: 5bd51b0f5942e2ed
+      server: 209.92.170.222
+      servername: www.ubuntu.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: ed7aa612-07d5-42e6-b578-c229aac1585c
 proxy-groups:
     - interval: 300
       name: auto
@@ -549,22 +494,17 @@ proxy-groups:
         - trojan-1853338708
         - vmess-1853350294
         - vmess-1854042048
-        - vmess-1854343766
         - vmess-1864907658
         - vmess-1871754014
-        - vmess-1985993265
-        - vmess-1989741060
+        - vmess-1878371169
         - trojan-2078972380
         - trojan-2078972409
         - trojan-2078972431
-        - vmess-2114223947
         - vmess-2131711969
         - trojan-2145611522
-        - vmess-2154026991
         - shadowsocks-2170321890
         - vmess-2175467111
         - vmess-2191997554
-        - vmess-2192162583
         - vmess-2194677139
         - vmess-2198576661
         - vmess-2201549866
@@ -576,11 +516,9 @@ proxy-groups:
         - shadowsocks-2212706041
         - vmess-2215580311
         - vmess-2218168363
-        - vless-2227911822
         - vmess-2233490632
         - vmess-2233492356
         - vless-2233839798
-        - vless-2234316886
         - vmess-2235847898
         - vmess-2235847912
         - vmess-2236640964
@@ -591,6 +529,7 @@ proxy-groups:
         - vmess-2238146053
         - vmess-2239439711
         - vmess-2239439789
+        - vless-2241839733
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -607,22 +546,17 @@ proxy-groups:
         - trojan-1853338708
         - vmess-1853350294
         - vmess-1854042048
-        - vmess-1854343766
         - vmess-1864907658
         - vmess-1871754014
-        - vmess-1985993265
-        - vmess-1989741060
+        - vmess-1878371169
         - trojan-2078972380
         - trojan-2078972409
         - trojan-2078972431
-        - vmess-2114223947
         - vmess-2131711969
         - trojan-2145611522
-        - vmess-2154026991
         - shadowsocks-2170321890
         - vmess-2175467111
         - vmess-2191997554
-        - vmess-2192162583
         - vmess-2194677139
         - vmess-2198576661
         - vmess-2201549866
@@ -634,11 +568,9 @@ proxy-groups:
         - shadowsocks-2212706041
         - vmess-2215580311
         - vmess-2218168363
-        - vless-2227911822
         - vmess-2233490632
         - vmess-2233492356
         - vless-2233839798
-        - vless-2234316886
         - vmess-2235847898
         - vmess-2235847912
         - vmess-2236640964
@@ -649,6 +581,7 @@ proxy-groups:
         - vmess-2238146053
         - vmess-2239439711
         - vmess-2239439789
+        - vless-2241839733
       type: select
 rules:
     - MATCH,select
