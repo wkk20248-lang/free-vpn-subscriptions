@@ -1,32 +1,30 @@
 {
   "outbounds": [
     {
-      "server": "s4.24buratino.ru",
-      "server_port": 457,
-      "tag": "vless-2241431850",
+      "server": "178.212.35.198",
+      "server_port": 443,
+      "tag": "vless-2079111763",
       "tls": {
-        "alpn": [
-          "h2"
-        ],
         "enabled": true,
         "insecure": false,
-        "server_name": "s4.24buratino.ru",
+        "reality": {
+          "enabled": true,
+          "public_key": "3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q",
+          "short_id": "6bdc8320"
+        },
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         }
       },
-      "transport": {
-        "service_name": "buratino",
-        "type": "grpc"
-      },
       "type": "vless",
-      "uuid": "bdeb195f-4421-4d27-a11c-ab6706e86eda"
+      "uuid": "6bdc8320-7eae-46fc-be08-f5f54e65dfc8"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "vless-2241431850"
+        "vless-2079111763"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -35,7 +33,7 @@
     {
       "outbounds": [
         "auto",
-        "vless-2241431850"
+        "vless-2079111763"
       ],
       "tag": "select",
       "type": "selector"

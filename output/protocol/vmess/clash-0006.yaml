@@ -1,6 +1,54 @@
 proxies:
     - alterId: 0
       cipher: auto
+      name: vmess-2195657074
+      network: tcp
+      port: 1270
+      server: 173.232.182.107
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2195657076
+      network: tcp
+      port: 1270
+      server: 158.173.199.17
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2195657077
+      network: tcp
+      port: 1270
+      server: 151.242.20.35
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
+      name: vmess-2195657078
+      network: tcp
+      port: 11371
+      server: 151.242.31.78
+      servername: xmfhlpy.com
+      skip-cert-verify: true
+      tls: true
+      type: vmess
+      udp: true
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - alterId: 0
+      cipher: auto
       name: vmess-2195657079
       network: tcp
       port: 11371
@@ -14401,9 +14449,9 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: vmess-2201148445
+      name: vmess-2201148450
       network: tcp
-      port: 21014
+      port: 21015
       server: dog-jp.kunlun01dns.com
       type: vmess
       udp: true
@@ -23903,58 +23951,14 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: vmess-2204850542
-      network: tcp
-      port: 11371
-      server: 45.86.49.6
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: vmess-2204850543
-      network: tcp
-      port: 11371
-      server: 193.151.160.6
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: vmess-2204851777
-      network: tcp
-      port: 11371
-      server: 151.242.31.42
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
-      name: vmess-2204853884
-      network: tcp
-      port: 1270
-      server: 82.110.49.17
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
+        - vmess-2195657074
+        - vmess-2195657076
+        - vmess-2195657077
+        - vmess-2195657078
         - vmess-2195657079
         - vmess-2195657080
         - vmess-2195657081
@@ -25157,7 +25161,7 @@ proxy-groups:
         - vmess-2201144750
         - vmess-2201144751
         - vmess-2201144752
-        - vmess-2201148445
+        - vmess-2201148450
         - vmess-2201192310
         - vmess-2201192311
         - vmess-2201342471
@@ -25951,15 +25955,15 @@ proxy-groups:
         - vmess-2204850539
         - vmess-2204850540
         - vmess-2204850541
-        - vmess-2204850542
-        - vmess-2204850543
-        - vmess-2204851777
-        - vmess-2204853884
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
+        - vmess-2195657074
+        - vmess-2195657076
+        - vmess-2195657077
+        - vmess-2195657078
         - vmess-2195657079
         - vmess-2195657080
         - vmess-2195657081
@@ -27162,7 +27166,7 @@ proxy-groups:
         - vmess-2201144750
         - vmess-2201144751
         - vmess-2201144752
-        - vmess-2201148445
+        - vmess-2201148450
         - vmess-2201192310
         - vmess-2201192311
         - vmess-2201342471
@@ -27956,10 +27960,6 @@ proxy-groups:
         - vmess-2204850539
         - vmess-2204850540
         - vmess-2204850541
-        - vmess-2204850542
-        - vmess-2204850543
-        - vmess-2204851777
-        - vmess-2204853884
       type: select
 rules:
     - MATCH,select

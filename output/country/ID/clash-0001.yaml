@@ -7,6 +7,22 @@ proxies:
       sni: hk.catxstar.com
       type: trojan
       udp: true
+    - name: trojan-2074507732
+      password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
+      port: 20172
+      server: sclass-01.catcat321.com
+      skip-cert-verify: false
+      sni: hk.catxstar.com
+      type: trojan
+      udp: true
+    - name: trojan-2074507885
+      password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
+      port: 20173
+      server: sclass-01.catcat321.com
+      skip-cert-verify: false
+      sni: hk.catxstar.com
+      type: trojan
+      udp: true
     - flow: xtls-rprx-vision
       name: vless-2227343515
       network: tcp
@@ -145,6 +161,8 @@ proxy-groups:
       name: auto
       proxies:
         - trojan-2074132237
+        - trojan-2074507732
+        - trojan-2074507885
         - vless-2227343515
         - vless-2227421800
         - vless-2227593089
@@ -166,6 +184,8 @@ proxy-groups:
       proxies:
         - auto
         - trojan-2074132237
+        - trojan-2074507732
+        - trojan-2074507885
         - vless-2227343515
         - vless-2227421800
         - vless-2227593089
