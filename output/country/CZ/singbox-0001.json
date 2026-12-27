@@ -1,6 +1,48 @@
 {
   "outbounds": [
     {
+      "server": "195.123.244.230",
+      "server_port": 443,
+      "tag": "vless-2095954054",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "v9-eim.pages.dev"
+      },
+      "transport": {
+        "headers": {
+          "Host": "v9-eim.pages.dev"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "bf14dc50-e9f2-49fd-8642-620446edeafb"
+    },
+    {
+      "server": "91.184.249.146",
+      "server_port": 443,
+      "tag": "vless-2112519001",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "v1n4.11676767.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "headers": {
+          "Host": "v1n4.11676767.xyz"
+        },
+        "path": "/pdf/out.htmlfp=chrome",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    },
+    {
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "server": "152.233.16.130",
@@ -503,25 +545,6 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
-      "server": "saas.sin.fan",
-      "server_port": 2083,
-      "tag": "vless-2233832833",
-      "tls": {
-        "enabled": true,
-        "insecure": true,
-        "server_name": "vp14.1145678.xyz",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "android"
-        }
-      },
-      "transport": {
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "server": "46.28.70.173",
       "server_port": 443,
@@ -566,29 +589,6 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
-      "server": "volnagrid.top",
-      "server_port": 443,
-      "tag": "vless-2234915679",
-      "tls": {
-        "alpn": [
-          "h2"
-        ],
-        "enabled": true,
-        "insecure": false,
-        "server_name": "volnagrid.top",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "transport": {
-        "service_name": "r7Kp4mN9tQ2v",
-        "type": "grpc"
-      },
-      "type": "vless",
-      "uuid": "20527ec0-be39-40c4-8f23-e56e4a13aa00"
-    },
-    {
       "flow": "xtls-rprx-vision",
       "server": "91.146.124.7",
       "server_port": 52014,
@@ -627,14 +627,14 @@
     {
       "server": "volnagrid.top",
       "server_port": 443,
-      "tag": "vless-2235986857",
+      "tag": "vless-2236893918",
       "tls": {
         "alpn": [
           "h2"
         ],
         "enabled": true,
         "insecure": false,
-        "server_name": "volnagrid.top",
+        "server_name": "nevapulse.top",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
@@ -645,11 +645,13 @@
         "type": "grpc"
       },
       "type": "vless",
-      "uuid": "170d0174-8791-417e-b823-51509f8713d6"
+      "uuid": "8d71b913-36e6-4f59-ac74-98092cdea95b"
     },
     {
       "interval": "5m",
       "outbounds": [
+        "vless-2095954054",
+        "vless-2112519001",
         "shadowsocks-2169848545",
         "shadowsocks-2176858591",
         "vmess-2176858613",
@@ -679,13 +681,11 @@
         "vless-2230667767",
         "vmess-2232653992",
         "vless-2233494648",
-        "vless-2233832833",
         "vless-2233839770",
         "vless-2234721131",
-        "vless-2234915679",
         "vless-2235846897",
         "vmess-2235849881",
-        "vless-2235986857"
+        "vless-2236893918"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -694,6 +694,8 @@
     {
       "outbounds": [
         "auto",
+        "vless-2095954054",
+        "vless-2112519001",
         "shadowsocks-2169848545",
         "shadowsocks-2176858591",
         "vmess-2176858613",
@@ -723,13 +725,11 @@
         "vless-2230667767",
         "vmess-2232653992",
         "vless-2233494648",
-        "vless-2233832833",
         "vless-2233839770",
         "vless-2234721131",
-        "vless-2234915679",
         "vless-2235846897",
         "vmess-2235849881",
-        "vless-2235986857"
+        "vless-2236893918"
       ],
       "tag": "select",
       "type": "selector"

@@ -1,31 +1,22 @@
 proxies:
-    - name: hysteria2-2219622583
-      password: 9acefc01-f649-42f8-a09e-9d62414f140b
-      port: 443
-      server: 146.103.102.187
-      skip-cert-verify: true
-      sni: maps.google.com
-      type: hysteria2
     - cipher: aes-256-gcm
-      name: shadowsocks-2224576523
+      name: shadowsocks-2233461709
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
-      server: 82.23.165.63
+      server: 95.155.131.63
       type: ss
       udp: true
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - hysteria2-2219622583
-        - shadowsocks-2224576523
+        - shadowsocks-2233461709
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - hysteria2-2219622583
-        - shadowsocks-2224576523
+        - shadowsocks-2233461709
       type: select
 rules:
     - MATCH,select

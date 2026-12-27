@@ -216,34 +216,10 @@ proxies:
       type: vless
       udp: true
       uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-    - name: trojan-1959783242
-      password: d9064589-74af-432a-9390-5d8a9da281bf
-      port: 20086
-      server: sclass-c1.catcat321.com
-      skip-cert-verify: false
-      sni: hk.catxstar.com
-      type: trojan
-      udp: true
     - name: trojan-1965162993
       password: d9064589-74af-432a-9390-5d8a9da281bf
       port: 20123
       server: sclass-00.catcat321.com
-      skip-cert-verify: false
-      sni: hk.catxstar.com
-      type: trojan
-      udp: true
-    - name: trojan-1973556250
-      password: d9064589-74af-432a-9390-5d8a9da281bf
-      port: 20123
-      server: 157.254.38.210
-      skip-cert-verify: true
-      sni: hk.catxstar.com
-      type: trojan
-      udp: true
-    - name: trojan-1978186033
-      password: d9064589-74af-432a-9390-5d8a9da281bf
-      port: 20123
-      server: 157.254.38.210
       skip-cert-verify: false
       sni: hk.catxstar.com
       type: trojan
@@ -470,6 +446,90 @@ proxies:
       type: vless
       udp: true
       uuid: 495b36e0-5743-4223-bf64-c910c5d41a45
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2237787109
+      network: tcp
+      port: 13105
+      reality-opts:
+        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+        short-id: c6c33208
+      server: jepn5keve.szf-797q4z0thq1j-node.552213.xyz
+      servername: makona.is
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2237787119
+      network: tcp
+      port: 13105
+      reality-opts:
+        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+        short-id: c6c33208
+      server: wtsvq1kce.szf-797q4z0thq1j-node.552213.xyz
+      servername: makona.is
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: vless-2237848389
+      network: tcp
+      port: 13105
+      reality-opts:
+        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+        short-id: c6c33208
+      server: 9rc8oqkne.szf-797q4z0thq1j-node.552213.xyz
+      servername: makona.is
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: vless-2237848413
+      network: tcp
+      port: 13105
+      reality-opts:
+        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+        short-id: c6c33208
+      server: jepn5keve.szf-797q4z0thq1j-node.552213.xyz
+      servername: makona.is
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2237933094
+      network: raw
+      port: 13105
+      reality-opts:
+        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
+        short-id: c6c33208
+      server: jepn5keve.szf-797q4z0thq1j-node.552213.xyz
+      servername: makona.is
+      tls: true
+      type: vless
+      udp: true
+      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: vless-2238644438
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: xTLGeZ8bGEyKrtZayhufEZL3jnmmD6XQTkjL7A3TiGs
+        short-id: c074ddac9d44e25d
+      server: 95.174.68.18
+      servername: www.ubuntu.com
+      tls: true
+      type: vless
+      udp: true
+      uuid: 495b36e0-5743-4223-bf64-c910c5d41a45
 proxy-groups:
     - interval: 300
       name: auto
@@ -505,10 +565,7 @@ proxy-groups:
         - vless-1887076390
         - vless-1888164789
         - vless-1897162562
-        - trojan-1959783242
         - trojan-1965162993
-        - trojan-1973556250
-        - trojan-1978186033
         - trojan-1984971097
         - trojan-1989304488
         - trojan-1997051540
@@ -535,6 +592,12 @@ proxy-groups:
         - vless-2232291021
         - vless-2232291148
         - vless-2235854904
+        - vless-2237787109
+        - vless-2237787119
+        - vless-2237848389
+        - vless-2237848413
+        - vless-2237933094
+        - vless-2238644438
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -571,10 +634,7 @@ proxy-groups:
         - vless-1887076390
         - vless-1888164789
         - vless-1897162562
-        - trojan-1959783242
         - trojan-1965162993
-        - trojan-1973556250
-        - trojan-1978186033
         - trojan-1984971097
         - trojan-1989304488
         - trojan-1997051540
@@ -601,6 +661,12 @@ proxy-groups:
         - vless-2232291021
         - vless-2232291148
         - vless-2235854904
+        - vless-2237787109
+        - vless-2237787119
+        - vless-2237848389
+        - vless-2237848413
+        - vless-2237933094
+        - vless-2238644438
       type: select
 rules:
     - MATCH,select

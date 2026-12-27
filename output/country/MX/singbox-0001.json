@@ -1,6 +1,29 @@
 {
   "outbounds": [
     {
+      "server": "216.238.78.167",
+      "server_port": 443,
+      "tag": "vless-2168877054",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "v1n3.11676767.xyz",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "headers": {
+          "Host": "v1n3.11676767.xyz"
+        },
+        "path": "/picture/lessons",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec"
+    },
+    {
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "server": "151.242.20.18",
@@ -1077,20 +1100,6 @@
       },
       "type": "vless",
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "151.242.20.33",
-      "server_port": 11371,
-      "tag": "vmess-2213282873",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "xmfhlpy.com"
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
       "alter_id": 0,
@@ -2485,8 +2494,63 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "server": "178.93.231.16",
+      "server_port": 52014,
+      "tag": "vless-2237683676",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "151.242.20.26",
+      "server_port": 1270,
+      "tag": "vmess-2238127717",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "151.242.20.26"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "178.93.231.8",
+      "server_port": 1270,
+      "tag": "vmess-2238146037",
+      "tls": {
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "enabled": true,
+        "insecure": false,
+        "server_name": "xmfhlpy.com"
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
       "interval": "5m",
       "outbounds": [
+        "vless-2168877054",
         "shadowsocks-2186688403",
         "shadowsocks-2187435784",
         "vmess-2190001646",
@@ -2555,7 +2619,6 @@
         "vmess-2212874457",
         "vmess-2212895184",
         "vless-2212935328",
-        "vmess-2213282873",
         "vmess-2213282874",
         "vmess-2213282875",
         "shadowsocks-2213498199",
@@ -2640,7 +2703,10 @@
         "vmess-2234362057",
         "vmess-2236783961",
         "vmess-2236783973",
-        "vmess-2236783989"
+        "vmess-2236783989",
+        "vless-2237683676",
+        "vmess-2238127717",
+        "vmess-2238146037"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -2649,6 +2715,7 @@
     {
       "outbounds": [
         "auto",
+        "vless-2168877054",
         "shadowsocks-2186688403",
         "shadowsocks-2187435784",
         "vmess-2190001646",
@@ -2717,7 +2784,6 @@
         "vmess-2212874457",
         "vmess-2212895184",
         "vless-2212935328",
-        "vmess-2213282873",
         "vmess-2213282874",
         "vmess-2213282875",
         "shadowsocks-2213498199",
@@ -2802,7 +2868,10 @@
         "vmess-2234362057",
         "vmess-2236783961",
         "vmess-2236783973",
-        "vmess-2236783989"
+        "vmess-2236783989",
+        "vless-2237683676",
+        "vmess-2238127717",
+        "vmess-2238146037"
       ],
       "tag": "select",
       "type": "selector"

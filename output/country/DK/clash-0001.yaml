@@ -49,18 +49,6 @@ proxies:
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - alterId: 0
       cipher: auto
-      name: vmess-2176837800
-      network: tcp
-      port: 1270
-      server: 149.88.109.2
-      servername: xmfhlpy.com
-      skip-cert-verify: false
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - alterId: 0
-      cipher: auto
       name: vmess-2177957431
       network: tcp
       port: 1270
@@ -551,20 +539,6 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-2228210039
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q
-        short-id: fee1f986a72444db
-      server: 109.176.202.7
-      servername: id-nl-01.mintrocket.org
-      tls: true
-      type: vless
-      udp: true
-      uuid: 7f116341-0109-4266-875b-828176e74040
     - client-fingerprint: firefox
       flow: xtls-rprx-vision
       name: vless-2229369618
@@ -671,6 +645,27 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+    - name: hysteria2-2238152989
+      password: 5qqvdfq85r1qkj9i
+      port: 443
+      server: 130.49.188.18
+      skip-cert-verify: false
+      sni: mp.velthara.ru
+      type: hysteria2
+    - client-fingerprint: firefox
+      flow: xtls-rprx-vision
+      name: vless-2238639433
+      network: tcp
+      port: 443
+      reality-opts:
+        public-key: XU7da9vkBex4TUPo1d-ctFY_N6zouBiCRnbnUK82i3Q
+        short-id: fee1f986a72444db
+      server: 109.176.202.7
+      servername: id-nl-01.mintrocket.org
+      tls: true
+      type: vless
+      udp: true
+      uuid: 7f116341-0109-4266-875b-828176e74040
 proxy-groups:
     - interval: 300
       name: auto
@@ -679,7 +674,6 @@ proxy-groups:
         - vmess-2174416952
         - vmess-2174926850
         - vmess-2176574631
-        - vmess-2176837800
         - vmess-2177957431
         - vmess-2178360062
         - vmess-2178648954
@@ -719,7 +713,6 @@ proxy-groups:
         - vless-2224604855
         - vless-2226299152
         - vless-2226418376
-        - vless-2228210039
         - vless-2229369618
         - vless-2232527122
         - vless-2233140524
@@ -728,6 +721,8 @@ proxy-groups:
         - vless-2233833607
         - vmess-2234729150
         - vmess-2236783999
+        - hysteria2-2238152989
+        - vless-2238639433
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
@@ -737,7 +732,6 @@ proxy-groups:
         - vmess-2174416952
         - vmess-2174926850
         - vmess-2176574631
-        - vmess-2176837800
         - vmess-2177957431
         - vmess-2178360062
         - vmess-2178648954
@@ -777,7 +771,6 @@ proxy-groups:
         - vless-2224604855
         - vless-2226299152
         - vless-2226418376
-        - vless-2228210039
         - vless-2229369618
         - vless-2232527122
         - vless-2233140524
@@ -786,6 +779,8 @@ proxy-groups:
         - vless-2233833607
         - vmess-2234729150
         - vmess-2236783999
+        - hysteria2-2238152989
+        - vless-2238639433
       type: select
 rules:
     - MATCH,select

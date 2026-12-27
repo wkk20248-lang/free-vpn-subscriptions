@@ -3,8 +3,11 @@
     {
       "server": "194.26.229.207",
       "server_port": 2200,
-      "tag": "vless-1831113799",
+      "tag": "vless-2073673527",
       "transport": {
+        "headers": {
+          "Host": "rzd.ru"
+        },
         "path": "/v1",
         "type": "ws"
       },
@@ -236,9 +239,131 @@
       "type": "trojan"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "server": "153.76.175.133",
+      "server_port": 443,
+      "tag": "vless-2238152976",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "9URVS-Loy_21k4Oq-1hP1Mmy-YhgtrCX71KKGk5dLTE",
+          "short_id": "e4c2026993b9"
+        },
+        "server_name": "akp.riftoria.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "7d615f9d-2b72-467a-83ce-e8d878d2af9b"
+    },
+    {
+      "server": "88.218.66.208",
+      "server_port": 443,
+      "tag": "vless-2239304414",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "juniper-willow.cdn.cachefleet.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "service_name": "3s7f80c9431676f3",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "d86e6fda-e519-46ab-98eb-9ff9a9da5984"
+    },
+    {
+      "server": "88.218.66.208",
+      "server_port": 443,
+      "tag": "vless-2239304418",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "juniper-willow.cdn.cachefleet.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "service_name": "3s7f80c9431676f3",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "d86e6fda-e519-46ab-98eb-9ff9a9da5984"
+    },
+    {
+      "server": "88.218.66.208",
+      "server_port": 443,
+      "tag": "vless-2239304432",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "juniper-willow.cdn.cachefleet.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "transport": {
+        "service_name": "3s7f80c9431676f3",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "d86e6fda-e519-46ab-98eb-9ff9a9da5984"
+    },
+    {
+      "server": "88.218.66.208",
+      "server_port": 443,
+      "tag": "vless-2239304436",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "juniper-willow.cdn.cachefleet.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "service_name": "3s7f80c9431676f3",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "d86e6fda-e519-46ab-98eb-9ff9a9da5984"
+    },
+    {
+      "server": "88.218.66.208",
+      "server_port": 443,
+      "tag": "vless-2239304453",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "juniper-willow.cdn.cachefleet.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "service_name": "3s7f80c9431676f3",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "d86e6fda-e519-46ab-98eb-9ff9a9da5984"
+    },
+    {
       "interval": "5m",
       "outbounds": [
-        "vless-1831113799",
+        "vless-2073673527",
         "vless-2128912146",
         "vless-2169903518",
         "vless-2183392722",
@@ -250,7 +375,13 @@
         "vless-2222389270",
         "vless-2234724106",
         "vless-2235530801",
-        "trojan-2236618311"
+        "trojan-2236618311",
+        "vless-2238152976",
+        "vless-2239304414",
+        "vless-2239304418",
+        "vless-2239304432",
+        "vless-2239304436",
+        "vless-2239304453"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -259,7 +390,7 @@
     {
       "outbounds": [
         "auto",
-        "vless-1831113799",
+        "vless-2073673527",
         "vless-2128912146",
         "vless-2169903518",
         "vless-2183392722",
@@ -271,7 +402,13 @@
         "vless-2222389270",
         "vless-2234724106",
         "vless-2235530801",
-        "trojan-2236618311"
+        "trojan-2236618311",
+        "vless-2238152976",
+        "vless-2239304414",
+        "vless-2239304418",
+        "vless-2239304432",
+        "vless-2239304436",
+        "vless-2239304453"
       ],
       "tag": "select",
       "type": "selector"
