@@ -1,28 +1,28 @@
 proxies:
-    - name: vless-2073673527
+    - name: vless-1856097105
       network: ws
       port: 2200
       server: 194.26.229.207
       type: vless
       udp: true
       uuid: f2d2907c-1d74-43eb-8fd2-fc55dfd92427
+    - name: vless-2069847668
+      network: ws
+      port: 4100
+      server: 194.26.229.207
+      type: vless
+      udp: true
+      uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
+    - name: vless-2074140321
+      network: ws
+      port: 2200
+      server: 194.26.229.207
+      type: vless
+      udp: true
+      uuid: 026ecbd6-2838-40f6-b530-d2c303c4f629
     - client-fingerprint: random
       flow: xtls-rprx-vision
       name: vless-2128912146
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-        short-id: 2c88f347d4db6b6c
-      server: 9a7c6ct.msk5.hopnode.icu
-      servername: 9a7c6ct.msk5.hopnode.icu
-      tls: true
-      type: vless
-      udp: true
-      uuid: 45e66283-51ea-4184-8104-bef27b73b989
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-2169903518
       network: tcp
       port: 443
       reality-opts:
@@ -128,20 +128,6 @@ proxies:
       type: vless
       udp: true
       uuid: 45e66283-51ea-4184-8104-bef27b73b989
-    - client-fingerprint: safari
-      flow: xtls-rprx-vision
-      name: vless-2235530801
-      network: tcp
-      port: 443
-      reality-opts:
-        public-key: lVM40OLZvRWajtVCTFyPY7fZpy0xtAO_w39kNS52Wj4
-        short-id: 2c88f347d4db6b6c
-      server: 9a7c6ct.msk5.hopnode.icu
-      servername: 9a7c6ct.msk5.hopnode.icu
-      tls: true
-      type: vless
-      udp: true
-      uuid: 45e66283-51ea-4184-8104-bef27b73b989
     - name: trojan-2236618311
       password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
       port: 55619
@@ -151,76 +137,26 @@ proxies:
       type: trojan
       udp: true
     - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2238152976
-      network: tcp
-      port: 443
+      name: vless-2241357512
+      network: grpc
+      port: 8443
       reality-opts:
-        public-key: 9URVS-Loy_21k4Oq-1hP1Mmy-YhgtrCX71KKGk5dLTE
-        short-id: e4c2026993b9
-      server: 153.76.175.133
-      servername: akp.riftoria.ru
+        public-key: 53LcNGTehd97scWZ90PRSnS8BArUwch98b2SOGMIvUI
+        short-id: fbe2d169f20b
+      server: yt4.zazazuza.ru
+      servername: strm.yandex.net
       tls: true
       type: vless
       udp: true
-      uuid: 7d615f9d-2b72-467a-83ce-e8d878d2af9b
-    - name: vless-2239304414
-      network: grpc
-      port: 443
-      server: 88.218.66.208
-      servername: juniper-willow.cdn.cachefleet.com
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: d86e6fda-e519-46ab-98eb-9ff9a9da5984
-    - name: vless-2239304418
-      network: grpc
-      port: 443
-      server: 88.218.66.208
-      servername: juniper-willow.cdn.cachefleet.com
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: d86e6fda-e519-46ab-98eb-9ff9a9da5984
-    - name: vless-2239304432
-      network: grpc
-      port: 443
-      server: 88.218.66.208
-      servername: juniper-willow.cdn.cachefleet.com
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: d86e6fda-e519-46ab-98eb-9ff9a9da5984
-    - name: vless-2239304436
-      network: grpc
-      port: 443
-      server: 88.218.66.208
-      servername: juniper-willow.cdn.cachefleet.com
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: d86e6fda-e519-46ab-98eb-9ff9a9da5984
-    - name: vless-2239304453
-      network: grpc
-      port: 443
-      server: 88.218.66.208
-      servername: juniper-willow.cdn.cachefleet.com
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: d86e6fda-e519-46ab-98eb-9ff9a9da5984
+      uuid: 54219158-57ba-002a-bfb2-2186d2025912
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - vless-2073673527
+        - vless-1856097105
+        - vless-2069847668
+        - vless-2074140321
         - vless-2128912146
-        - vless-2169903518
         - vless-2183392722
         - trojan-2210616716
         - trojan-2212045284
@@ -229,22 +165,17 @@ proxy-groups:
         - vless-2220117905
         - vless-2222389270
         - vless-2234724106
-        - vless-2235530801
         - trojan-2236618311
-        - vless-2238152976
-        - vless-2239304414
-        - vless-2239304418
-        - vless-2239304432
-        - vless-2239304436
-        - vless-2239304453
+        - vless-2241357512
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - vless-2073673527
+        - vless-1856097105
+        - vless-2069847668
+        - vless-2074140321
         - vless-2128912146
-        - vless-2169903518
         - vless-2183392722
         - trojan-2210616716
         - trojan-2212045284
@@ -253,14 +184,8 @@ proxy-groups:
         - vless-2220117905
         - vless-2222389270
         - vless-2234724106
-        - vless-2235530801
         - trojan-2236618311
-        - vless-2238152976
-        - vless-2239304414
-        - vless-2239304418
-        - vless-2239304432
-        - vless-2239304436
-        - vless-2239304453
+        - vless-2241357512
       type: select
 rules:
     - MATCH,select

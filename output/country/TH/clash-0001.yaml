@@ -1,12 +1,4 @@
 proxies:
-    - name: trojan-1832864237
-      password: 53b0c468a3ef95de5ec22f517072bdcd
-      port: 59443
-      server: ja304.magiclampcloud.cn
-      skip-cert-verify: false
-      sni: ja304.magiclampcloud.cn
-      type: trojan
-      udp: true
     - name: vless-2135999792
       network: ws
       port: 80
@@ -86,26 +78,7 @@ proxies:
       type: vmess
       udp: true
       uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
-    - alterId: 0
-      cipher: auto
-      name: vmess-2176887318
-      network: tcp
-      port: 1270
-      server: 38.109.228.43
-      servername: ""
-      skip-cert-verify: true
-      tls: true
-      type: vmess
-      udp: true
-      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
     - name: vless-2183261651
-      network: ws
-      port: 80
-      server: 143.204.1.73
-      type: vless
-      udp: true
-      uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
-    - name: vless-2191138696
       network: ws
       port: 80
       server: 143.204.1.73
@@ -454,34 +427,6 @@ proxies:
       uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
-      name: vless-2232291049
-      network: tcp
-      port: 30105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: usslnmb9e.szf-797q4z0thq1j-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-2232291092
-      network: tcp
-      port: 30105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: o1jd96qme.szf-797q4z0thq1j-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
       name: vless-2232291167
       network: tcp
       port: 30105
@@ -557,66 +502,22 @@ proxies:
       udp: true
       uuid: 1c5c61e1-af38-4424-a445-fe0f607de15c
     - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-2237788093
-      network: tcp
-      port: 30105
+      name: vless-2239429450
+      network: raw
+      port: 443
       reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: usslnmb9e.szf-797q4z0thq1j-node.552213.xyz
-      servername: makona.is
+        public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
+        short-id: a6d88500078b6e0e
+      server: 119.59.98.52
+      servername: www.cloudflare.com
       tls: true
       type: vless
       udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2237848406
-      network: tcp
-      port: 30105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: o1jd96qme.szf-797q4z0thq1j-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-    - client-fingerprint: firefox
-      flow: xtls-rprx-vision
-      name: vless-2237848444
-      network: tcp
-      port: 30105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: usslnmb9e.szf-797q4z0thq1j-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
-    - client-fingerprint: chrome
-      flow: xtls-rprx-vision
-      name: vless-2238638446
-      network: tcp
-      port: 30105
-      reality-opts:
-        public-key: o1D-9s7_1YruUbZCI-n-Js0ajm8tRhg7Z7OY0UOlKDg
-        short-id: c6c33208
-      server: o1jd96qme.szf-797q4z0thq1j-node.552213.xyz
-      servername: makona.is
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c5d30b-ce9b-4e34-b5cb-66f8308790ef
+      uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - trojan-1832864237
         - vless-2135999792
         - vless-2140398669
         - vless-2143625204
@@ -628,9 +529,7 @@ proxy-groups:
         - vless-2172663488
         - vless-2174519151
         - vmess-2175746620
-        - vmess-2176887318
         - vless-2183261651
-        - vless-2191138696
         - vless-2198324642
         - vless-2198324694
         - vless-2200356945
@@ -671,8 +570,6 @@ proxy-groups:
         - vless-2229864924
         - vless-2230824289
         - vless-2231342449
-        - vless-2232291049
-        - vless-2232291092
         - vless-2232291167
         - hysteria2-2233452249
         - vless-2233494689
@@ -680,16 +577,12 @@ proxy-groups:
         - vless-2235847915
         - vless-2235854866
         - vless-2236619254
-        - vless-2237788093
-        - vless-2237848406
-        - vless-2237848444
-        - vless-2238638446
+        - vless-2239429450
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - trojan-1832864237
         - vless-2135999792
         - vless-2140398669
         - vless-2143625204
@@ -701,9 +594,7 @@ proxy-groups:
         - vless-2172663488
         - vless-2174519151
         - vmess-2175746620
-        - vmess-2176887318
         - vless-2183261651
-        - vless-2191138696
         - vless-2198324642
         - vless-2198324694
         - vless-2200356945
@@ -744,8 +635,6 @@ proxy-groups:
         - vless-2229864924
         - vless-2230824289
         - vless-2231342449
-        - vless-2232291049
-        - vless-2232291092
         - vless-2232291167
         - hysteria2-2233452249
         - vless-2233494689
@@ -753,10 +642,7 @@ proxy-groups:
         - vless-2235847915
         - vless-2235854866
         - vless-2236619254
-        - vless-2237788093
-        - vless-2237848406
-        - vless-2237848444
-        - vless-2238638446
+        - vless-2239429450
       type: select
 rules:
     - MATCH,select

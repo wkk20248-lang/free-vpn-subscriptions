@@ -1,28 +1,19 @@
 {
   "outbounds": [
     {
-      "server": "95.130.84.36",
+      "server": "168.110.215.172",
       "server_port": 8443,
-      "tag": "vless-1874150445",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "aio.eth0.dpdns.org"
-      },
+      "tag": "vless-2237952826",
       "transport": {
-        "headers": {
-          "Host": "aio.eth0.dpdns.org"
-        },
-        "path": "/aioproxybot/94.23.144.99-2053",
         "type": "ws"
       },
       "type": "vless",
-      "uuid": "8d42d29a-ed53-4684-a9ff-6b33826149de"
+      "uuid": "00f9eb23-97a7-45c2-84f5-2e977eb61a51"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "vless-1874150445"
+        "vless-2237952826"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -31,7 +22,7 @@
     {
       "outbounds": [
         "auto",
-        "vless-1874150445"
+        "vless-2237952826"
       ],
       "tag": "select",
       "type": "selector"

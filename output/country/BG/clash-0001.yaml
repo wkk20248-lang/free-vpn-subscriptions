@@ -14,13 +14,6 @@ proxies:
       udp: true
       uuid: 6589c320-db68-43cd-a273-b46299bab355
     - cipher: aes-256-cfb
-      name: shadowsocks-1827887435
-      password: 4R3hUfZ2FHhDmNcP
-      port: 9061
-      server: 213.183.63.60
-      type: ss
-      udp: true
-    - cipher: aes-256-cfb
       name: shadowsocks-1827968913
       password: 2KUaE2a8NWTvuCZ3
       port: 9066
@@ -209,16 +202,6 @@ proxies:
       type: vless
       udp: true
       uuid: 6589c320-db68-43cd-a273-b46299bab355
-    - name: vless-2140844971
-      network: ws
-      port: 443
-      server: 217.217.235.15
-      servername: v1n3.11676767.xyz
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
     - alterId: 0
       cipher: auto
       name: vmess-2169848520
@@ -983,13 +966,6 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - name: hysteria2-2229413744
-      password: 8045f409-8bee-4719-9ca0-724d851628a3
-      port: 443
-      server: 187.54.4.240
-      skip-cert-verify: false
-      sni: bg-hy2.static-s3.org
-      type: hysteria2
     - alterId: 0
       cipher: auto
       name: vmess-2233431179
@@ -1002,13 +978,6 @@ proxies:
       type: vmess
       udp: true
       uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-    - name: hysteria2-2233452241
-      password: 8045f409-8bee-4719-9ca0-724d851628a3
-      port: 443
-      server: 187.54.4.240
-      skip-cert-verify: true
-      sni: maps.google.com
-      type: hysteria2
     - client-fingerprint: chrome
       flow: xtls-rprx-vision
       name: vless-2233832631
@@ -1023,69 +992,37 @@ proxies:
       type: vless
       udp: true
       uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-    - name: hysteria2-2233834812
-      password: 8045f409-8bee-4719-9ca0-724d851628a3
-      port: 443
-      server: 187.54.4.240
-      skip-cert-verify: true
-      sni: bg-hy2.static-s3.org
-      type: hysteria2
-    - name: vless-2236697727
+    - client-fingerprint: chrome
+      flow: xtls-rprx-vision
+      name: vless-2238642484
       network: tcp
       port: 443
-      server: bg.puflino.com
-      servername: bg.guildharbor.net
-      skip-cert-verify: false
+      reality-opts:
+        public-key: J9jGr8C3jYAzAhv1gdV_W5TVwgSKvIJxJYhzNqG4c0I
+        short-id: 7c6ddbd9d5a814ad
+      server: 217.12.210.29
+      servername: www.cloudflare.com
       tls: true
       type: vless
       udp: true
-      uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
-    - name: vless-2236710240
+      uuid: ea536de8-b654-44f4-b5f4-64f21d4c74a4
+    - alterId: 0
+      cipher: auto
+      name: vmess-2239439733
       network: tcp
-      port: 443
-      server: bg.puflino.com
-      servername: bg.guildharbor.net
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
-    - name: vless-2237778352
-      network: tcp
-      port: 443
-      server: 103.5.203.68
-      servername: bg.guildharbor.net
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
-    - name: vless-2237919336
-      network: tcp
-      port: 443
-      server: bg.puflino.com
-      servername: bg.guildharbor.net
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
-    - name: vless-2238638453
-      network: tcp
-      port: 443
-      server: bg.puflino.com
-      servername: bg.guildharbor.net
+      port: 1270
+      server: 82.22.99.17
+      servername: 82.22.99.17
       skip-cert-verify: true
       tls: true
-      type: vless
+      type: vmess
       udp: true
-      uuid: a7c21f9e-dc40-4fbe-a805-ba20e5f8c6c9
+      uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
         - vless-1827151978
-        - shadowsocks-1827887435
         - shadowsocks-1827968913
         - shadowsocks-1827969065
         - shadowsocks-1827969291
@@ -1104,7 +1041,6 @@ proxy-groups:
         - vless-2083744101
         - vless-2125523539
         - vless-2125523548
-        - vless-2140844971
         - vmess-2169848520
         - vmess-2169869101
         - vmess-2169875720
@@ -1166,23 +1102,16 @@ proxy-groups:
         - vless-2226419112
         - vless-2226803675
         - vless-2227689396
-        - hysteria2-2229413744
         - vmess-2233431179
-        - hysteria2-2233452241
         - vless-2233832631
-        - hysteria2-2233834812
-        - vless-2236697727
-        - vless-2236710240
-        - vless-2237778352
-        - vless-2237919336
-        - vless-2238638453
+        - vless-2238642484
+        - vmess-2239439733
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
         - vless-1827151978
-        - shadowsocks-1827887435
         - shadowsocks-1827968913
         - shadowsocks-1827969065
         - shadowsocks-1827969291
@@ -1201,7 +1130,6 @@ proxy-groups:
         - vless-2083744101
         - vless-2125523539
         - vless-2125523548
-        - vless-2140844971
         - vmess-2169848520
         - vmess-2169869101
         - vmess-2169875720
@@ -1263,16 +1191,10 @@ proxy-groups:
         - vless-2226419112
         - vless-2226803675
         - vless-2227689396
-        - hysteria2-2229413744
         - vmess-2233431179
-        - hysteria2-2233452241
         - vless-2233832631
-        - hysteria2-2233834812
-        - vless-2236697727
-        - vless-2236710240
-        - vless-2237778352
-        - vless-2237919336
-        - vless-2238638453
+        - vless-2238642484
+        - vmess-2239439733
       type: select
 rules:
     - MATCH,select

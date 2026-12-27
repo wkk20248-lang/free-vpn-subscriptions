@@ -1,25 +1,53 @@
 {
   "outbounds": [
     {
-      "server": "57.129.131.200",
-      "server_port": 4443,
-      "tag": "vless-2074198984",
-      "type": "vless",
-      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872"
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "172.99.190.111",
+      "server_port": 19999,
+      "tag": "shadowsocks-2179486791",
+      "type": "shadowsocks"
     },
     {
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "server": "87.83.1.18",
+      "server": "87.82.61.45",
       "server_port": 19999,
-      "tag": "shadowsocks-2212404476",
+      "tag": "shadowsocks-2179486730",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "38.114.120.177",
+      "server_port": 19999,
+      "tag": "shadowsocks-2217879059",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "198.244.202.121",
+      "server_port": 19999,
+      "tag": "shadowsocks-2232645071",
+      "type": "shadowsocks"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "198.244.212.134",
+      "server_port": 19999,
+      "tag": "shadowsocks-2232645081",
       "type": "shadowsocks"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "vless-2074198984",
-        "shadowsocks-2212404476"
+        "shadowsocks-2179486791",
+        "shadowsocks-2179486730",
+        "shadowsocks-2217879059",
+        "shadowsocks-2232645071",
+        "shadowsocks-2232645081"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -28,8 +56,11 @@
     {
       "outbounds": [
         "auto",
-        "vless-2074198984",
-        "shadowsocks-2212404476"
+        "shadowsocks-2179486791",
+        "shadowsocks-2179486730",
+        "shadowsocks-2217879059",
+        "shadowsocks-2232645071",
+        "shadowsocks-2232645081"
       ],
       "tag": "select",
       "type": "selector"
