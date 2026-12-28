@@ -413,6 +413,28 @@
       "uuid": "d59ebc9b-7dbb-4794-a033-c6688b986d70"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "server": "195.123.213.218",
+      "server_port": 443,
+      "tag": "vless-2244061047",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "yPYdZ8v0Sq9aIWHXPQHzmYPLCCJEc4AHFC5FJrNzKSw",
+          "short_id": "3893b2c91ed5b2e3"
+        },
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "d59ebc9b-7dbb-4794-a033-c6688b986d70"
+    },
+    {
       "password": "1743c063-54e7-4f01-bf80-519b683bb4cd",
       "server": "31.76.104.152",
       "server_port": 9443,
@@ -431,6 +453,73 @@
       "server_port": 7341,
       "tag": "shadowsocks-2244835736",
       "type": "shadowsocks"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "lit.subnexus.top",
+      "server_port": 443,
+      "tag": "vless-2246751354",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "BCT9lRPyKMKCzRlNi9Kr56TFetpXkh5cfp7AQL7u8gI",
+          "short_id": "cffdc8f42e1f181e"
+        },
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "a19f042a-2749-4fee-a7d6-78e1c49e18b4"
+    },
+    {
+      "server": "31.76.104.19",
+      "server_port": 2083,
+      "tag": "vless-2247620582",
+      "tls": {
+        "alpn": [
+          "http/1.1"
+        ],
+        "enabled": true,
+        "insecure": false,
+        "server_name": "onecloudstream.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "path": "/vless-ws",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "c41d4411-a8d7-4ac4-83ed-4f0398f171ed"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "lit.subnexus.top",
+      "server_port": 443,
+      "tag": "vless-2247956513",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "BCT9lRPyKMKCzRlNi9Kr56TFetpXkh5cfp7AQL7u8gI",
+          "short_id": "cffdc8f42e1f181e"
+        },
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "a19f042a-2749-4fee-a7d6-78e1c49e18b4"
     },
     {
       "interval": "5m",
@@ -461,8 +550,12 @@
         "vless-2240957132",
         "shadowsocks-2241136758",
         "vless-2241834762",
+        "vless-2244061047",
         "hysteria2-2244580417",
-        "shadowsocks-2244835736"
+        "shadowsocks-2244835736",
+        "vless-2246751354",
+        "vless-2247620582",
+        "vless-2247956513"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -497,8 +590,12 @@
         "vless-2240957132",
         "shadowsocks-2241136758",
         "vless-2241834762",
+        "vless-2244061047",
         "hysteria2-2244580417",
-        "shadowsocks-2244835736"
+        "shadowsocks-2244835736",
+        "vless-2246751354",
+        "vless-2247620582",
+        "vless-2247956513"
       ],
       "tag": "select",
       "type": "selector"

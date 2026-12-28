@@ -1,14 +1,4 @@
 proxies:
-    - name: vless-2069527739
-      network: ws
-      port: 443
-      server: kozel.cc.cd
-      servername: kozel.cc.cd
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
     - name: trojan-2073039748
       password: 82a1c880-a864-4966-9cdd-d606ef82a83b
       port: 20173
@@ -25,108 +15,6 @@ proxies:
       sni: hk.catxstar.com
       type: trojan
       udp: true
-    - name: trojan-2074507732
-      password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
-      port: 20172
-      server: sclass-01.catcat321.com
-      skip-cert-verify: false
-      sni: hk.catxstar.com
-      type: trojan
-      udp: true
-    - name: trojan-2074507885
-      password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
-      port: 20173
-      server: sclass-01.catcat321.com
-      skip-cert-verify: false
-      sni: hk.catxstar.com
-      type: trojan
-      udp: true
-    - name: vless-2097780256
-      network: ws
-      port: 443
-      server: kozel.cc.cd
-      servername: kozel.cc.cd
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
-    - name: vless-2109384163
-      network: ws
-      port: 443
-      server: kozel.cc.cd
-      servername: kozel.cc.cd
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
-    - flow: xtls-rprx-vision
-      name: vless-2227343515
-      network: tcp
-      port: 443
-      server: 23.27.98.35
-      servername: ins.burmy.xyz
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: d50a4001-5263-4e79-be17-9a8e39aa2bcc
-    - flow: xtls-rprx-vision
-      name: vless-2227421800
-      network: tcp
-      port: 443
-      server: 23.27.98.35
-      servername: ins.burmy.xyz
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: d50a4001-5263-4e79-be17-9a8e39aa2bcc
-    - flow: xtls-rprx-vision
-      name: vless-2227593089
-      network: raw
-      port: 443
-      server: 23.27.98.35
-      servername: ins.burmy.xyz
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: d50a4001-5263-4e79-be17-9a8e39aa2bcc
-    - flow: xtls-rprx-vision
-      name: vless-2227689402
-      network: raw
-      port: 443
-      server: 23.27.98.35
-      servername: ins.burmy.xyz
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: d50a4001-5263-4e79-be17-9a8e39aa2bcc
-    - flow: xtls-rprx-vision
-      name: vless-2229442990
-      network: tcp
-      port: 443
-      server: 23.27.98.35
-      servername: ins.burmy.xyz
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: d50a4001-5263-4e79-be17-9a8e39aa2bcc
-    - flow: xtls-rprx-vision
-      name: vless-2233494630
-      network: raw
-      port: 443
-      server: 23.27.98.35
-      servername: ins.burmy.xyz
-      skip-cert-verify: false
-      tls: true
-      type: vless
-      udp: true
-      uuid: d50a4001-5263-4e79-be17-9a8e39aa2bcc
     - name: vless-2237726345
       network: ws
       port: 8443
@@ -155,17 +43,6 @@ proxies:
       type: vless
       udp: true
       uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
-    - flow: xtls-rprx-vision
-      name: vless-2238645399
-      network: tcp
-      port: 443
-      server: 23.27.98.35
-      servername: ins.burmy.xyz
-      skip-cert-verify: true
-      tls: true
-      type: vless
-      udp: true
-      uuid: d50a4001-5263-4e79-be17-9a8e39aa2bcc
     - name: vless-2238899711
       network: ws
       port: 8443
@@ -201,61 +78,46 @@ proxies:
       type: vless
       udp: true
       uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
+    - name: hysteria2-2247619653
+      password: b652305a-0c63-4527-8cb3-0ea582076124
+      port: 2443
+      server: 172.235.244.154
+      skip-cert-verify: false
+      sni: ja.freeguard.org
+      type: hysteria2
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - vless-2069527739
         - trojan-2073039748
         - trojan-2074132237
-        - trojan-2074507732
-        - trojan-2074507885
-        - vless-2097780256
-        - vless-2109384163
-        - vless-2227343515
-        - vless-2227421800
-        - vless-2227593089
-        - vless-2227689402
-        - vless-2229442990
-        - vless-2233494630
         - vless-2237726345
         - vless-2237945057
         - vless-2237952826
         - vless-2238160071
-        - vless-2238645399
         - vless-2238899711
         - vless-2239414995
         - vless-2239536998
         - vless-2242180792
         - vless-2245460395
+        - hysteria2-2247619653
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - vless-2069527739
         - trojan-2073039748
         - trojan-2074132237
-        - trojan-2074507732
-        - trojan-2074507885
-        - vless-2097780256
-        - vless-2109384163
-        - vless-2227343515
-        - vless-2227421800
-        - vless-2227593089
-        - vless-2227689402
-        - vless-2229442990
-        - vless-2233494630
         - vless-2237726345
         - vless-2237945057
         - vless-2237952826
         - vless-2238160071
-        - vless-2238645399
         - vless-2238899711
         - vless-2239414995
         - vless-2239536998
         - vless-2242180792
         - vless-2245460395
+        - hysteria2-2247619653
       type: select
 rules:
     - MATCH,select

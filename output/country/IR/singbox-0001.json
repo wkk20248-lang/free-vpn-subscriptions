@@ -3,6 +3,26 @@
     {
       "server": "v5p.sabermusic.ir",
       "server_port": 443,
+      "tag": "vless-2076075912",
+      "tls": {
+        "alpn": [
+          "h2",
+          "http/1.1"
+        ],
+        "enabled": true,
+        "insecure": false,
+        "server_name": "v5p.sabermusic.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "eaeb9077-b90c-45e3-a52c-da847f5f86d7"
+    },
+    {
+      "server": "v5p.sabermusic.ir",
+      "server_port": 443,
       "tag": "vless-2123618541",
       "tls": {
         "enabled": true,
@@ -11,6 +31,22 @@
         "utls": {
           "enabled": true,
           "fingerprint": "ios"
+        }
+      },
+      "type": "vless",
+      "uuid": "eaeb9077-b90c-45e3-a52c-da847f5f86d7"
+    },
+    {
+      "server": "v5p.sabermusic.ir",
+      "server_port": 443,
+      "tag": "vless-2123618543",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "v5p.sabermusic.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "android"
         }
       },
       "type": "vless",
@@ -49,11 +85,47 @@
       "uuid": "eaeb9077-b90c-45e3-a52c-da847f5f86d7"
     },
     {
+      "server": "v5p.sabermusic.ir",
+      "server_port": 443,
+      "tag": "vless-2246269602",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "v5p.sabermusic.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "type": "vless",
+      "uuid": "eaeb9077-b90c-45e3-a52c-da847f5f86d7"
+    },
+    {
+      "server": "5.61.28.51",
+      "server_port": 443,
+      "tag": "vless-2247956524",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "v5p.sabermusic.ir",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "eaeb9077-b90c-45e3-a52c-da847f5f86d7"
+    },
+    {
       "interval": "5m",
       "outbounds": [
+        "vless-2076075912",
         "vless-2123618541",
+        "vless-2123618543",
         "vless-2123618544",
-        "vless-2244146292"
+        "vless-2244146292",
+        "vless-2246269602",
+        "vless-2247956524"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -62,9 +134,13 @@
     {
       "outbounds": [
         "auto",
+        "vless-2076075912",
         "vless-2123618541",
+        "vless-2123618543",
         "vless-2123618544",
-        "vless-2244146292"
+        "vless-2244146292",
+        "vless-2246269602",
+        "vless-2247956524"
       ],
       "tag": "select",
       "type": "selector"

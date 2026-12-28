@@ -1,67 +1,49 @@
 proxies:
     - cipher: aes-256-gcm
-      name: shadowsocks-2233462687
+      name: shadowsocks-2172650352
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
-      server: 178.83.209.81
+      server: 23.166.88.63
       type: ss
       udp: true
     - cipher: aes-256-gcm
-      name: shadowsocks-2172650399
+      name: shadowsocks-2174909827
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
-      server: 23.166.88.65
+      server: 23.166.88.3
       type: ss
       udp: true
     - cipher: aes-256-gcm
-      name: shadowsocks-2240095362
+      name: shadowsocks-2208904994
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
-      server: elenaaaa.mosikharast.abrdns.com
+      server: 178.83.209.126
       type: ss
       udp: true
     - cipher: aes-256-gcm
-      name: shadowsocks-2178648876
+      name: shadowsocks-2175252795
       password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
       port: 19999
-      server: 82.153.233.27
-      type: ss
-      udp: true
-    - cipher: aes-256-gcm
-      name: shadowsocks-2193744072
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 178.83.209.135
-      type: ss
-      udp: true
-    - cipher: aes-256-gcm
-      name: shadowsocks-2233461845
-      password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-      port: 19999
-      server: 186.190.215.194
+      server: 79.127.184.82
       type: ss
       udp: true
 proxy-groups:
     - interval: 300
       name: auto
       proxies:
-        - shadowsocks-2233462687
-        - shadowsocks-2172650399
-        - shadowsocks-2240095362
-        - shadowsocks-2178648876
-        - shadowsocks-2193744072
-        - shadowsocks-2233461845
+        - shadowsocks-2172650352
+        - shadowsocks-2174909827
+        - shadowsocks-2208904994
+        - shadowsocks-2175252795
       type: url-test
       url: https://www.gstatic.com/generate_204
     - name: select
       proxies:
         - auto
-        - shadowsocks-2233462687
-        - shadowsocks-2172650399
-        - shadowsocks-2240095362
-        - shadowsocks-2178648876
-        - shadowsocks-2193744072
-        - shadowsocks-2233461845
+        - shadowsocks-2172650352
+        - shadowsocks-2174909827
+        - shadowsocks-2208904994
+        - shadowsocks-2175252795
       type: select
 rules:
     - MATCH,select
